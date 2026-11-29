@@ -1,12 +1,12 @@
 # awesome-free-llm-apis 🧠
 
-> A curated list of 25 permanently free LLM APIs - with rate limits, OpenAI SDK compatibility, available SDKs, speed tiers, and free model lists. No trial credits. No time-limited promos. No credit card required.
+> A curated list of 26 permanently free LLM APIs - with rate limits, OpenAI SDK compatibility, available SDKs, speed tiers, and free model lists. No trial credits. No time-limited promos. No credit card required.
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 ![Last Verified](https://img.shields.io/badge/last%20verified-March%202026-brightgreen)
 ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue)
 ![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey)
-![Providers](https://img.shields.io/badge/providers-25-orange)
+![Providers](https://img.shields.io/badge/providers-26-orange)
 
 **Keywords:** `free LLM API` · `free AI API` · `OpenAI compatible API` · `free GPT API` · `free Llama API` · `free inference API` · `LLM API key` · `no credit card AI API` · `free tier AI` · `open source LLM hosting`
 
@@ -31,7 +31,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 - [Provider APIs](#provider-apis) — companies that train or fine-tune their own models
   - includes Google Gemini, Mistral AI, Cohere, Zhipu AI, Merkium
 - [Inference Providers](#inference-providers) — third-party platforms hosting open-weight models
-  - includes Groq, Cerebras, OpenRouter, GitHub Models, NVIDIA NIM, Hugging Face, Cloudflare, Kluster AI, LLM7.io, Pollinations AI, CrowLLM, UnoRouter, Api.Airforce, Requesty, Runcrate, NovAI, cheapllm.shop, Synap
+  - includes Groq, AnyAPI, Cerebras, OpenRouter, GitHub Models, NVIDIA NIM, Hugging Face, Cloudflare, Kluster AI, LLM7.io, OpenClaw AI, Pollinations AI, CrowLLM, UnoRouter, Api.Airforce, Requesty, Runcrate, NovAI, cheapllm.shop, Synap, Munito AI
   - [Speed Tier Legend](#speed-tier-legend)
   - [Quick Comparison Table](#quick-comparison-table)
   - [Code Snippets](#code-snippets)
@@ -401,6 +401,22 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 | **SDKs** | Python (via `openai`), JS/TS (via `openai`), REST |
 | **Speed Tier** | 🟡 Medium - standard cloud GPUs |
 
+---
+
+### [Munito AI](https://docs.munito.ai/pricing) 🇪🇺
+
+> EU-focused inference API for open models, OpenAI and Anthropic compatible. Permanent free tier with daily token caps, resetting at 00:00 UTC. Verified 29 November 2026.
+
+| Detail | Info |
+|---|---|
+| **Free Models** | DeepSeek-V4-Flash (1M context), DeepSeek-V4.1-Flash-1017 (1M), DeepSeek-V4.1-Flash-1017 Abliterated (1M), Gemma 4 12B (32K), GLM-5.3-Flash (1M), Inkling 2 Mini (1M), Kolibri 1 (1M), Qwen3.8-27B (256K) |
+| **Rate Limits** | Permanent free tier - 2,000,000 tokens/day each for `deepseek-ai/deepseek-v4.1-flash-1017`, `munito/deepseek-v4.1-flash-1017-abliterated`, `zai-org/glm-5.3-flash` and `deepseek-ai/deepseek-v4-flash`; 4,000,000 tokens/day for each other chat model; resets 00:00 UTC; free requests capped at 256,000 tokens context ([pricing](https://docs.munito.ai/pricing)) |
+| **OpenAI Compat** | ✅ Yes - `https://api.munito.ai/inference/v1` (EU `https://api.eu.munito.ai/inference/v1`, US `https://api.us.munito.ai/inference/v1`; also Anthropic compatible) |
+| **SDKs** | Python (via `openai` or `anthropic`), JS/TS (via `openai`), REST |
+| **Speed Tier** | 🔴 Slow - free tier runs on spare capacity at lower priority and can return 503 when no free capacity | 
+
+> Signup needs a verified phone number. No credit card is required - a card is only for optional automatic top-up, and a zero balance continues on the free tier.
+
   ---
 
   ## Speed Tier Legend
@@ -417,7 +433,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 
   ## Quick Comparison — Free LLM APIs at a Glance
 
-  All 25 **free LLM API providers** side by side. Sorted by category (provider-first, then inference). Use this to pick the right free AI API for your use case before diving into the full entry above.
+  All 26 **free LLM API providers** side by side. Sorted by category (provider-first, then inference). Use this to pick the right free AI API for your use case before diving into the full entry above.
 
   | Provider | Best Free Model | RPM | RPD | OpenAI Compat | Speed |
   |---|---|---|---|---|---|
@@ -446,6 +462,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
   | Runcrate | DeepSeek V4.1 Flash | Undocumented | weekly, dashboard only | ✅ | 🟡 |
   | CrowLLM | Grok 4.7 (free) | Undocumented | Undocumented | ✅ Yes — `https://crowllm.com/v1` | 🟡 |
   | Synap | qwen3-coder-30b | 10 | 10 | ✅ | 🟡 |
+  | Munito AI | DeepSeek-V4-Flash | - | 2M-4M tokens/day | ✅ | 🔴 |
 
   > \* Mistral free tier is token-volume capped (1B tokens/month), not RPD capped.
 
@@ -494,6 +511,7 @@ PROVIDERS = {
     "crowllm":     ("https://crowllm.com/v1",                             "grok-4.7:free"),
     "cheapllm":    ("https://cheapllm.shop/v1",                           "deepseek-v4.1-flash-1017"),
     "novai":       ("https://aiapi-pro.com/v1",                           "glm-4.7-flash"),
+"munito": ("https://api.munito.ai/inference/v1", "deepseek-ai/deepseek-v4-flash"),
 }
 ```
 
