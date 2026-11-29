@@ -429,11 +429,11 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
   | Groq | Llama 3.3 70B | 30 | 14,400 | ✅ | 🟢 |
   | AnyAPI | Llama 3.3 70B | 20 | 200 | ✅ | 🟡 |
   | Cerebras | Qwen3 235B | 30 | 14,400 | ✅ | 🟢 |
-  | OpenRouter | Qwen3 Coder 480B | 20 | 200 | ✅  🟡 |
+  | OpenRouter | Qwen3 Coder 480B | 20 | 200 | ✅ | 🟡 |
   | Api.Airforce | GPT-OSS-120B | — | — | ✅ | 🟢 |
   | GitHub Models | GPT-4o | 10–15 | 50–150 | ✅ | 🟡 |
   | NVIDIA NIM | Qwen3 235B | 40 | — | ✅ | 🟡 |
-  | Hugging Face | Llama 3.3 70B | — | credit-bsed | ✅ | 🔴 |
+  | Hugging Face | Llama 3.3 70B | — | credit-based | ✅ | 🔴 |
   | Cloudflare Workers AI | Llama 3.3 70B | — | 10K neurons | ⚠️ | 🟡 |
   | Kluster AI | DeepSeek-R1 | Undocumented | Undocumented | ✅ | 🟡 |
   | LLM7.io | DeepSeek R1 | 15-30 | Undocumented | ✅ | 🟡 |
