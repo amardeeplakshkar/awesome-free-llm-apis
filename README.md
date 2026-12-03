@@ -31,7 +31,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 - [Provider APIs](#provider-apis) — companies that train or fine-tune their own models
   - includes Google Gemini, Mistral AI, Cohere, Zhipu AI, Merkium
 - [Inference Providers](#inference-providers) — third-party platforms hosting open-weight models
-  - includes Groq, AnyAPI, Cerebras, OpenRouter, GitHub Models, NVIDIA NIM, Hugging Face, Cloudflare, Kluster AI, LLM7.io, OpenClaw AI, Pollinations AI, CrowLLM, UnoRouter, Api.Airforce, Requesty, Runcrate, NovAI, cheapllm.shop, Synap, Munito AI
+  - includes Groq, AnyAPI, Cerebras, OpenRouter, GitHub Models, NVIDIA NIM, Hugging Face, Cloudflare, Kluster AI, LLM7.io, OpenClaw AI, Pollinations AI, CrowLLM, UnoRouter, Api.Airforce, Requesty, Runcrate, NovAI, cheapllm.shop, Synap, Munito AI, Kado
   - [Speed Tier Legend](#speed-tier-legend)
   - [Quick Comparison Table](#quick-comparison-table)
   - [Code Snippets](#code-snippets)
@@ -416,6 +416,22 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 | **Speed Tier** | 🔴 Slow - free tier runs on spare capacity at lower priority and can return 503 when no free capacity | 
 
 > Signup needs a verified phone number. No credit card is required - a card is only for optional automatic top-up, and a zero balance continues on the free tier.
+
+---
+
+### [Kado](https://kado.so) 🇺🇸
+
+> OpenAI-compatible ad-supported LLM gateway built for apps with real users. Permanent $0 free tier with per-user scaling limits (pass `safety_identifier`) and optional revenue share. No credit card required, commercial use allowed, no training on conversations, no selling/sharing of data.
+
+| Detail | Info |
+|---|---|
+| **Free Models** | `kado/auto` (managed router across frontier & fast open-weight models) |
+| **Rate Limits** | Per-user fair-use limits that scale automatically with active users ([docs](https://kado.so/docs/products/llm)) |
+| **OpenAI Compat** | ✅ Yes — `https://kado.so/v1` (Chat Completions, Responses API, streaming, tool calling, structured outputs) |
+| **SDKs** | Python (`openai`), JS/TS (`openai`, Vercel AI SDK), REST |
+| **Speed Tier** | 🟡 Medium |
+
+> Funded by contextual deals/perks injected only on commercial comparison queries. No banners or popups.
 
   ---
 
