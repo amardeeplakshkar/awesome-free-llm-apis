@@ -426,9 +426,9 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 | Detail | Info |
 |---|---|
 | **Free Models** | `kado` (primary managed router), `kado-overflow` (overflow managed router) |
-| **Rate Limits** | Per-user fair-use limits that scale automatically with active users ([docs](https://kado.so/docs/products/llm)) |
-| **OpenAI Compat** | ✅ Yes — `https://api.kado.so/v1` (Chat Completions, Responses API, streaming, tool calling, structured outputs) |
-| **SDKs** | Python (`openai`), JS/TS (`openai`, Vercel AI SDK), REST |
+| **Rate Limits** | 60 RPM burst, 1,000 RPD hard limit per user (safety_identifier); soft limit 200 requests or 400k tokens per UTC day, then routed to kado-overflow; 5 concurrent ([docs](https://kado.so/docs/products/llm)) |
+| **OpenAI Compat** | ✅ Yes - `https://api.kado.so/v1` (Chat Completions, Responses API, streaming, tool calling) |
+| **SDKs** | Python (`openai`), JS/TS (`openai`), REST |
 | **Speed Tier** | 🟡 Medium |
 
 > Funded by contextual deals/perks injected only on commercial comparison queries. No banners or popups.
@@ -479,7 +479,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
   | CrowLLM | Grok 4.7 (free) | Undocumented | Undocumented | ✅ Yes — `https://crowllm.com/v1` | 🟡 |
   | Synap | qwen3-coder-30b | 10 | 10 | ✅ | 🟡 |
   | Munito AI | DeepSeek-V4-Flash | - | 2M-4M tokens/day | ✅ | 🔴 |
-  | Kado | kado, kado-overflow | Fair-use | Fair-use | ✅ | 🟡 |
+  | Kado | kado, kado-overflow | 60 | 1,000 | ✅ | 🟡 |
 
   > \* Mistral free tier is token-volume capped (1B tokens/month), not RPD capped.
 
@@ -529,6 +529,7 @@ PROVIDERS = {
     "cheapllm":    ("https://cheapllm.shop/v1",                           "deepseek-v4.1-flash-1017"),
     "novai":       ("https://aiapi-pro.com/v1",                           "glm-4.7-flash"),
 "munito": ("https://api.munito.ai/inference/v1", "deepseek-ai/deepseek-v4-flash"),
+"kado": ("https://api.kado.so/v1", "kado"),
 }
 ```
 
