@@ -1,12 +1,12 @@
 # awesome-free-llm-apis 🧠
 
-> A curated list of 26 permanently free LLM APIs - with rate limits, OpenAI SDK compatibility, available SDKs, speed tiers, and free model lists. No trial credits. No time-limited promos. No credit card required.
+> A curated list of 27 permanently free LLM APIs - with rate limits, OpenAI SDK compatibility, available SDKs, speed tiers, and free model lists. No trial credits. No time-limited promos. No credit card required.
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 ![Last Verified](https://img.shields.io/badge/last%20verified-March%202026-brightgreen)
 ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue)
 ![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey)
-![Providers](https://img.shields.io/badge/providers-26-orange)
+![Providers](https://img.shields.io/badge/providers-27-orange)
 
 **Keywords:** `free LLM API` · `free AI API` · `OpenAI compatible API` · `free GPT API` · `free Llama API` · `free inference API` · `LLM API key` · `no credit card AI API` · `free tier AI` · `open source LLM hosting`
 
@@ -31,7 +31,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 - [Provider APIs](#provider-apis) — companies that train or fine-tune their own models
   - includes Google Gemini, Mistral AI, Cohere, Zhipu AI, Merkium
 - [Inference Providers](#inference-providers) — third-party platforms hosting open-weight models
-  - includes Groq, AnyAPI, Cerebras, OpenRouter, GitHub Models, NVIDIA NIM, Hugging Face, Cloudflare, Kluster AI, LLM7.io, OpenClaw AI, Pollinations AI, CrowLLM, UnoRouter, Api.Airforce, Requesty, Runcrate, NovAI, cheapllm.shop, Synap, Munito AI
+  - includes Groq, AnyAPI, Cerebras, OpenRouter, GitHub Models, NVIDIA NIM, Hugging Face, Cloudflare, Kluster AI, LLM7.io, OpenClaw AI, Pollinations AI, CrowLLM, UnoRouter, Api.Airforce, Requesty, Runcrate, NovAI, cheapllm.shop, Synap, Munito AI, Kado
   - [Speed Tier Legend](#speed-tier-legend)
   - [Quick Comparison Table](#quick-comparison-table)
   - [Code Snippets](#code-snippets)
@@ -417,6 +417,22 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 
 > Signup needs a verified phone number. No credit card is required - a card is only for optional automatic top-up, and a zero balance continues on the free tier.
 
+---
+
+### [Kado](https://kado.so) 🇺🇸
+
+> OpenAI-compatible ad-supported LLM gateway built for apps with real users. Permanent $0 free tier with per-user scaling limits (pass `safety_identifier`) and optional revenue share. No credit card required, commercial use allowed, no training on conversations, user data is never sold ([privacy policy](https://kado.so/legal/privacy)).
+
+| Detail | Info |
+|---|---|
+| **Free Models** | `kado` (primary managed router), `kado-overflow` (overflow managed router) |
+| **Rate Limits** | Per-user fair-use limits that scale automatically with active users ([docs](https://kado.so/docs/products/llm)) |
+| **OpenAI Compat** | ✅ Yes — `https://api.kado.so/v1` (Chat Completions, Responses API, streaming, tool calling, structured outputs) |
+| **SDKs** | Python (`openai`), JS/TS (`openai`, Vercel AI SDK), REST |
+| **Speed Tier** | 🟡 Medium |
+
+> Funded by contextual deals/perks injected only on commercial comparison queries. No banners or popups.
+
   ---
 
   ## Speed Tier Legend
@@ -433,7 +449,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 
   ## Quick Comparison — Free LLM APIs at a Glance
 
-  All 26 **free LLM API providers** side by side. Sorted by category (provider-first, then inference). Use this to pick the right free AI API for your use case before diving into the full entry above.
+  All 27 **free LLM API providers** side by side. Sorted by category (provider-first, then inference). Use this to pick the right free AI API for your use case before diving into the full entry above.
 
   | Provider | Best Free Model | RPM | RPD | OpenAI Compat | Speed |
   |---|---|---|---|---|---|
@@ -463,6 +479,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
   | CrowLLM | Grok 4.7 (free) | Undocumented | Undocumented | ✅ Yes — `https://crowllm.com/v1` | 🟡 |
   | Synap | qwen3-coder-30b | 10 | 10 | ✅ | 🟡 |
   | Munito AI | DeepSeek-V4-Flash | - | 2M-4M tokens/day | ✅ | 🔴 |
+  | Kado | kado, kado-overflow | Fair-use | Fair-use | ✅ | 🟡 |
 
   > \* Mistral free tier is token-volume capped (1B tokens/month), not RPD capped.
 
