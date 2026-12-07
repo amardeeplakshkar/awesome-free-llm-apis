@@ -562,6 +562,7 @@ Looking for something specific? These searches might help:
 - **Weekday-updated tracker of free LLM API tokens** → [Free LLM API Tokens](https://freellmapi.link) — weekday-updated tracker of 100+ free/free-tier LLM APIs with OpenAI compatibility, tokens/day and rate limits
 - **Compare free LLM APIs across 70+ providers** → [freellm.site](https://www.freellm.site) — Open-source (MIT) directory of free LLM API tiers with rate limits, context windows and credit-card requirements; data published as JSON
 - **Free LLM APIs, each entry dated and sourced** → [freellmapihub.com](https://freellmapihub.com) — Open-source (MIT) dataset of 62 free LLM and AI-model APIs, each with its last-verified date and a link to the provider's own docs; ongoing free tiers listed apart from trial credits, with no-card, no-phone and commercial-use flags; JSON API and CSV
+- **Which AI APIs and hosts accept PayPal, crypto, UPI or prepaid cards once you move past the free tier** → [Can I Pay](https://canipay.github.io) — open (CC BY 4.0) table of payment methods for 33 AI APIs, GPU clouds and hosts; each row links the vendor's own billing page, and anything the page doesn't say is marked "Not stated"
 
 ---
 
