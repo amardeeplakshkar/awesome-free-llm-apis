@@ -116,6 +116,20 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 | **Speed Tier** | 🟡 Medium (default, not measured) |
 
 ---
+
+### [Inola](https://console.inola.ai/api-keys) 🇱🇺
+
+> Specialized AI models through one API, each trained for a task and returning structured outputs (answer probabilities) instead of free text; free plan without a card.
+
+| Detail | Info |
+|---|---|
+| **Free Models** | decider-mini (decision model) |
+| **Rate Limits** | RPM Undocumented · about 25,000 documents/month across all models ([pricing](https://inola.ai/#pricing)) |
+| **OpenAI Compat** | ❌ No - own REST API at `https://api.inola.ai/v1` |
+| **SDKs** | REST |
+| **Speed Tier** | 🟡 Medium (default, not measured; no generated tokens, one forward pass per answer) |
+
+---
   ## Inference Providers — Free Third-Party LLM Hosting
 
   Third-party platforms hosting open-weight models from various sources (Meta, Mistral, DeepSeek, etc.). These are **free AI inference APIs** — no need to self-host.
@@ -458,6 +472,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
   | Cohere | Command A | 20 | ~33/day | ⚠️ | 🟡 |
   | Zhipu AI | GLM-4.7-Flash | — | — | ✅ | 🟡 |
   | Merkium | ganymede-1.1 | 30 | Undocumented | ✅ | 🟡 |
+  | Inola | decider-mini | Undocumented | ~25,000 docs/month | ❌ | 🟡 |
   | Groq | Llama 3.3 70B | 30 | 14,400 | ✅ | 🟢 |
   | AnyAPI | Llama 3.3 70B | 20 | 200 | ✅ | 🟡 |
   | Cerebras | Qwen3 235B | 30 | 14,400 | ✅ | 🟢 |
