@@ -1,12 +1,12 @@
 # awesome-free-llm-apis 🧠
 
-> A curated list of 27 permanently free LLM APIs - with rate limits, OpenAI SDK compatibility, available SDKs, speed tiers, and free model lists. No trial credits. No time-limited promos. No credit card required.
+> A curated list of 28 permanently free LLM APIs - with rate limits, OpenAI SDK compatibility, available SDKs, speed tiers, and free model lists. No trial credits. No time-limited promos. No credit card required.
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 ![Last Verified](https://img.shields.io/badge/last%20verified-March%202026-brightgreen)
 ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue)
 ![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey)
-![Providers](https://img.shields.io/badge/providers-27-orange)
+![Providers](https://img.shields.io/badge/providers-28-orange)
 
 **Keywords:** `free LLM API` · `free AI API` · `OpenAI compatible API` · `free GPT API` · `free Llama API` · `free inference API` · `LLM API key` · `no credit card AI API` · `free tier AI` · `open source LLM hosting`
 
@@ -124,7 +124,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 | Detail | Info |
 |---|---|
 | **Free Models** | decider-mini (decision model) |
-| **Rate Limits** | RPM Undocumented · about 25,000 documents/month across all models ([pricing](https://inola.ai/#pricing)) |
+| **Rate Limits** | RPM Undocumented · about 25,000 documents/month across all models, assuming 1,000-token documents; actual capacity depends on the model ([pricing](https://inola.ai/#pricing)) |
 | **OpenAI Compat** | ❌ No - own REST API at `https://api.inola.ai/v1` |
 | **SDKs** | REST |
 | **Speed Tier** | 🟡 Medium (default, not measured; no generated tokens, one forward pass per answer) |
@@ -463,7 +463,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 
   ## Quick Comparison — Free LLM APIs at a Glance
 
-  All 27 **free LLM API providers** side by side. Sorted by category (provider-first, then inference). Use this to pick the right free AI API for your use case before diving into the full entry above.
+  All 28 **free LLM API providers** side by side. Sorted by category (provider-first, then inference). Use this to pick the right free AI API for your use case before diving into the full entry above.
 
   | Provider | Best Free Model | RPM | RPD | OpenAI Compat | Speed |
   |---|---|---|---|---|---|
@@ -472,7 +472,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
   | Cohere | Command A | 20 | ~33/day | ⚠️ | 🟡 |
   | Zhipu AI | GLM-4.7-Flash | — | — | ✅ | 🟡 |
   | Merkium | ganymede-1.1 | 30 | Undocumented | ✅ | 🟡 |
-  | Inola | decider-mini | Undocumented | ~25,000 docs/month | ❌ | 🟡 |
+  | Inola | decider-mini | Undocumented | ~25,000 docs/month (1K-token docs) | ❌ | 🟡 |
   | Groq | Llama 3.3 70B | 30 | 14,400 | ✅ | 🟢 |
   | AnyAPI | Llama 3.3 70B | 20 | 200 | ✅ | 🟡 |
   | Cerebras | Qwen3 235B | 30 | 14,400 | ✅ | 🟢 |
