@@ -1,12 +1,12 @@
 # awesome-free-llm-apis 🧠
 
-> A curated list of 28 permanently free LLM APIs - with rate limits, OpenAI SDK compatibility, available SDKs, speed tiers, and free model lists. No trial credits. No time-limited promos. No credit card required.
+> A curated list of 31 permanently free LLM APIs - with rate limits, OpenAI SDK compatibility, available SDKs, speed tiers, and free model lists. No trial credits. No time-limited promos. No credit card required.
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 ![Last Verified](https://img.shields.io/badge/last%20verified-March%202026-brightgreen)
 ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue)
 ![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey)
-![Providers](https://img.shields.io/badge/providers-28-orange)
+![Providers](https://img.shields.io/badge/providers-31-orange)
 
 **Keywords:** `free LLM API` · `free AI API` · `OpenAI compatible API` · `free GPT API` · `free Llama API` · `free inference API` · `LLM API key` · `no credit card AI API` · `free tier AI` · `open source LLM hosting`
 
@@ -29,9 +29,9 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 ## Contents
 
 - [Provider APIs](#provider-apis) — companies that train or fine-tune their own models
-  - includes Google Gemini, Mistral AI, Cohere, Zhipu AI, Merkium, Inola
+  - includes Google Gemini, Mistral AI, Cohere, Zhipu AI, Merkium, Inola, OpenTyphoon
 - [Inference Providers](#inference-providers) — third-party platforms hosting open-weight models
-  - includes Groq, AnyAPI, Cerebras, OpenRouter, GitHub Models, NVIDIA NIM, Hugging Face, Cloudflare, Kluster AI, LLM7.io, OpenClaw AI, Pollinations AI, CrowLLM, UnoRouter, Api.Airforce, Requesty, Runcrate, NovAI, cheapllm.shop, Synap, Munito AI, Kado
+  - includes Groq, AnyAPI, Cerebras, OpenRouter, GitHub Models, NVIDIA NIM, Hugging Face, Cloudflare, Kluster AI, LLM7.io, OpenClaw AI, Pollinations AI, CrowLLM, UnoRouter, Api.Airforce, Requesty, Runcrate, NovAI, cheapllm.shop, Synap, Munito AI, Kado, Kilo AI Gateway, Plugsky
   - [Speed Tier Legend](#speed-tier-legend)
   - [Quick Comparison Table](#quick-comparison-table)
   - [Code Snippets](#code-snippets)
@@ -130,7 +130,21 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 | **Speed Tier** | 🟡 Medium (default, not measured; no generated tokens, one forward pass per answer) |
 
 ---
-  ## Inference Providers — Free Third-Party LLM Hosting
+  
+### [OpenTyphoon](https://opentyphoon.ai) 🇹🇭
+
+> Thai-first models from SCB 10X, free to use as a research showcase with a generous rate limit and no credit card, and usage data is collected to improve the models. Verified 12 December 2026.
+
+| Detail | Info |
+|---|---|
+| **Free Models** | typhoon-v2.5-30b-a3b-instruct (128K), typhoon-v2.1-12b-instruct (56K), plus Typhoon OCR and ASR |
+| **Rate Limits** | 5 req/sec, 200 RPM per text model, no daily cap published ([docs](https://docs.opentyphoon.ai/)) |
+| **OpenAI Compat** | ✅ Yes - `https://api.opentyphoon.ai/v1` |
+| **SDKs** | Python (via `openai`), JS/TS (via `openai`), REST |
+| **Speed Tier** | 🟡 Medium (default, not measured) |
+
+---
+## Inference Providers — Free Third-Party LLM Hosting
 
   Third-party platforms hosting open-weight models from various sources (Meta, Mistral, DeepSeek, etc.). These are **free AI inference APIs** — no need to self-host.
 
@@ -449,7 +463,37 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 
   ---
 
-  ## Speed Tier Legend
+  
+### [Kilo AI Gateway](https://kilo.ai/gateway) 🌐
+
+> Gateway with a permanent $0 free tier: models tagged `:free` and the `kilo-auto/free` router cost nothing, work anonymously, and need no credit card. Verified 12 December 2026.
+
+| Detail | Info |
+|---|---|
+| **Free Models** | Nemotron 3 Ultra 550B (`:free`), Nemotron 3.5 Super VL (`:free`), Ernie 5.5 Flash Preview (`:free`), Beam Free, Nemotron 3.5 Lightning (`:free`) + more rotating `:free` ids in the [live catalog](https://kilo.ai/docs/gateway/models-and-providers) |
+| **Rate Limits** | 200 requests/hour per IP on free models, anonymous or authenticated ([source](https://kilo.ai/docs/gateway/usage-and-billing)) |
+| **OpenAI Compat** | ✅ Yes - `https://ai-gateway.kilo.ai/api/v1` |
+| **SDKs** | Python (via `openai`), JS/TS (via `openai` or Vercel AI SDK), REST |
+| **Speed Tier** | 🟡 Medium - routes to various upstream providers, latency varies |
+
+> Some free models require data collection to be allowed, and `kilo-auto/free` may route to providers that log prompts and use them for improvement, including NVIDIA free endpoints under the NVIDIA API Trial Terms. Avoid sending personal or confidential prompts to free routes.
+
+---
+
+### [Plugsky](https://plugsky.com/pricing) 🌐
+
+> Flat-rate OpenAI-compatible API with a permanent $0 tier - explicitly not a trial - on two Nemotron-based models, no credit card required. Verified 12 December 2026.
+
+| Detail | Info |
+|---|---|
+| **Free Models** | plugsky-micro (Nemotron 3.5 Lightning 30B), plugsky-lite (vision) |
+| **Rate Limits** | 30 RPM, about 100 RPD / 50K tokens/day for new accounts, 1 concurrent, 32K input / 2K output ([pricing](https://plugsky.com/pricing)) |
+| **OpenAI Compat** | ✅ Yes - `https://api.plugsky.com/v1` |
+| **SDKs** | Python (via `openai`), JS/TS (via `openai`), REST |
+| **Speed Tier** | 🟡 Medium (default, not measured) |
+
+---
+## Speed Tier Legend
 
   | Tier | Typical Output Speed | Hardware |
   |---|---|---|
@@ -463,7 +507,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 
   ## Quick Comparison — Free LLM APIs at a Glance
 
-  All 28 **free LLM API providers** side by side. Sorted by category (provider-first, then inference). Use this to pick the right free AI API for your use case before diving into the full entry above.
+  All 31 **free LLM API providers** side by side. Sorted by category (provider-first, then inference). Use this to pick the right free AI API for your use case before diving into the full entry above.
 
   | Provider | Best Free Model | RPM | RPD | OpenAI Compat | Speed |
   |---|---|---|---|---|---|
@@ -473,7 +517,8 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
   | Zhipu AI | GLM-4.7-Flash | — | — | ✅ | 🟡 |
   | Merkium | ganymede-1.1 | 30 | Undocumented | ✅ | 🟡 |
   | Inola | decider-mini | Undocumented | ~25,000 docs/month (1K-token docs) | ❌ | 🟡 |
-  | Groq | Llama 3.3 70B | 30 | 14,400 | ✅ | 🟢 |
+  | OpenTyphoon | Typhoon 2.5 30B A3B | 200 | - | ✅ | 🟡 |
+| Groq | Llama 3.3 70B | 30 | 14,400 | ✅ | 🟢 |
   | AnyAPI | Llama 3.3 70B | 20 | 200 | ✅ | 🟡 |
   | Cerebras | Qwen3 235B | 30 | 14,400 | ✅ | 🟢 |
   | OpenRouter | Qwen3 Coder 480B | 20 | 200 | ✅ | 🟡 |
@@ -495,6 +540,8 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
   | Synap | qwen3-coder-30b | 10 | 10 | ✅ | 🟡 |
   | Munito AI | DeepSeek-V4-Flash | - | 2M-4M tokens/day | ✅ | 🔴 |
   | Kado | kado, kado-overflow | 60 | 1,000 | ✅ | 🟡 |
+| Kilo AI Gateway | Nemotron 3 Ultra 550B (free) | ~3.3 (200/hour) | 200/hour per IP | ✅ | 🟡 |
+| Plugsky | plugsky-micro | 30 | 100 | ✅ | 🟡 |
 
   > \* Mistral free tier is token-volume capped (1B tokens/month), not RPD capped.
 
@@ -545,6 +592,9 @@ PROVIDERS = {
     "novai":       ("https://aiapi-pro.com/v1",                           "glm-4.7-flash"),
 "munito": ("https://api.munito.ai/inference/v1", "deepseek-ai/deepseek-v4-flash"),
 "kado": ("https://api.kado.so/v1", "kado"),
+    "opentyphoon": ("https://api.opentyphoon.ai/v1", "typhoon-v2.5-30b-a3b-instruct"),
+    "kilo": ("https://ai-gateway.kilo.ai/api/v1", "kilo-auto/free"),
+    "plugsky": ("https://api.plugsky.com/v1", "plugsky-micro"),
 }
 ```
 
