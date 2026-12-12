@@ -29,7 +29,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 ## Contents
 
 - [Provider APIs](#provider-apis) — companies that train or fine-tune their own models
-  - includes Google Gemini, Mistral AI, Cohere, Zhipu AI, Merkium
+  - includes Google Gemini, Mistral AI, Cohere, Zhipu AI, Merkium, Inola
 - [Inference Providers](#inference-providers) — third-party platforms hosting open-weight models
   - includes Groq, AnyAPI, Cerebras, OpenRouter, GitHub Models, NVIDIA NIM, Hugging Face, Cloudflare, Kluster AI, LLM7.io, OpenClaw AI, Pollinations AI, CrowLLM, UnoRouter, Api.Airforce, Requesty, Runcrate, NovAI, cheapllm.shop, Synap, Munito AI, Kado
   - [Speed Tier Legend](#speed-tier-legend)
