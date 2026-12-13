@@ -1,12 +1,12 @@
 # awesome-free-llm-apis 🧠
 
-> A curated list of 31 permanently free LLM APIs - with rate limits, OpenAI SDK compatibility, available SDKs, speed tiers, and free model lists. No trial credits. No time-limited promos. No credit card required.
+> A curated list of 34 permanently free LLM APIs - with rate limits, OpenAI SDK compatibility, available SDKs, speed tiers, and free model lists. No trial credits. No time-limited promos. No credit card required.
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 ![Last Verified](https://img.shields.io/badge/last%20verified-March%202026-brightgreen)
 ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue)
 ![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey)
-![Providers](https://img.shields.io/badge/providers-31-orange)
+![Providers](https://img.shields.io/badge/providers-34-orange)
 
 **Keywords:** `free LLM API` · `free AI API` · `OpenAI compatible API` · `free GPT API` · `free Llama API` · `free inference API` · `LLM API key` · `no credit card AI API` · `free tier AI` · `open source LLM hosting`
 
@@ -31,7 +31,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 - [Provider APIs](#provider-apis) — companies that train or fine-tune their own models
   - includes Google Gemini, Mistral AI, Cohere, Zhipu AI, Merkium, Inola, OpenTyphoon
 - [Inference Providers](#inference-providers) — third-party platforms hosting open-weight models
-  - includes Groq, AnyAPI, Cerebras, OpenRouter, GitHub Models, NVIDIA NIM, Hugging Face, Cloudflare, Kluster AI, LLM7.io, OpenClaw AI, Pollinations AI, CrowLLM, UnoRouter, Api.Airforce, Requesty, Runcrate, NovAI, cheapllm.shop, Synap, Munito AI, Kado, Kilo AI Gateway, Plugsky
+  - includes Groq, AnyAPI, Cerebras, OpenRouter, GitHub Models, NVIDIA NIM, Hugging Face, Cloudflare, Kluster AI, LLM7.io, OpenClaw AI, Pollinations AI, CrowLLM, UnoRouter, Api.Airforce, Requesty, Runcrate, NovAI, cheapllm.shop, Synap, Munito AI, Kado, Kilo AI Gateway, Plugsky, BlockRun, OVHcloud AI Endpoints, AI Horde
   - [Speed Tier Legend](#speed-tier-legend)
   - [Quick Comparison Table](#quick-comparison-table)
   - [Code Snippets](#code-snippets)
@@ -493,6 +493,55 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 | **Speed Tier** | 🟡 Medium (default, not measured) |
 
 ---
+
+### [BlockRun](https://blockrun.ai) 🌐
+
+> Pay-per-call gateway with a free tier of 9 open-weight models that need no account, no wallet, no API key and no credit card. Verified 13 December 2026.
+
+| Detail | Info |
+| --- | --- |
+| **Free Models** | Nemotron 3 Ultra 550B, Nemotron 3.5 Lightning, Nemotron 3.5 Bolt, Nemotron 3.5 Super 120B, Nemotron 3 Nano Omni, StepFun Step 5 Preview, Inkling 2 Small, MiniMax M3.1 Flash, Poolside Laguna XS 2.1 (9 free models, lineup rotates, check `GET /v1/models` for `billing_mode: free`) |
+| **Rate Limits** | 10 RPM and 100 requests/hour per IP on free models ([source](https://blockrun.ai/docs/api-reference/rate-limits)) |
+| **OpenAI Compat** | ✅ Yes - `https://blockrun.ai/api/v1` with no key for free models, or `https://api.blockrun.ai/v1` with an API key |
+| **SDKs** | Python (`blockrun-llm`, or via `openai`), JS/TS (via `openai`), REST |
+| **Speed Tier** | 🟡 Medium (default, not measured) |
+
+> Free models are served on upstream free tiers whose terms may let the host use prompts to improve its service. Avoid sending personal or confidential prompts to free models.
+
+---
+
+### [OVHcloud AI Endpoints](https://docs.ovhcloud.com/en/guides/public-cloud/ai-machine-learning/ai-endpoints-getting-started) 🇫🇷
+
+> Open-weight models hosted in the EU by OVHcloud, callable anonymously with no account and no credit card at 2 requests per minute per IP per model. Verified 13 December 2026.
+
+| Detail | Info |
+| --- | --- |
+| **Free Models** | gpt-oss-120b, Qwen3.5-397B-A17B, Qwen3.8-27B, Mistral Small 3.2 24B, DeepSeek V4.1 Flash + more open-weight models in the catalog, via anonymous access |
+| **Rate Limits** | 2 RPM per IP per model anonymous ([source](https://docs.ovhcloud.com/en/guides/public-cloud/ai-machine-learning/ai-endpoints-troubleshooting)) |
+| **OpenAI Compat** | ✅ Yes - `https://oai.endpoints.kepler.ai.cloud.ovh.net/v1` |
+| **SDKs** | Python (via `openai`), JS/TS (via `openai`), REST |
+| **Speed Tier** | 🟡 Medium (default, not measured) |
+
+> The 400 RPM authenticated limit is not free: an API key needs a Public Cloud project with a payment method, and catalog models are then billed per token. The no-card route is the anonymous 2 RPM limit. OVHcloud says it does not store user data.
+
+---
+
+### [AI Horde](https://aihorde.net/) 🌐
+
+> Community volunteer GPU network for free text and image generation, with an OpenAI-compatible front and an anonymous key, no account and no credit card. Verified 13 December 2026.
+
+| Detail | Info |
+| --- | --- |
+| **Free Models** | Rotating open models served by online workers, for example Meta Llama 3.1 8B Instruct; check `GET /v1/models` for models with workers online |
+| **Rate Limits** | Undocumented - queue based, priority by kudos, anonymous key `0000000000` gets lowest priority, free token allowances apply ([source](https://haidra-org.github.io/AI-Horde/tutorial/first_chat_completion/)) |
+| **OpenAI Compat** | ✅ Yes - `https://oai.aihorde.net/v1` |
+| **SDKs** | Python (via `openai`), JS/TS (via `openai`), REST |
+| **Speed Tier** | 🔴 Slow - volunteer queues, waits vary and requests can expire |
+
+> Prompts are processed on volunteer machines, and worker operators can potentially access the prompts sent to their workers. Do not send personal or confidential prompts.
+
+---
+
 ## Speed Tier Legend
 
   | Tier | Typical Output Speed | Hardware |
@@ -507,7 +556,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 
   ## Quick Comparison — Free LLM APIs at a Glance
 
-  All 31 **free LLM API providers** side by side. Sorted by category (provider-first, then inference). Use this to pick the right free AI API for your use case before diving into the full entry above.
+  All 34 **free LLM API providers** side by side. Sorted by category (provider-first, then inference). Use this to pick the right free AI API for your use case before diving into the full entry above.
 
   | Provider | Best Free Model | RPM | RPD | OpenAI Compat | Speed |
   |---|---|---|---|---|---|
@@ -542,6 +591,9 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
   | Kado | kado, kado-overflow | 60 | 1,000 | ✅ | 🟡 |
 | Kilo AI Gateway | Nemotron 3 Ultra 550B (free) | ~3.3 (200/hour) | 200/hour per IP | ✅ | 🟡 |
 | Plugsky | plugsky-micro | 30 | 100 | ✅ | 🟡 |
+| BlockRun | Nemotron 3 Ultra 550B (free) | 10 | 100/hour per IP | ✅ | 🟡 |
+| OVHcloud AI Endpoints | gpt-oss-120b (anonymous) | 2/model | Undocumented | ✅ | 🟡 |
+| AI Horde | Llama 3.1 8B (rotating) | Undocumented | Undocumented | ✅ | 🔴 |
 
   > \* Mistral free tier is token-volume capped (1B tokens/month), not RPD capped.
 
@@ -595,6 +647,9 @@ PROVIDERS = {
     "opentyphoon": ("https://api.opentyphoon.ai/v1", "typhoon-v2.5-30b-a3b-instruct"),
     "kilo": ("https://ai-gateway.kilo.ai/api/v1", "kilo-auto/free"),
     "plugsky": ("https://api.plugsky.com/v1", "plugsky-micro"),
+    "blockrun": ("https://blockrun.ai/api/v1", "nvidia/nemotron-3.5-bolt"),
+    "ovhcloud": ("https://oai.endpoints.kepler.ai.cloud.ovh.net/v1", "gpt-oss-120b"),
+    "ai-horde": ("https://oai.aihorde.net/v1", "koboldcpp/Meta-Llama-3.1-8B-Instruct"),
 }
 ```
 
