@@ -152,15 +152,15 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 
   ### [Groq](https://console.groq.com/keys) 🇺🇸
 
-  > Fastest free inference available. Runs on custom LPU (Language Processing Unit) hardware. Drop-in OpenAI replacement.
+  > Runs on custom LPUs (Language Processing Units). The [OpenAI-compatible endpoint](https://console.groq.com/docs/openai) supports the Python and JavaScript clients.
 
   | Detail | Info |
   |---|---|
-  | **Free Models** | Llama 3.3 70B, Llama 4 Scout, Llama 4 Maverick, Gemma 2 9B, Kimi K2, Qwen QwQ 32B + 17 more |
-  | **Rate Limits** | 30 RPM · 14,400 RPD · 6,000 TPM (varies by model) |
+  | **Free Models** | GPT-OSS 120B, GPT-OSS 20B, Qwen3.8 27B |
+  | **Rate Limits** | GPT-OSS 120B: 30 RPM · 1,000 RPD · 8,000 TPM · 200,000 tokens/day ([free plan limits by model](https://console.groq.com/docs/rate-limits)) |
   | **OpenAI Compat** | ✅ Yes — `https://api.groq.com/openai/v1` |
   | **SDKs** | Python (`groq`), JS/TS (`groq`), REST |
-  | **Speed Tier** | 🟢 Fast — LPU hardware, consistently 300–500 tok/sec |
+  | **Speed Tier** | 🟢 Fast — [Groq lists 500 tokens/sec for GPT-OSS 120B](https://console.groq.com/docs/models) |
 
   ---
 
@@ -567,7 +567,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
   | Merkium | ganymede-1.1 | 30 | Undocumented | ✅ | 🟡 |
   | Inola | decider-mini | Undocumented | ~25,000 docs/month (1K-token docs) | ❌ | 🟡 |
   | OpenTyphoon | Typhoon 2.5 30B A3B | 200 | - | ✅ | 🟡 |
-| Groq | Llama 3.3 70B | 30 | 14,400 | ✅ | 🟢 |
+| Groq | GPT-OSS 120B | 30 | 1,000 | ✅ | 🟢 |
   | AnyAPI | Llama 3.3 70B | 20 | 200 | ✅ | 🟡 |
   | Cerebras | Qwen3 235B | 30 | 14,400 | ✅ | 🟢 |
   | OpenRouter | Qwen3 Coder 480B | 20 | 200 | ✅ | 🟡 |
@@ -613,7 +613,7 @@ API_KEY  = "your-groq-key"
 client = OpenAI(api_key=API_KEY, base_url=BASE_URL)
 
 response = client.chat.completions.create(
-    model="llama-3.3-70b-versatile",           # change model per provider
+    model="openai/gpt-oss-120b",              # change model per provider
     messages=[{"role": "user", "content": "Hello!"}],
 )
 
@@ -624,7 +624,7 @@ print(response.choices[0].message.content)
 
 ```python
 PROVIDERS = {
-    "groq":        ("https://api.groq.com/openai/v1",                     "llama-3.3-70b-versatile"),
+    "groq":        ("https://api.groq.com/openai/v1",                     "openai/gpt-oss-120b"),
     "anyapi":      ("https://api.anyapi.ai/v1",                           "meta-llama/llama-3.3-70b-instruct"),
     "cerebras":    ("https://api.cerebras.ai/v1",                         "llama-3.3-70b"),
     "openrouter":  ("https://openrouter.ai/api/v1",                       "meta-llama/llama-3.3-70b-instruct:free"),
@@ -675,7 +675,7 @@ Looking for something specific? These searches might help:
 - **Free API with no sign-up** → see [Pollinations AI](#pollinations-ai)
 - **Free LLM API for images** → see [Pollinations AI](#pollinations-ai)
 - **Free LLM API for Europe** → see [Mistral AI](#mistral-ai) (EU-based, no region block)
-- **Free Llama API** → Groq, Cerebras, OpenRouter, GitHub Models all offer free Llama 3.3 70B
+- **Free Llama API** → Cerebras, OpenRouter, GitHub Models all offer free Llama 3.3 70B
 - **Free DeepSeek API** → OpenRouter, Kluster AI, LLM7.io, GitHub Models
 - **Which keyless endpoints are answering right now** → [stillworks](https://stillworks.supercapybara.com) — Directories list. We check. Endpoints probed on a schedule with a real chat completion, failures published next to the successes
 - **How to tell if a cheap reseller is actually serving the model you asked for** → [free-ai-api-list](https://github.com/robertclaw496-alt/free-ai-api-list#%D0%BA%D0%B0%D0%BA-%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%B8%D1%82%D1%8C-%D1%87%D1%82%D0%BE-%D0%BF%D1%80%D0%BE%D0%B2%D0%B0%D0%B9%D0%B4%D0%B5%D1%80-%D0%BE%D1%82%D0%B4%D0%B0%D1%91%D1%82-%D0%B7%D0%B0%D1%8F%D0%B2%D0%BB%D0%B5%D0%BD%D0%BD%D1%83%D1%8E-%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C) — two heuristics you can run yourself with curl and jq: ask for a hard token cap (check `completion_tokens`, not `finish_reason`) and compare replies across model names at temperature 0. Neither is proof on its own; the section explains what corroborates a suspicion
