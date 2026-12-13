@@ -542,6 +542,20 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 
 ---
 
+### [aichat.fyi](https://aichat.fyi) 🇺🇸
+
+> Permanent free open-weight LLM API and universal localhost proxy (`proxy.mjs`) requiring no signup, no credit card, and no API key via lightweight SHA-256 proof-of-work.
+
+| Detail | Info |
+|---|---|
+| **Free Models** | `staccs/Qwen3.5-9B-Ablit-Qwencoin-GGUF` (live open-weight worker, plus alias routing for OpenAI/Anthropic/OpenRouter clients) |
+| **Rate Limits** | Lightweight per-request SHA-256 micro-PoW (no daily credit expiry, no signup, no card) |
+| **OpenAI Compat** | ✅ Yes (`https://aichat.fyi/v1`, plus Anthropic `/v1/messages`, OpenRouter `/openrouter/v1`, and local `proxy.mjs` for Ollama) |
+| **SDKs** | Python (via `openai` or `anthropic`), JS/TS (via `openai`, `anthropic`, or `proxy.mjs`), REST, MCP (`https://aichat.fyi/mcp`) |
+| **Speed Tier** | 🟡 Medium (GPU-hosted open-weight streaming SSE) |
+
+---
+
 ## Speed Tier Legend
 
   | Tier | Typical Output Speed | Hardware |
