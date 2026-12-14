@@ -581,7 +581,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
   | Merkium | ganymede-1.1 | 30 | Undocumented | ✅ | 🟡 |
   | Inola | decider-mini | Undocumented | ~25,000 docs/month (1K-token docs) | ❌ | 🟡 |
   | OpenTyphoon | Typhoon 2.5 30B A3B | 200 | - | ✅ | 🟡 |
-| Groq | GPT-OSS 120B | 30 | 1,000 | ✅ Yes — `https://api.groq.com/openai/v1` | 🟢 |
+| Groq | GPT-OSS 120B | 30 | 1,000 | ✅ | 🟢 |
   | AnyAPI | Llama 3.3 70B | 20 | 200 | ✅ | 🟡 |
   | Cerebras | Qwen3 235B | 30 | 14,400 | ✅ | 🟢 |
   | OpenRouter | Qwen3 Coder 480B | 20 | 200 | ✅ | 🟡 |
