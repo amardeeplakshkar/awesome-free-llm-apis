@@ -1,12 +1,12 @@
 # awesome-free-llm-apis 🧠
 
-> A curated list of 34 permanently free LLM APIs - with rate limits, OpenAI SDK compatibility, available SDKs, speed tiers, and free model lists. No trial credits. No time-limited promos. No credit card required.
+> A curated list of 35 permanently free LLM APIs - with rate limits, OpenAI SDK compatibility, available SDKs, speed tiers, and free model lists. No trial credits. No time-limited promos. No credit card required.
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 ![Last Verified](https://img.shields.io/badge/last%20verified-March%202026-brightgreen)
 ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue)
 ![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey)
-![Providers](https://img.shields.io/badge/providers-34-orange)
+![Providers](https://img.shields.io/badge/providers-35-orange)
 
 **Keywords:** `free LLM API` · `free AI API` · `OpenAI compatible API` · `free GPT API` · `free Llama API` · `free inference API` · `LLM API key` · `no credit card AI API` · `free tier AI` · `open source LLM hosting`
 
@@ -31,7 +31,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 - [Provider APIs](#provider-apis) — companies that train or fine-tune their own models
   - includes Google Gemini, Mistral AI, Cohere, Zhipu AI, Merkium, Inola, OpenTyphoon
 - [Inference Providers](#inference-providers) — third-party platforms hosting open-weight models
-  - includes Groq, AnyAPI, Cerebras, OpenRouter, GitHub Models, NVIDIA NIM, Hugging Face, Cloudflare, Kluster AI, LLM7.io, OpenClaw AI, Pollinations AI, CrowLLM, UnoRouter, Api.Airforce, Requesty, Runcrate, NovAI, cheapllm.shop, Synap, Munito AI, Kado, Kilo AI Gateway, Plugsky, BlockRun, OVHcloud AI Endpoints, AI Horde
+  - includes Groq, AnyAPI, Cerebras, OpenRouter, GitHub Models, NVIDIA NIM, Hugging Face, Cloudflare, Kluster AI, LLM7.io, OpenClaw AI, Pollinations AI, CrowLLM, UnoRouter, Api.Airforce, Requesty, Runcrate, NovAI, cheapllm.shop, Synap, Munito AI, Kado, Kilo AI Gateway, Plugsky, BlockRun, OVHcloud AI Endpoints, AI Horde, aichat.fyi
   - [Speed Tier Legend](#speed-tier-legend)
   - [Quick Comparison Table](#quick-comparison-table)
   - [Code Snippets](#code-snippets)
@@ -550,7 +550,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 |---|---|
 | **Free Models** | `staccs/Qwen3.5-9B-Ablit-Qwencoin-GGUF` (live open-weight worker, plus alias routing for OpenAI/Anthropic/OpenRouter clients) |
 | **Rate Limits** | Lightweight per-request SHA-256 micro-PoW (no daily credit expiry, no signup, no card) |
-| **OpenAI Compat** | ✅ Yes (`https://aichat.fyi/v1`, plus Anthropic `/v1/messages`, OpenRouter `/openrouter/v1`, and local `proxy.mjs` for Ollama) |
+| **OpenAI Compat** | ⚠️ Partial - free requests need the proof-of-work header via `proxy.mjs`, so not `base_url` alone (`https://aichat.fyi/v1`, plus Anthropic `/v1/messages` and OpenRouter `/openrouter/v1`) |
 | **SDKs** | Python (via `openai` or `anthropic`), JS/TS (via `openai`, `anthropic`, or `proxy.mjs`), REST, MCP (`https://aichat.fyi/mcp`) |
 | **Speed Tier** | 🟡 Medium (GPU-hosted open-weight streaming SSE) |
 
@@ -570,7 +570,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 
   ## Quick Comparison — Free LLM APIs at a Glance
 
-  All 34 **free LLM API providers** side by side. Sorted by category (provider-first, then inference). Use this to pick the right free AI API for your use case before diving into the full entry above.
+  All 35 **free LLM API providers** side by side. Sorted by category (provider-first, then inference). Use this to pick the right free AI API for your use case before diving into the full entry above.
 
   | Provider | Best Free Model | RPM | RPD | OpenAI Compat | Speed |
   |---|---|---|---|---|---|
@@ -608,6 +608,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 | BlockRun | Nemotron 3 Ultra 550B (free) | 10 | 100/hour per IP | ✅ | 🟡 |
 | OVHcloud AI Endpoints | gpt-oss-120b (anonymous) | 2/model | Undocumented | ✅ | 🟡 |
 | AI Horde | Llama 3.1 8B (rotating) | Undocumented | Undocumented | ✅ | 🔴 |
+|aichat.fyi | staccs/Qwen3.5-9B-Ablit-Qwencoin-GGUF | Undocumented | Undocumented | ⚠️ | 🟡 |
 
   > \* Mistral free tier is token-volume capped (1B tokens/month), not RPD capped.
 
