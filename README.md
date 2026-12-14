@@ -1,12 +1,12 @@
 # Best Free LLM APIs - awesome-free-llm-apis 🧠
 
-> A curated list of 35 permanently free LLM APIs - with rate limits, OpenAI SDK compatibility, available SDKs, speed tiers, and free model lists. No trial credits. No time-limited promos. No credit card required. Built for developers building AI apps on a free tier, with entries verified against official provider documentation.
+> A curated list of 37 permanently free LLM APIs - with rate limits, OpenAI SDK compatibility, available SDKs, speed tiers, and free model lists. No trial credits. No time-limited promos. No credit card required. Built for developers building AI apps on a free tier, with entries verified against official provider documentation.
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
-![Last Verified](https://img.shields.io/badge/last%20verified-March%202026-brightgreen)
+![Updated](https://img.shields.io/badge/updated-December%202026-brightgreen)
 ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue)
 ![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey)
-![Providers](https://img.shields.io/badge/providers-35-orange)
+![Providers](https://img.shields.io/badge/providers-37-orange)
 
 **Keywords:** `free LLM API` · `free AI API` · `OpenAI compatible API` · `free GPT API` · `free Llama API` · `free inference API` · `LLM API key` · `no credit card AI API` · `free tier AI` · `open source LLM hosting`
 
@@ -14,7 +14,7 @@
 
 ## Why This List - The Most Detailed Free LLM API Directory
 
-Most "free LLM API" lists give you a name and a link. This one gives you everything you need to decide *before* you sign up — so you're not hunting across 13 different docs pages to compare rate limits, SDK support, and OpenAI compatibility:
+Most "free LLM API" lists give you a name and a link. This one gives you everything you need to decide *before* you sign up — so you're not hunting across dozens of different docs pages to compare rate limits, SDK support, and OpenAI compatibility:
 
 | Column | What it means |
 |---|---|
@@ -31,7 +31,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 - [Provider APIs](#provider-apis) — companies that train or fine-tune their own models
   - includes Google Gemini, Mistral AI, Cohere, Zhipu AI, Merkium, Inola, OpenTyphoon
 - [Inference Providers](#inference-providers) — third-party platforms hosting open-weight models
-  - includes Groq, AnyAPI, Cerebras, OpenRouter, GitHub Models, NVIDIA NIM, Hugging Face, Cloudflare, Kluster AI, LLM7.io, OpenClaw AI, Pollinations AI, CrowLLM, UnoRouter, Api.Airforce, Requesty, Runcrate, NovAI, cheapllm.shop, Synap, Munito AI, Kado, Kilo AI Gateway, Plugsky, BlockRun, OVHcloud AI Endpoints, AI Horde, aichat.fyi
+  - includes Groq, AnyAPI, Cerebras, OpenRouter, GitHub Models, NVIDIA NIM, Hugging Face, Cloudflare, Kluster AI, LLM7.io, OpenClaw AI, Pollinations AI, CrowLLM, UnoRouter, Api.Airforce, Requesty, Runcrate, NovAI, cheapllm.shop, Synap, Munito AI, Kado, Kilo AI Gateway, Plugsky, BlockRun, OVHcloud AI Endpoints, AI Horde, aichat.fyi, FreeInference, Mixlayer
   - [Speed Tier Legend](#speed-tier-legend)
   - [Quick Comparison Table](#quick-comparison-table)
   - [Code Snippets](#code-snippets)
@@ -553,6 +553,28 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 | **OpenAI Compat** | ⚠️ Partial - free requests need the proof-of-work header via `proxy.mjs`, so not `base_url` alone (`https://aichat.fyi/v1`, plus Anthropic `/v1/messages` and OpenRouter `/openrouter/v1`) |
 | **SDKs** | Python (via `openai` or `anthropic`), JS/TS (via `openai`, `anthropic`, or `proxy.mjs`), REST, MCP (`https://aichat.fyi/mcp`) |
 | **Speed Tier** | 🟡 Medium (GPU-hosted open-weight streaming SSE) |
+---
+### [FreeInference](https://freeinference.org) 🇺🇸
+> Free OpenAI-compatible API from Harvard SEAS MadSys Lab, built for the research community. Email sign-up, no credit card, and a daily quota that renews at 00:00 UTC. Verified 14 December 2026.
+| Detail | Info |
+|---|---|
+| **Free Models** | glm-5.3-flash (1M context, text + image), deepseek-v4-flash (1M), qwen3.6-35b (262K, text + image + video), bge-m3 (embeddings) |
+| **Rate Limits** | Daily quota, amount Undocumented; renews 00:00 UTC and auto-adjusts with usage and system load ([source](https://doc.freeinference.org/_sources/models.md.txt)) |
+| **OpenAI Compat** | ✅ Yes - `https://freeinference.org/v1` |
+| **SDKs** | Python (via `openai`), JS/TS (via `openai`), REST |
+| **Speed Tier** | 🟡 Medium (default, not measured) |
+> Experimental research service for research and prototyping; quotas and model access can change with capacity. Models marked Free work for every account; Pro models need a Pro account.
+---
+### [Mixlayer](https://www.mixlayer.com/inference/serverless) 🌐
+> Serverless inference for open models with one free, rate-limited Qwen model that needs no prepaid credit and no credit card. Verified 14 December 2026.
+| Detail | Info |
+|---|---|
+| **Free Models** | qwen/qwen3.5-4b-free (Qwen 3.5 4B, vision-capable) |
+| **Rate Limits** | Undocumented - per-organization, per-model RPM/TPM, values not published ([source](https://docs.mixlayer.com/credits-and-limits)) |
+| **OpenAI Compat** | ✅ Yes - `https://mixlayer.ai/v1` |
+| **SDKs** | Python (via `openai`), JS/TS (via `openai`), REST |
+| **Speed Tier** | 🟡 Medium (default, not measured) |
+> Paid models are pay-as-you-go from a prepaid or post-paid balance; free models do not require prepaid credit.
 
 ---
 
@@ -570,7 +592,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 
   ## Quick Comparison — Free LLM APIs at a Glance
 
-  All 35 **free LLM API providers** side by side. Sorted by category (provider-first, then inference). Use this to pick the right free AI API for your use case before diving into the full entry above.
+  All 37 **free LLM API providers** side by side. Sorted by category (provider-first, then inference). Use this to pick the right free AI API for your use case before diving into the full entry above.
 
   | Provider | Best Free Model | RPM | RPD | OpenAI Compat | Speed |
   |---|---|---|---|---|---|
@@ -609,6 +631,8 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 | OVHcloud AI Endpoints | gpt-oss-120b (anonymous) | 2/model | Undocumented | ✅ | 🟡 |
 | AI Horde | Llama 3.1 8B (rotating) | Undocumented | Undocumented | ✅ | 🔴 |
 |aichat.fyi | staccs/Qwen3.5-9B-Ablit-Qwencoin-GGUF | Undocumented | Undocumented | ⚠️ | 🟡 |
+| FreeInference | GLM-5.3 Flash | Undocumented | daily quota, amount Undocumented | ✅ | 🟡 |
+| Mixlayer | Qwen 3.5 4B (free) | Undocumented | Undocumented | ✅ | 🟡 |
 
   > \* Mistral free tier is token-volume capped (1B tokens/month), not RPD capped.
 
@@ -665,6 +689,8 @@ PROVIDERS = {
     "blockrun": ("https://blockrun.ai/api/v1", "nvidia/nemotron-3.5-bolt"),
     "ovhcloud": ("https://oai.endpoints.kepler.ai.cloud.ovh.net/v1", "gpt-oss-120b"),
     "ai-horde": ("https://oai.aihorde.net/v1", "koboldcpp/Meta-Llama-3.1-8B-Instruct"),
+    "freeinference": ("https://freeinference.org/v1", "glm-5.3-flash"),
+    "mixlayer": ("https://mixlayer.ai/v1", "qwen/qwen3.5-4b-free"),
 }
 ```
 
