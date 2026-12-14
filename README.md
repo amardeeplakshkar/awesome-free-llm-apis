@@ -1,6 +1,6 @@
-# awesome-free-llm-apis 🧠
+# Best Free LLM APIs - awesome-free-llm-apis 🧠
 
-> A curated list of 35 permanently free LLM APIs - with rate limits, OpenAI SDK compatibility, available SDKs, speed tiers, and free model lists. No trial credits. No time-limited promos. No credit card required.
+> A curated list of 35 permanently free LLM APIs - with rate limits, OpenAI SDK compatibility, available SDKs, speed tiers, and free model lists. No trial credits. No time-limited promos. No credit card required. Built for developers building AI apps on a free tier, with entries verified against official provider documentation.
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 ![Last Verified](https://img.shields.io/badge/last%20verified-March%202026-brightgreen)
@@ -12,7 +12,7 @@
 
 ---
 
-## Why This List — The Most Detailed Free LLM API Directory
+## Why This List - The Most Detailed Free LLM API Directory
 
 Most "free LLM API" lists give you a name and a link. This one gives you everything you need to decide *before* you sign up — so you're not hunting across 13 different docs pages to compare rate limits, SDK support, and OpenAI compatibility:
 
@@ -700,6 +700,49 @@ Looking for something specific? These searches might help:
 - **Which free Groq limit runs out first?** → [MeetNewAI’s worked example](https://meetnewai.com/free-tokens#credit-sample) — at 2,500 counted tokens per call, GPT-OSS 120B reaches its 200,000-token daily limit after 80 calls, well before the 1,000-request cap.
 
 ---
+
+## Related Lists
+
+More curated awesome lists from the same author:
+
+### AI agents and automation
+
+- [awesome-ai-agents](https://github.com/amardeeplakshkar/awesome-ai-agents) - AI agents and agent frameworks
+- [awesome-long-running-ai-agents](https://github.com/amardeeplakshkar/awesome-long-running-ai-agents) - long-running autonomous AI agents
+- [awesome-local-ai-coworkers](https://github.com/amardeeplakshkar/awesome-local-ai-coworkers) - local AI coworker tools
+- [awesome-ai-agent-chatbots](https://github.com/amardeeplakshkar/awesome-ai-agent-chatbots) - AI agent chatbots
+- [awesome-ai-email-agents](https://github.com/amardeeplakshkar/awesome-ai-email-agents) - AI email agents
+- [awesome-ai-game-agents](https://github.com/amardeeplakshkar/awesome-ai-game-agents) - AI agents for games
+- [awesome-agent-search-tools](https://github.com/amardeeplakshkar/awesome-agent-search-tools) - search tools for AI agents
+- [awesome-agent-browser-tools](https://github.com/amardeeplakshkar/awesome-agent-browser-tools) - browser tools for AI agents
+- [awesome-generative-ui-for-agents](https://github.com/amardeeplakshkar/awesome-generative-ui-for-agents) - generative UI for agents
+
+### Coding agents and developer tools
+
+- [awesome-remote-coding-agents](https://github.com/amardeeplakshkar/awesome-remote-coding-agents) - remote coding agents
+- [awesome-cursor-coding-plugins](https://github.com/amardeeplakshkar/awesome-cursor-coding-plugins) - Cursor coding plugins
+- [awesome-claude-code-agent-skills](https://github.com/amardeeplakshkar/awesome-claude-code-agent-skills) - Claude Code agent skills
+- [awesome-coding-agent-video-tools](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools) - video tools for coding agents
+- [awesome-agent-secrets-management](https://github.com/amardeeplakshkar/awesome-agent-secrets-management) - secrets management for agents
+- [awesome-free-dev-tools](https://github.com/amardeeplakshkar/awesome-free-dev-tools) - free developer tools
+
+### Free tools and resources
+
+- [awesome-free-ai-tools](https://github.com/amardeeplakshkar/awesome-free-ai-tools) - free AI tools
+- [awesome-free-hosting](https://github.com/amardeeplakshkar/awesome-free-hosting) - free hosting services
+- [awesome-free-design-resources](https://github.com/amardeeplakshkar/awesome-free-design-resources) - free design resources
+- [awesome-no-signup-tools](https://github.com/amardeeplakshkar/awesome-no-signup-tools) - tools with no sign-up
+- [awesome-browser-extensions](https://github.com/amardeeplakshkar/awesome-browser-extensions) - browser extensions
+- [awesome-open-source-alternatives](https://github.com/amardeeplakshkar/awesome-open-source-alternatives) - open source alternatives
+
+### More awesome lists
+
+- [awesome-run-llms-locally](https://github.com/amardeeplakshkar/awesome-run-llms-locally) - run LLMs locally
+- [awesome-ai-diagram-tools](https://github.com/amardeeplakshkar/awesome-ai-diagram-tools) - AI diagram tools
+- [awesome-ai-agent-3d-tools](https://github.com/amardeeplakshkar/awesome-ai-agent-3d-tools) - 3D tools for AI agents
+- [awesome-ai-image-editing-tools](https://github.com/amardeeplakshkar/awesome-ai-image-editing-tools) - AI image editing tools
+- [awesome-github-profile-tools](https://github.com/amardeeplakshkar/awesome-github-profile-tools) - GitHub profile tools
+- [awesome-weekend-project-ideas](https://github.com/amardeeplakshkar/awesome-weekend-project-ideas) - weekend project ideas
 
 ## Contributing to awesome-free-llm-apis
 
