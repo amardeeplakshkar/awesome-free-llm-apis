@@ -556,6 +556,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 ---
 ### [FreeInference](https://freeinference.org) 🇺🇸
 > Free OpenAI-compatible API from Harvard SEAS MadSys Lab, built for the research community. Email sign-up, no credit card, and a daily quota that renews at 00:00 UTC. Verified 14 December 2026.
+
 | Detail | Info |
 |---|---|
 | **Free Models** | glm-5.3-flash (1M context, text + image), deepseek-v4-flash (1M), qwen3.6-35b (262K, text + image + video), bge-m3 (embeddings) |
@@ -563,10 +564,12 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 | **OpenAI Compat** | ✅ Yes - `https://freeinference.org/v1` |
 | **SDKs** | Python (via `openai`), JS/TS (via `openai`), REST |
 | **Speed Tier** | 🟡 Medium (default, not measured) |
+
 > Experimental research service for research and prototyping; quotas and model access can change with capacity. Models marked Free work for every account; Pro models need a Pro account.
 ---
 ### [Mixlayer](https://www.mixlayer.com/inference/serverless) 🌐
 > Serverless inference for open models with one free, rate-limited Qwen model that needs no prepaid credit and no credit card. Verified 14 December 2026.
+
 | Detail | Info |
 |---|---|
 | **Free Models** | qwen/qwen3.5-4b-free (Qwen 3.5 4B, vision-capable) |
@@ -574,6 +577,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 | **OpenAI Compat** | ✅ Yes - `https://mixlayer.ai/v1` |
 | **SDKs** | Python (via `openai`), JS/TS (via `openai`), REST |
 | **Speed Tier** | 🟡 Medium (default, not measured) |
+
 > Paid models are pay-as-you-go from a prepaid or post-paid balance; free models do not require prepaid credit.
 
 ---
