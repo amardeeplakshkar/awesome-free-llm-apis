@@ -157,7 +157,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
   | Detail | Info |
   |---|---|
   | **Free Models** | GPT-OSS 120B, GPT-OSS 20B, Qwen3.8 27B |
-  | **Rate Limits** | GPT-OSS 120B: 30 RPM · 1,000 RPD · 8,000 TPM · 200,000 tokens/day ([free plan limits by model](https://console.groq.com/docs/rate-limits)) |
+  | **Rate Limits** | GPT-OSS 120B: 10 RPM · 100 RPD · 8,000 TPM · 200,000 tokens/day ([free plan limits by model](https://console.groq.com/docs/rate-limits)) |
   | **OpenAI Compat** | ✅ Yes — `https://api.groq.com/openai/v1` |
   | **SDKs** | Python (`groq`), JS/TS (`groq`), REST |
   | **Speed Tier** | 🟢 Fast — [Groq lists 500 tokens/sec for GPT-OSS 120B](https://console.groq.com/docs/models) |
@@ -607,7 +607,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
   | Merkium | ganymede-1.1 | 30 | Undocumented | ✅ | 🟡 |
   | Inola | decider-mini | Undocumented | ~25,000 docs/month (1K-token docs) | ❌ | 🟡 |
   | OpenTyphoon | Typhoon 2.5 30B A3B | 200 | - | ✅ | 🟡 |
-| Groq | GPT-OSS 120B | 30 | 1,000 | ✅ | 🟢 |
+| Groq | GPT-OSS 120B | 10 | 100 | ✅ | 🟢 |
   | AnyAPI | Llama 3.3 70B | 20 | 200 | ✅ | 🟡 |
   | Cerebras | Qwen3 235B | 30 | 14,400 | ✅ | 🟢 |
   | OpenRouter | Qwen3 Coder 480B | 20 | 200 | ✅ | 🟡 |
@@ -727,7 +727,7 @@ Looking for something specific? These searches might help:
 - **Weekday-updated tracker of free LLM API tokens** → [Free LLM API Tokens](https://freellmapi.link) — weekday-updated tracker of 100+ free/free-tier LLM APIs with OpenAI compatibility, tokens/day and rate limits
 - **Compare free LLM APIs across 70+ providers** → [freellm.site](https://www.freellm.site) — Open-source (MIT) directory of free LLM API tiers with rate limits, context windows and credit-card requirements; data published as JSON
 - **Free LLM APIs, each entry dated and sourced** → [freellmapihub.com](https://freellmapihub.com) — Open-source (MIT) dataset of 62 free LLM and AI-model APIs, each with its last-verified date and a link to the provider's own docs; ongoing free tiers listed apart from trial credits, with no-card, no-phone and commercial-use flags; JSON API and CSV
-- **Which free Groq limit runs out first?** → [MeetNewAI’s worked example](https://meetnewai.com/free-tokens#credit-sample) — at 2,500 counted tokens per call, GPT-OSS 120B reaches its 200,000-token daily limit after 80 calls, well before the 1,000-request cap.
+- **Which free Groq limit runs out first?** → [MeetNewAI’s worked example](https://meetnewai.com/free-tokens#credit-sample) — at 2,500 counted tokens per call, GPT-OSS 120B reaches its 200,000-token daily limit after 80 calls, before the 100-request cap.
 
 ---
 
