@@ -1,12 +1,12 @@
 # Best Free LLM APIs - awesome-free-llm-apis 🧠
 
-> A curated list of 37 permanently free LLM APIs - with rate limits, OpenAI SDK compatibility, available SDKs, speed tiers, and free model lists. No trial credits. No time-limited promos. No credit card required. Built for developers building AI apps on a free tier, with entries verified against official provider documentation.
+> A curated list of 39 permanently free LLM APIs - with rate limits, OpenAI SDK compatibility, available SDKs, speed tiers, and free model lists. No trial credits. No time-limited promos. No credit card required. Built for developers building AI apps on a free tier, with entries verified against official provider documentation.
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 ![Updated](https://img.shields.io/badge/updated-December%202026-brightgreen)
 ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue)
 ![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey)
-![Providers](https://img.shields.io/badge/providers-37-orange)
+![Providers](https://img.shields.io/badge/providers-39-orange)
 
 **Keywords:** `free LLM API` · `free AI API` · `OpenAI compatible API` · `free GPT API` · `free Llama API` · `free inference API` · `LLM API key` · `no credit card AI API` · `free tier AI` · `open source LLM hosting`
 
@@ -31,7 +31,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 - [Provider APIs](#provider-apis) — companies that train or fine-tune their own models
   - includes Google Gemini, Mistral AI, Cohere, Zhipu AI, Merkium, Inola, OpenTyphoon
 - [Inference Providers](#inference-providers) — third-party platforms hosting open-weight models
-  - includes Groq, AnyAPI, Cerebras, OpenRouter, GitHub Models, NVIDIA NIM, Hugging Face, Cloudflare, Kluster AI, LLM7.io, OpenClaw AI, Pollinations AI, CrowLLM, UnoRouter, Api.Airforce, Requesty, Runcrate, NovAI, cheapllm.shop, Synap, Munito AI, Kado, Kilo AI Gateway, Plugsky, BlockRun, OVHcloud AI Endpoints, AI Horde, aichat.fyi, FreeInference, Mixlayer
+  - includes Groq, AnyAPI, Cerebras, OpenRouter, GitHub Models, NVIDIA NIM, Hugging Face, Cloudflare, Kluster AI, LLM7.io, OpenClaw AI, Pollinations AI, CrowLLM, UnoRouter, Api.Airforce, Requesty, Runcrate, NovAI, cheapllm.shop, Synap, Munito AI, Kado, Kilo AI Gateway, Plugsky, BlockRun, OVHcloud AI Endpoints, AI Horde, aichat.fyi, FreeInference, Mixlayer, Token Harbor, Vaaya
   - [Speed Tier Legend](#speed-tier-legend)
   - [Quick Comparison Table](#quick-comparison-table)
   - [Code Snippets](#code-snippets)
@@ -582,6 +582,38 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 
 ---
 
+### [Token Harbor](https://tokenharbor.ai/models?category=free) 🌐
+
+> Gateway with permanent free routes marked by explicit :free model IDs, separate from its limited-time campaigns. No credit card required and free routes never charge your balance. Verified 15 December 2026.
+
+| Detail | Info |
+|---|---|
+| **Free Models** | DeepSeek V4.1 Flash (`deepseek-v4.1-flash:free`, 1.05M context), MiMo V2.6 Flash (`mimo-v2.6-flash:free`, 1.05M context) - rotating permanent free routes, check the Free list on the Models page |
+| **Rate Limits** | 60 RPM and 1,800 requests/hour per free account, plus a value-based free allowance on a rolling 7-day period, amount Undocumented ([source](https://tokenharbor.ai/faq)) |
+| **OpenAI Compat** | ✅ Yes - `https://tokenharbor.ai/v1` |
+| **SDKs** | Python (via `openai`), JS/TS (via `openai`), REST |
+| **Speed Tier** | 🟡 Medium (default, not measured) |
+
+> Free routes are opt-in and off by default. After opt-in, Token Harbor may retain free-route prompts and responses for staff and third-party analysis, and serving providers may use them under their own terms, including training. Avoid sending personal or confidential prompts to free routes. Limited-time free campaigns on the Models page are separate from the permanent free routes.
+
+---
+
+### [Vaaya](https://vaaya.ai/free-llm-api) 🇮🇳
+
+> Four open models free up to 200,000 tokens a day through one OpenAI-compatible key, with no credit card. One free key per GitHub account at least 90 days old. Verified 15 December 2026.
+
+| Detail | Info |
+|---|---|
+| **Free Models** | GPT-OSS 120B (`openai/gpt-oss-120b:free`, 131K), DeepSeek V4 Flash (`deepseek/deepseek-v4-flash:free`, 1M), Gemma 4 26B (`google/gemma-4-26b-a4b-it:free`, 262K), GPT-OSS 20B (`openai/gpt-oss-20b:free`, 131K), or `vaaya/free` for the GPT-OSS 120B default |
+| **Rate Limits** | 30 RPM and 200,000 tokens/day per account, resets at midnight IST ([source](https://vaaya.ai/free-llm-api)) |
+| **OpenAI Compat** | ✅ Yes - `https://vaaya.ai/api/llm/v1` |
+| **SDKs** | Python (via `openai`), JS/TS (via `openai`), REST |
+| **Speed Tier** | 🟡 Medium (default, not measured) |
+
+> Vaaya says the free allowance runs while it can afford it; its terms allow changing the models or limits or ending the allowance, with email notice first, and there is no uptime promise on free models. Free models are not available in mainland China. Prompts are never used to train models.
+
+---
+
 ## Speed Tier Legend
 
   | Tier | Typical Output Speed | Hardware |
@@ -596,7 +628,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 
   ## Quick Comparison — Free LLM APIs at a Glance
 
-  All 37 **free LLM API providers** side by side. Sorted by category (provider-first, then inference). Use this to pick the right free AI API for your use case before diving into the full entry above.
+  All 39 **free LLM API providers** side by side. Sorted by category (provider-first, then inference). Use this to pick the right free AI API for your use case before diving into the full entry above.
 
   | Provider | Best Free Model | RPM | RPD | OpenAI Compat | Speed |
   |---|---|---|---|---|---|
@@ -637,6 +669,8 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 |aichat.fyi | staccs/Qwen3.5-9B-Ablit-Qwencoin-GGUF | Undocumented | Undocumented | ⚠️ | 🟡 |
 | FreeInference | GLM-5.3 Flash | Undocumented | daily quota, amount Undocumented | ✅ | 🟡 |
 | Mixlayer | Qwen 3.5 4B (free) | Undocumented | Undocumented | ✅ | 🟡 |
+| Token Harbor | DeepSeek V4.1 Flash (free) | 60 | rolling 7-day allowance, amount Undocumented | ✅ | 🟡 |
+| Vaaya | GPT-OSS 120B (free) | 30 | 200,000 tokens/day | ✅ | 🟡 |
 
   > \* Mistral free tier is token-volume capped (1B tokens/month), not RPD capped.
 
@@ -695,6 +729,8 @@ PROVIDERS = {
     "ai-horde": ("https://oai.aihorde.net/v1", "koboldcpp/Meta-Llama-3.1-8B-Instruct"),
     "freeinference": ("https://freeinference.org/v1", "glm-5.3-flash"),
     "mixlayer": ("https://mixlayer.ai/v1", "qwen/qwen3.5-4b-free"),
+    "token-harbor": ("https://tokenharbor.ai/v1", "deepseek-v4.1-flash:free"),
+    "vaaya": ("https://vaaya.ai/api/llm/v1", "vaaya/free"),
 }
 ```
 
