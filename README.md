@@ -808,6 +808,7 @@ Looking for something specific? These searches might help:
 - **Compare free LLM APIs across 70+ providers** → [freellm.site](https://www.freellm.site) — Open-source (MIT) directory of free LLM API tiers with rate limits, context windows and credit-card requirements; data published as JSON
 - **Free LLM APIs, each entry dated and sourced** → [freellmapihub.com](https://freellmapihub.com) — Open-source (MIT) dataset of 62 free LLM and AI-model APIs, each with its last-verified date and a link to the provider's own docs; ongoing free tiers listed apart from trial credits, with no-card, no-phone and commercial-use flags; JSON API and CSV
 - **Which free Groq limit runs out first?** → [MeetNewAI’s worked example](https://meetnewai.com/free-tokens#credit-sample) — at 2,500 counted tokens per call, GPT-OSS 120B reaches its 200,000-token daily limit after 80 calls, before the 100-request cap.
+- 
 
 ---
 
@@ -841,7 +842,8 @@ More curated awesome lists from the same author:
 - [awesome-free-ai-tools](https://github.com/amardeeplakshkar/awesome-free-ai-tools) - free AI tools
 - [awesome-free-hosting](https://github.com/amardeeplakshkar/awesome-free-hosting) - free hosting services
 - [awesome-free-design-resources](https://github.com/amardeeplakshkar/awesome-free-design-resources) - free design resources
-- [awesome-no-signup-tools](https://github.com/amardeeplakshkar/awesome-no-signup-tools) - tools with no sign-up
+-  **Free LLM credits across 93 providers** → [llmfreecredit.com](https://llmfreecredit.com) — directory of free LLM API credits: 64 daily-claimable (~$578/mo), 58 providers with no credit card required, verified daily. Disclosure: I maintain this site.
+ - [awesome-no-signup-tools](https://github.com/amardeeplakshkar/awesome-no-signup-tools) - tools with no sign-up
 - [awesome-browser-extensions](https://github.com/amardeeplakshkar/awesome-browser-extensions) - browser extensions
 - [awesome-open-source-alternatives](https://github.com/amardeeplakshkar/awesome-open-source-alternatives) - open source alternatives
 
