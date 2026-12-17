@@ -31,7 +31,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 - [Provider APIs](#provider-apis) — companies that train or fine-tune their own models
   - includes Google Gemini, Mistral AI, Cohere, Zhipu AI, Merkium, Inola, OpenTyphoon
 - [Inference Providers](#inference-providers) — third-party platforms hosting open-weight models
-  - includes Groq, AnyAPI, Cerebras, OpenRouter, GitHub Models, NVIDIA NIM, Hugging Face, Cloudflare, Kluster AI, LLM7.io, OpenClaw AI, Pollinations AI, CrowLLM, UnoRouter, Api.Airforce, Requesty, Runcrate, NovAI, cheapllm.shop, Synap, Munito AI, Kado, Kilo AI Gateway, Plugsky, BlockRun, OVHcloud AI Endpoints, AI Horde, aichat.fyi, FreeInference, Mixlayer, Token Harbor, Vaaya, GrexLabs, Malibu, LLMTR
+  - includes Groq, AnyAPI, Cerebras, OpenRouter, GitHub Models, NVIDIA NIM, Hugging Face, Cloudflare, Kluster AI, LLM7.io, OpenClaw AI, Pollinations AI, CrowLLM, UnoRouter, Api.Airforce, Requesty, Runcrate, NovAI, cheapllm.shop, Synap, Munito AI, Kado, Kilo AI Gateway, Plugsky, BlockRun, OVHcloud AI Endpoints, AI Horde, aichat.fyi, FreeInference, Mixlayer, Token Harbor, Vaaya, GrexLabs, Malibu, LLMTR, SambaNova Cloud
   - [Speed Tier Legend](#speed-tier-legend)
   - [Quick Comparison Table](#quick-comparison-table)
   - [Code Snippets](#code-snippets)
@@ -651,6 +651,18 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 > Dated free previews (for example LFM3 free until 30 December 2026) are separate from the standing free models above and are not listed. Free-route prompts may be retained by the serving provider and used to improve the model, so avoid sending personal or confidential prompts.
 ---
 
+### [SambaNova Cloud](https://cloud.sambanova.ai) 🇺🇸
+> Enterprise LPU inference platform whose official rate-limit docs list a standing Free Tier (no payment method linked) on two open-weight models, OpenAI-compatible. Verified 17 December 2026.
+| Detail | Info |
+|---|---|
+| **Free Models** | `gpt-oss-120b` (OpenAI), `gemma-4-31B-it` (Google) - the only two models in the official Free Tier table ([source](https://docs.sambanova.ai/docs/en/models/rate-limits)); the public `GET /v1/models` also lists GLM-5.3 and MiniMax-M3.1-Flash with per-token pay-as-you-go pricing (not free-tier) |
+| **Rate Limits** | 20 RPM, 20 RPD, 200,000 tokens/day per free model; Free Tier applies when no payment method is linked ([source](https://docs.sambanova.ai/docs/en/models/rate-limits)) |
+| **OpenAI Compat** | ✅ Yes - `https://api.sambanova.ai/v1` |
+| **SDKs** | Python (via `openai`), JS/TS (via `openai`), REST |
+| **Speed Tier** | 🟡 Medium (default, not measured) |
+> All SambaCloud models are Preview models: intended for evaluation and developer experimentation only, not production, and may be removed at short notice. Note a discrepancy: the account console's plans page shows the Free plan as "Add a payment method and purchase credits to run your first requests", while the public rate-limit docs describe a no-card Free Tier - verify with a fresh account before relying on the no-card route.
+---
+
 ## Speed Tier Legend
 
   | Tier | Typical Output Speed | Hardware |
@@ -665,7 +677,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 
   ## Quick Comparison — Free LLM APIs at a Glance
 
-  All 42 **free LLM API providers** side by side. Sorted by category (provider-first, then inference). Use this to pick the right free AI API for your use case before diving into the full entry above.
+  All 43 **free LLM API providers** side by side. Sorted by category (provider-first, then inference). Use this to pick the right free AI API for your use case before diving into the full entry above.
 
   | Provider | Best Free Model | RPM | RPD | OpenAI Compat | Speed |
   |---|---|---|---|---|---|
@@ -711,6 +723,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 |GrexLabs | DeepSeek V4 (free) | - | Unlimited* | ✅ | 🟡 |
 | Malibu | GLM 5.3 Flash Uncensored | Undocumented | 1,000,000 tokens/day | ✅ | 🟡 |
 | LLMTR | Nemotron 3 Ultra 550B (free) | Undocumented | daily allowance, amount unpublished | ✅ | 🟡 |
+| SambaNova Cloud | gpt-oss-120b / gemma-4-31B-it (free) | 20 | 20 (+200K tokens/day) | ✅ | 🟡 |
 
   > \* Mistral free tier is token-volume capped (1B tokens/month), not RPD capped.
 > \* GrexLabs free tier is stated as unlimited with platform anti-abuse protections; capacity is shared and requests may be queued or shed.
@@ -775,6 +788,7 @@ PROVIDERS = {
     "grexlabs": ("https://www.grexlabs.in/api/v1", "auto:free"),
     "malibu": ("https://api.malibu.tech/v1", "Solstice-AI/GLM-5.3-Flash-UNCENSORED-mlx-oQ4e-DFlash2"),
 "llmtr": ("https://llmtr.com/v1", "nvidia/nemotron-3-ultra-550b-a55b"),
+    "sambanova":  ("https://api.sambanova.ai/v1", "gpt-oss-120b"),
 }
 ```
 
