@@ -667,8 +667,8 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 > Only the `deepseek-v4.1-flash` free channel is free; other models in the catalog are pay-as-you-go. Capacity is shared, so avoid high-frequency automated traffic.
 
 ---
-### [SambaNova Cloud](https://cloud.sambanova.ai) 🇺🇸
 
+### [SambaNova Cloud](https://cloud.sambanova.ai) 🇺🇸
 > Enterprise LPU inference platform whose official rate-limit docs list a standing Free Tier (no payment method linked) on two open-weight models, OpenAI-compatible. Verified 17 December 2026.
 
 | Detail | Info |
