@@ -1,12 +1,12 @@
 # Best Free LLM APIs - awesome-free-llm-apis 🧠
 
-> A curated list of 42 permanently free LLM APIs - with rate limits, OpenAI SDK compatibility, available SDKs, speed tiers, and free model lists. No trial credits. No time-limited promos. No credit card required. Built for developers building AI apps on a free tier, with entries verified against official provider documentation.
+> A curated list of 43 permanently free LLM APIs - with rate limits, OpenAI SDK compatibility, available SDKs, speed tiers, and free model lists. No trial credits. No time-limited promos. No credit card required. Built for developers building AI apps on a free tier, with entries verified against official provider documentation.
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 ![Updated](https://img.shields.io/badge/updated-December%202026-brightgreen)
 ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue)
 ![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey)
-![Providers](https://img.shields.io/badge/providers-42-orange)
+![Providers](https://img.shields.io/badge/providers-43-orange)
 
 **Keywords:** `free LLM API` · `free AI API` · `OpenAI compatible API` · `free GPT API` · `free Llama API` · `free inference API` · `LLM API key` · `no credit card AI API` · `free tier AI` · `open source LLM hosting`
 
@@ -31,7 +31,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 - [Provider APIs](#provider-apis) — companies that train or fine-tune their own models
   - includes Google Gemini, Mistral AI, Cohere, Zhipu AI, Merkium, Inola, OpenTyphoon
 - [Inference Providers](#inference-providers) — third-party platforms hosting open-weight models
-  - includes Groq, AnyAPI, Cerebras, OpenRouter, GitHub Models, NVIDIA NIM, Hugging Face, Cloudflare, Kluster AI, LLM7.io, OpenClaw AI, Pollinations AI, CrowLLM, UnoRouter, Api.Airforce, Requesty, Runcrate, NovAI, cheapllm.shop, Synap, Munito AI, Kado, Kilo AI Gateway, Plugsky, BlockRun, OVHcloud AI Endpoints, AI Horde, aichat.fyi, FreeInference, Mixlayer, Token Harbor, Vaaya, GrexLabs, Malibu, LLMTR
+  - includes Groq, AnyAPI, Cerebras, OpenRouter, GitHub Models, NVIDIA NIM, Hugging Face, Cloudflare, Kluster AI, LLM7.io, OpenClaw AI, Pollinations AI, CrowLLM, UnoRouter, Api.Airforce, Requesty, Runcrate, NovAI, cheapllm.shop, Synap, Munito AI, Kado, Kilo AI Gateway, Plugsky, BlockRun, OVHcloud AI Endpoints, AI Horde, aichat.fyi, FreeInference, Mixlayer, Token Harbor, Vaaya, GrexLabs, Malibu, LLMTR, OriginCoder
   - [Speed Tier Legend](#speed-tier-legend)
   - [Quick Comparison Table](#quick-comparison-table)
   - [Code Snippets](#code-snippets)
@@ -649,6 +649,23 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 | **SDKs** | Python (via `openai`), JS/TS (via `openai`), REST |
 | **Speed Tier** | 🟡 Medium (default, not measured) |
 > Dated free previews (for example LFM3 free until 30 December 2026) are separate from the standing free models above and are not listed. Free-route prompts may be retained by the serving provider and used to improve the model, so avoid sending personal or confidential prompts.
+
+---
+
+### [OriginCoder](https://origincoder.com/guides/deepseek-api-gateway) 🌐
+
+> OpenAI-compatible API gateway with a permanent $0/$0 free route for `deepseek-v4.1-flash` under its Developer & Startup Free Plan — no credit card and no prepayment required. Verified 18 December 2026.
+
+| Detail | Info |
+|---|---|
+| **Free Models** | DeepSeek V4.1 Flash (`deepseek-v4.1-flash`) — $0/$0 input and output on the free channel |
+| **Rate Limits** | Undocumented (shared capacity; concurrent request limits apply to enterprise traffic — [guide](https://origincoder.com/guides/deepseek-api-gateway), [announcement](https://github.com/origincoder-org/.github/issues/1)) |
+| **OpenAI Compat** | ✅ Yes — `https://origincoder.com/v1` |
+| **SDKs** | Python (via `openai`), JS/TS (via `openai`), REST |
+| **Speed Tier** | 🟡 Medium (default, not measured) |
+
+> Only the `deepseek-v4.1-flash` free channel is free; other models in the catalog are pay-as-you-go. Capacity is shared, so avoid high-frequency automated traffic.
+
 ---
 
 ## Speed Tier Legend
@@ -665,7 +682,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 
   ## Quick Comparison — Free LLM APIs at a Glance
 
-  All 42 **free LLM API providers** side by side. Sorted by category (provider-first, then inference). Use this to pick the right free AI API for your use case before diving into the full entry above.
+  All 43 **free LLM API providers** side by side. Sorted by category (provider-first, then inference). Use this to pick the right free AI API for your use case before diving into the full entry above.
 
   | Provider | Best Free Model | RPM | RPD | OpenAI Compat | Speed |
   |---|---|---|---|---|---|
@@ -711,6 +728,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 |GrexLabs | DeepSeek V4 (free) | - | Unlimited* | ✅ | 🟡 |
 | Malibu | GLM 5.3 Flash Uncensored | Undocumented | 1,000,000 tokens/day | ✅ | 🟡 |
 | LLMTR | Nemotron 3 Ultra 550B (free) | Undocumented | daily allowance, amount unpublished | ✅ | 🟡 |
+| OriginCoder | deepseek-v4.1-flash | Undocumented | Undocumented | ✅ | 🟡 |
 
   > \* Mistral free tier is token-volume capped (1B tokens/month), not RPD capped.
 > \* GrexLabs free tier is stated as unlimited with platform anti-abuse protections; capacity is shared and requests may be queued or shed.
@@ -775,6 +793,7 @@ PROVIDERS = {
     "grexlabs": ("https://www.grexlabs.in/api/v1", "auto:free"),
     "malibu": ("https://api.malibu.tech/v1", "Solstice-AI/GLM-5.3-Flash-UNCENSORED-mlx-oQ4e-DFlash2"),
 "llmtr": ("https://llmtr.com/v1", "nvidia/nemotron-3-ultra-550b-a55b"),
+    "origincoder": ("https://origincoder.com/v1", "deepseek-v4.1-flash"),
 }
 ```
 
