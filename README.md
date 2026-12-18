@@ -841,7 +841,8 @@ More curated awesome lists from the same author:
 - [awesome-free-ai-tools](https://github.com/amardeeplakshkar/awesome-free-ai-tools) - free AI tools
 - [awesome-free-hosting](https://github.com/amardeeplakshkar/awesome-free-hosting) - free hosting services
 - [awesome-free-design-resources](https://github.com/amardeeplakshkar/awesome-free-design-resources) - free design resources
-- [awesome-no-signup-tools](https://github.com/amardeeplakshkar/awesome-no-signup-tools) - tools with no sign-up
+-  **Permanent free LLM API tiers** → [llmfreecredit.com](https://llmfreecredit.com) — directory with a permanent-free section listing 27 ongoing free tiers with resetting limits (26 with no credit card required), verified daily against official vendor pages. Disclosure: I maintain this site.
+ - [awesome-no-signup-tools](https://github.com/amardeeplakshkar/awesome-no-signup-tools) - tools with no sign-up
 - [awesome-browser-extensions](https://github.com/amardeeplakshkar/awesome-browser-extensions) - browser extensions
 - [awesome-open-source-alternatives](https://github.com/amardeeplakshkar/awesome-open-source-alternatives) - open source alternatives
 
