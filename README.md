@@ -1,12 +1,12 @@
 # Best Free LLM APIs - awesome-free-llm-apis 🧠
 
-> A curated list of 39 permanently free LLM APIs - with rate limits, OpenAI SDK compatibility, available SDKs, speed tiers, and free model lists. No trial credits. No time-limited promos. No credit card required. Built for developers building AI apps on a free tier, with entries verified against official provider documentation.
+> A curated list of 40 permanently free LLM APIs - with rate limits, OpenAI SDK compatibility, available SDKs, speed tiers, and free model lists. No trial credits. No time-limited promos. No credit card required. Built for developers building AI apps on a free tier, with entries verified against official provider documentation.
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 ![Updated](https://img.shields.io/badge/updated-December%202026-brightgreen)
 ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue)
 ![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey)
-![Providers](https://img.shields.io/badge/providers-39-orange)
+![Providers](https://img.shields.io/badge/providers-40-orange)
 
 **Keywords:** `free LLM API` · `free AI API` · `OpenAI compatible API` · `free GPT API` · `free Llama API` · `free inference API` · `LLM API key` · `no credit card AI API` · `free tier AI` · `open source LLM hosting`
 
@@ -29,7 +29,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 ## Contents
 
 - [Provider APIs](#provider-apis) — companies that train or fine-tune their own models
-  - includes Google Gemini, Mistral AI, Cohere, Zhipu AI, Merkium, Inola, OpenTyphoon
+  - includes Google Gemini, Mistral AI, Cohere, Zhipu AI, Merkium, Inola, OpenTyphoon, Seb AI
 - [Inference Providers](#inference-providers) — third-party platforms hosting open-weight models
   - includes Groq, AnyAPI, Cerebras, OpenRouter, GitHub Models, NVIDIA NIM, Hugging Face, Cloudflare, Kluster AI, LLM7.io, OpenClaw AI, Pollinations AI, CrowLLM, UnoRouter, Api.Airforce, Requesty, Runcrate, NovAI, cheapllm.shop, Synap, Munito AI, Kado, Kilo AI Gateway, Plugsky, BlockRun, OVHcloud AI Endpoints, AI Horde, aichat.fyi, FreeInference, Mixlayer, Token Harbor, Vaaya
   - [Speed Tier Legend](#speed-tier-legend)
@@ -144,6 +144,21 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 | **Speed Tier** | 🟡 Medium (default, not measured) |
 
 ---
+
+### [Seb AI](https://sebaioffical.lovable.app) 🌐
+
+> Seb AI Inc's own chat models, trained by Seb AI Inc, with a permanent free tier and no credit card required; the web chat works as a guest with no sign-up, and API keys are generated from Settings after sign-in. Verified 15 December 2026.
+
+| Detail | Info |
+|---|---|
+| **Free Models** | seb-ai-s1-mini, seb-ai-s1, seb-ai-s1-pro, seb-ai-s2, seb-ai-coder |
+| **Rate Limits** | Undocumented ([docs](https://sebaioffical.lovable.app/docs)) |
+| **OpenAI Compat** | ✅ - OpenAI-compatible REST API at `https://sebaioffical.lovable.app/api/sebaiapi` (`POST /chat/completions`, `GET /models` needs no key); auth via Bearer token or `X-API-Key` header |
+| **SDKs** | REST |
+| **Speed Tier** | 🟡 Medium (default, not measured) |
+
+---
+
 ## Inference Providers — Free Third-Party LLM Hosting
 
   Third-party platforms hosting open-weight models from various sources (Meta, Mistral, DeepSeek, etc.). These are **free AI inference APIs** — no need to self-host.
@@ -628,7 +643,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 
   ## Quick Comparison — Free LLM APIs at a Glance
 
-  All 39 **free LLM API providers** side by side. Sorted by category (provider-first, then inference). Use this to pick the right free AI API for your use case before diving into the full entry above.
+  All 40 **free LLM API providers** side by side. Sorted by category (provider-first, then inference). Use this to pick the right free AI API for your use case before diving into the full entry above.
 
   | Provider | Best Free Model | RPM | RPD | OpenAI Compat | Speed |
   |---|---|---|---|---|---|
@@ -639,6 +654,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
   | Merkium | ganymede-1.1 | 30 | Undocumented | ✅ | 🟡 |
   | Inola | decider-mini | Undocumented | ~25,000 docs/month (1K-token docs) | ❌ | 🟡 |
   | OpenTyphoon | Typhoon 2.5 30B A3B | 200 | - | ✅ | 🟡 |
+| Seb AI | seb-ai-s1-pro | Undocumented | Undocumented | ✅ | 🟡 |
 | Groq | GPT-OSS 120B | 10 | 100 | ✅ | 🟢 |
   | AnyAPI | Llama 3.3 70B | 20 | 200 | ✅ | 🟡 |
   | Cerebras | Qwen3 235B | 30 | 14,400 | ✅ | 🟢 |
