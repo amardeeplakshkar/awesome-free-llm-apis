@@ -733,7 +733,6 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 > Private inference platform from MoonMath with a free daily allowance on DeepSeek V4.1 Flash, no credit card. Verified 19 December 2026.
 | Detail | Info |
 |---|---|
-
 | **Free Models** | `deepseek-v4.1-flash` |
 | **Rate Limits** | Daily usage allowance, amount Undocumented; resets every day ([pricing](https://zro.moonmath.ai/pricing)) |
 | **OpenAI Compat** | ✅ Yes - `https://zro.moonmath.ai/v1` |
@@ -742,7 +741,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 > Free requests may have content and logs retained. Only one free model; paid usage packs start at $5 with no subscription.
 ---
 ### [KiosAPI](https://kiosdev.com/pricing/) 🇮🇩
-> > Indonesian gateway with a $0 Free model group, no deposit and no credit card, after email and one-time Telegram verification. Verified 19 December 2026.
+> Indonesian gateway with a $0 Free model group, no deposit and no credit card, after email and one-time Telegram verification. Verified 19 December 2026.
 | Detail | Info |
 |---|---|
 | **Free Models** | `gemma-4-26b-a4b`, `glm-4.7-flash`, `sea-lion-27b` (per live tracker; vendor docs list Agnes, Atria, GLM flash-free, gpt-oss-20b) |
