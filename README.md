@@ -1,12 +1,12 @@
 # Best Free LLM APIs - awesome-free-llm-apis 🧠
 
-> A curated list of 49 permanently free LLM APIs - with rate limits, OpenAI SDK compatibility, available SDKs, speed tiers, and free model lists. No trial credits. No time-limited promos. No credit card required. Built for developers building AI apps on a free tier, with entries verified against official provider documentation.
+> A curated list of 50 permanently free LLM APIs - with rate limits, OpenAI SDK compatibility, available SDKs, speed tiers, and free model lists. No trial credits. No time-limited promos. No credit card required. Built for developers building AI apps on a free tier, with entries verified against official provider documentation.
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 ![Updated](https://img.shields.io/badge/updated-December%202026-brightgreen)
 ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue)
 ![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey)
-![Providers](https://img.shields.io/badge/providers-49-orange)
+![Providers](https://img.shields.io/badge/providers-50-orange)
 
 **Keywords:** `free LLM API` · `free AI API` · `OpenAI compatible API` · `free GPT API` · `free Llama API` · `free inference API` · `LLM API key` · `no credit card AI API` · `free tier AI` · `open source LLM hosting`
 
@@ -31,7 +31,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 - [Provider APIs](#provider-apis) — companies that train or fine-tune their own models
   - includes Google Gemini, Mistral AI, Cohere, Zhipu AI, Merkium, Inola, OpenTyphoon
 - [Inference Providers](#inference-providers) — third-party platforms hosting open-weight models
-  - includes Groq, AnyAPI, Cerebras, OpenRouter, GitHub Models, NVIDIA NIM, Hugging Face, Cloudflare, Kluster AI, LLM7.io, OpenClaw AI, Pollinations AI, CrowLLM, UnoRouter, Api.Airforce, Requesty, Runcrate, NovAI, cheapllm.shop, Synap, Munito AI, Kado, Kilo AI Gateway, Plugsky, BlockRun, OVHcloud AI Endpoints, AI Horde, aichat.fyi, FreeInference, Mixlayer, Token Harbor, Vaaya, GrexLabs, Malibu, LLMTR, OriginCoder, SambaNova Cloud, Kitani, BazaarLink, OrcaRouter, Zro, KiosAPI
+  - includes Groq, AnyAPI, Cerebras, OpenRouter, GitHub Models, NVIDIA NIM, Hugging Face, Cloudflare, CLōD, Kluster AI, LLM7.io, OpenClaw AI, Pollinations AI, CrowLLM, UnoRouter, Api.Airforce, Requesty, Runcrate, NovAI, cheapllm.shop, Synap, Munito AI, Kado, Kilo AI Gateway, Plugsky, BlockRun, OVHcloud AI Endpoints, AI Horde, aichat.fyi, FreeInference, Mixlayer, Token Harbor, Vaaya, GrexLabs, Malibu, LLMTR, OriginCoder, SambaNova Cloud, Kitani, BazaarLink, OrcaRouter, Zro, KiosAPI
   - [Speed Tier Legend](#speed-tier-legend)
   - [Quick Comparison Table](#quick-comparison-table)
   - [Code Snippets](#code-snippets)
@@ -259,6 +259,20 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
   | **OpenAI Compat** | ✅ Yes — `https://api-inference.huggingface.co/v1` |
   | **SDKs** | Python (`huggingface_hub`, `openai`), JS/TS, REST |
   | **Speed Tier** | 🔴 Slow — shared queues, cold starts common |
+
+  ---
+
+  ### [CLōD](https://clod.io) 🇨🇦
+
+  > Unified OpenAI-compatible API and remote MCP server for text LLMs, image generation and video generation on one key. Permanent free tier with no credit card required; pay-as-you-go top-ups from $5 with no subscription.
+
+  | Detail | Info |
+  |---|---|
+  | **Free Models** | Gemma 4 31B IT, Qwen 3.5 9B, Trinity Mini (text) · plus 5 free images/day and 3 free videos/day |
+  | **Rate Limits** | Free text models: 50 requests · 200K tokens/day ([free tier details](https://clod.io/free-cheap-ai)) |
+  | **OpenAI Compat** | ✅ Yes — `https://api.clod.io/v1` |
+  | **SDKs** | Python (via `openai`), JS/TS (via `openai`), REST, remote MCP (`https://api.clod.io/mcp`) |
+  | **Speed Tier** | 🟡 Medium (default, not measured) |
 
   ---
 
@@ -765,7 +779,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 
   ## Quick Comparison — Free LLM APIs at a Glance
 
-  All 49 **free LLM API providers** side by side. Sorted by category (provider-first, then inference). Use this to pick the right free AI API for your use case before diving into the full entry above.
+  All 50 **free LLM API providers** side by side. Sorted by category (provider-first, then inference). Use this to pick the right free AI API for your use case before diving into the full entry above.
 
   | Provider | Best Free Model | RPM | RPD | OpenAI Compat | Speed |
   |---|---|---|---|---|---|
@@ -784,6 +798,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
   | GitHub Models | GPT-4o | 10–15 | 50–150 | ✅ | 🟡 |
   | NVIDIA NIM | Qwen3 235B | 40 | — | ✅ | 🟡 |
   | Hugging Face | Llama 3.3 70B | — | credit-based | ✅ | 🔴 |
+  | CLōD | Gemma 4 31B IT + image/video | — | 50 (+200K tokens/day) | ✅ | 🟡 |
   | Cloudflare Workers AI | Llama 3.3 70B | — | 10K neurons | ⚠️ | 🟡 |
   | Kluster AI | DeepSeek-R1 | Undocumented | Undocumented | ✅ | 🟡 |
   | LLM7.io | DeepSeek R1 | 15-30 | Undocumented | ✅ | 🟡 |
@@ -889,6 +904,7 @@ PROVIDERS = {
     "orcarouter": ("https://api.orcarouter.ai/v1", "deepseek/deepseek-v4.1-flash-1214-free"),
         "zro": ("https://zro.moonmath.ai/v1", "deepseek-v4.1-flash"),
             "kiosapi": ("https://api.kiosapi.id/v1", "glm-4.7-flash"),
+    "clod": ("https://api.clod.io/v1", "clod/gemma-4-31b-it"),
 }
 ```
 
