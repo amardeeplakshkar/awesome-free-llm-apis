@@ -31,7 +31,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 - [Provider APIs](#provider-apis) — companies that train or fine-tune their own models
   - includes Google Gemini, Mistral AI, Cohere, Zhipu AI, Merkium, Inola, OpenTyphoon
 - [Inference Providers](#inference-providers) — third-party platforms hosting open-weight models
-  - includes Groq, AnyAPI, Cerebras, OpenRouter, GitHub Models, NVIDIA NIM, Hugging Face, Cloudflare, CLōD, Kluster AI, LLM7.io, OpenClaw AI, Pollinations AI, CrowLLM, UnoRouter, Api.Airforce, Requesty, Runcrate, NovAI, cheapllm.shop, Synap, Munito AI, Kado, Kilo AI Gateway, Plugsky, BlockRun, OVHcloud AI Endpoints, AI Horde, aichat.fyi, FreeInference, Mixlayer, Token Harbor, Vaaya, GrexLabs, Malibu, LLMTR, OriginCoder, SambaNova Cloud, Kitani, BazaarLink, OrcaRouter, Zro, KiosAPI
+  - includes Groq, AnyAPI, Cerebras, OpenRouter, GitHub Models, NVIDIA NIM, Hugging Face, Cloudflare, CLōD, Kluster AI, LLM7.io, OpenClaw AI, Pollinations AI, CrowLLM, UnoRouter, Api.Airforce, Requesty, Runcrate, NovAI, cheapllm.shop, Synap, Munito AI, Kado, Kilo AI Gateway, Plugsky, BlockRun, OVHcloud AI Endpoints, AI Horde, aichat.fyi, FreeInference, Mixlayer, Token Harbor, Vaaya, GrexLabs, Malibu, LLMTR, OriginCoder, SambaNova Cloud, Kitani, BazaarLink, OrcaRouter, Zro, KiosAPI, Routeway
   - [Speed Tier Legend](#speed-tier-legend)
   - [Quick Comparison Table](#quick-comparison-table)
   - [Code Snippets](#code-snippets)
@@ -765,6 +765,22 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 | **Speed Tier** | 🟡 Medium (default, not measured) |
 > Free access needs a KiosAPI account, email verification and one-time Telegram verification with @kiosapi_verif_bot; you must stay in the Telegram chat or free access stops. The model list varies between sources.
 ---
+
+### [Routeway](https://routeway.ai/dashboard) 🌐
+
+> OpenAI-compatible gateway with 190+ models; model IDs ending in `:free` cost $0 with 20 requests/minute and 200 requests/day, and the free tier needs no credit card. Verified 21 December 2026.
+
+| Detail | Info |
+|---|---|
+| **Free Models** | `gemma-4-26b-a4b-it-chimerax:free`, `gemma-4-26b-a4b-it-darksoul:free`, `gemma-4-26b-a4b-it-luminous:free`, `gemma-4-26b-a4b-it-moonlight:free`, `gemma-4-26b-a4b-it-musica:free`, `gemma-4-26b-a4b-it-meromero:free` (6 free models from the public `https://api.routeway.ai/v1/models`, 62K context each) |
+| **Rate Limits** | 20 RPM and 200 RPD on `:free` models; the daily cap resets at 00:00 UTC ([tiers](https://docs.routeway.ai/getting-started/models), [FAQ](https://docs.routeway.ai/getting-started/faq)) |
+| **OpenAI Compat** | ✅ Yes - `https://api.routeway.ai/v1` (Chat Completions, Responses API, Anthropic Messages; official OpenAI Python and Node SDKs work by changing `base_url`) |
+| **SDKs** | Python (via `openai`), JS/TS (via `openai`), REST |
+| **Speed Tier** | 🟡 Medium (default, not measured) |
+
+> Free models are for development, testing and low-volume prototyping only: they can be removed at any time, have no SLA, and sit in a lower-priority queue than paid models. Any model ID without the `:free` suffix is pay-per-token and needs a positive balance.
+
+---
 ## Speed Tier Legend
 
   | Tier | Typical Output Speed | Hardware |
@@ -833,6 +849,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 | OrcaRouter | DeepSeek V4.1 Flash 1214 (free) | 10 | 50 | Yes | Medium |
 | Zro | DeepSeek V4.1 Flash (free) | Undocumented | daily allowance, amount Undocumented | ✅ | 🟡 |
 | KiosAPI | GLM-4.7 Flash (free) | 5 | 50 | ✅ | 🟡 |
+| Routeway | Gemma 4 26B A4B IT (free) | 20 | 200 | ✅ | 🟡 |
 
   > \* Mistral free tier is token-volume capped (1B tokens/month), not RPD capped.
 > \* GrexLabs free tier is stated as unlimited with platform anti-abuse protections; capacity is shared and requests may be queued or shed.
@@ -905,6 +922,7 @@ PROVIDERS = {
         "zro": ("https://zro.moonmath.ai/v1", "deepseek-v4.1-flash"),
             "kiosapi": ("https://api.kiosapi.id/v1", "glm-4.7-flash"),
     "clod": ("https://api.clod.io/v1", "clod/gemma-4-31b-it"),
+    "routeway": ("https://api.routeway.ai/v1", "gemma-4-26b-a4b-it-chimerax:free"),
 }
 ```
 
