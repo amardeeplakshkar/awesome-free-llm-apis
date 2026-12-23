@@ -1,12 +1,12 @@
 # Best Free LLM APIs - awesome-free-llm-apis 🧠
 
-> A curated list of 54 permanently free LLM APIs - with rate limits, OpenAI SDK compatibility, available SDKs, speed tiers, and free model lists. No trial credits. No time-limited promos. No credit card required. Built for developers building AI apps on a free tier, with entries verified against official provider documentation.
+> A curated list of 55 permanently free LLM APIs - with rate limits, OpenAI SDK compatibility, available SDKs, speed tiers, and free model lists. No trial credits. No time-limited promos. No credit card required. Built for developers building AI apps on a free tier, with entries verified against official provider documentation.
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 ![Updated](https://img.shields.io/badge/updated-December%202026-brightgreen)
 ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue)
 ![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey)
-![Providers](https://img.shields.io/badge/providers-54-orange)
+![Providers](https://img.shields.io/badge/providers-55-orange)
 
 **Keywords:** `free LLM API` · `free AI API` · `OpenAI compatible API` · `free GPT API` · `free Llama API` · `free inference API` · `LLM API key` · `no credit card AI API` · `free tier AI` · `open source LLM hosting`
 
@@ -31,7 +31,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 - [Provider APIs](#provider-apis) — companies that train or fine-tune their own models
   - includes Google Gemini, Mistral AI, Cohere, Zhipu AI, Merkium, Inola, OpenTyphoon
 - [Inference Providers](#inference-providers) — third-party platforms hosting open-weight models
-  - includes Groq, AnyAPI, Cerebras, OpenRouter, GitHub Models, NVIDIA NIM, Hugging Face, Cloudflare, CLōD, Kluster AI, LLM7.io, OpenClaw AI, Pollinations AI, CrowLLM, UnoRouter, Api.Airforce, Requesty, Runcrate, NovAI, cheapllm.shop, Synap, Munito AI, Kado, Kilo AI Gateway, Plugsky, BlockRun, OVHcloud AI Endpoints, AI Horde, aichat.fyi, FreeInference, Mixlayer, Token Harbor, Vaaya, GrexLabs, Malibu, LLMTR, OriginCoder, SambaNova Cloud, Kitani, BazaarLink, OrcaRouter, Zro, KiosAPI, Routeway, Inpherio, Gonka Broker
+  - includes Groq, AnyAPI, Cerebras, OpenRouter, GitHub Models, NVIDIA NIM, Hugging Face, Cloudflare, CLōD, Kluster AI, LLM7.io, OpenClaw AI, Pollinations AI, CrowLLM, UnoRouter, Api.Airforce, Requesty, Runcrate, NovAI, cheapllm.shop, Synap, Munito AI, Kado, Kilo AI Gateway, Plugsky, BlockRun, OVHcloud AI Endpoints, AI Horde, aichat.fyi, FreeInference, Mixlayer, Token Harbor, Vaaya, GrexLabs, Malibu, LLMTR, OriginCoder, SambaNova Cloud, Kitani, BazaarLink, OrcaRouter, Zro, KiosAPI, Routeway, Inpherio, Gonka Broker, dl.new, X-APIKEY
   - [Speed Tier Legend](#speed-tier-legend)
   - [Quick Comparison Table](#quick-comparison-table)
   - [Code Snippets](#code-snippets)
@@ -853,7 +853,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 
   ## Quick Comparison — Free LLM APIs at a Glance
 
-  All 54 **free LLM API providers** side by side. Sorted by category (provider-first, then inference). Use this to pick the right free AI API for your use case before diving into the full entry above.
+  All 55 **free LLM API providers** side by side. Sorted by category (provider-first, then inference). Use this to pick the right free AI API for your use case before diving into the full entry above.
 
   | Provider | Best Free Model | RPM | RPD | OpenAI Compat | Speed |
   |---|---|---|---|---|---|
@@ -911,6 +911,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 | Inpherio | Gemma 4 E4B (free) | Undocumented | 25 | ✅ | 🟡 | 
 | Gonka Broker | DeepSeek V4 Flash (free) | Undocumented | monthly grant (~1M tok) | ✅ | 🟡 |
 | dl.new | DeepSeek V4.1 Flash | Undocumented | weekly grant (10M tok) | ✅ | 🟡 |
+| X-APIKEY | DeepSeek V4.1 Flash 1017 | — | 100/day + 3M tokens/model/day (Free Token check-in) | ✅ | 🟡 |
 
   > \* Mistral free tier is token-volume capped (1B tokens/month), not RPD capped.
 > \* GrexLabs free tier is stated as unlimited with platform anti-abuse protections; capacity is shared and requests may be queued or shed.
@@ -987,6 +988,7 @@ PROVIDERS = {
     "inpherio":    ("https://inpherio.co.uk/v1",                    "gemma4:e4b"),
     "gonka":      ("https://proxy.gonkabroker.com/v1",              "deepseek-ai/DeepSeek-V4-Flash-0731"),
     "dl.new":     ("https://api.dl.new/v1",                         "deepseek/deepseek-v4.1-flash-1214"),
+    "x-apikey":   ("https://api.x-apikey.com/v1",                    "deepseek-v4.1-flash-1017"),
 }
 ```
 
