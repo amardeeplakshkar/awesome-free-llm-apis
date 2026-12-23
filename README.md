@@ -809,6 +809,22 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 > Third-party tests report the free tier only activates after SMS phone verification, one free tier per number; the vendor page does not state this. Free tokens are spent before any paid balance.
 
 ---
+
+### [dl.new](https://dl.new/free) 🇺🇸
+
+> Flat-rate router for coding agents with a permanent free plan: 10M DeepSeek V4.1 Flash tokens a week (95.5% caching applied) on one key that works in Claude Code, Codex, OpenCode, Cline and any OpenAI or Anthropic SDK. No credit card, GitHub sign-in. Verified 23 December 2026.
+
+| Detail | Info |
+|---|---|
+| **Free Models** | DeepSeek V4.1 Flash (`deepseek/deepseek-v4.1-flash-1214`, 1M context) |
+| **Rate Limits** | 10M tokens/week (95.5% caching applied: cached input counts 2%, fresh input and output in full), resets Monday 00:00 UTC; RPM Undocumented ([free plan](https://dl.new/free), [limits](https://dl.new/docs/limits)) |
+| **OpenAI Compat** | ✅ Yes - `https://api.dl.new/v1` (also Anthropic-compatible at `https://api.dl.new/anthropic`) |
+| **SDKs** | Python (via `openai`), JS/TS (via `openai`), REST |
+| **Speed Tier** | 🟡 Medium (default, not measured) |
+
+> One Free account per person; GitHub account age is checked at sign-in. When the week is spent, requests pause until the reset, no overage charges. Paid plans (from $3/month) add Kimi K3.1, Hy4 Flash and GLM 5.3 Flash.
+
+---
 ## Speed Tier Legend
 
   | Tier | Typical Output Speed | Hardware |
@@ -880,6 +896,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 | Routeway | Gemma 4 26B A4B IT (free) | 20 | 200 | ✅ | 🟡 |
 | Inpherio | Gemma 4 E4B (free) | Undocumented | 25 | ✅ | 🟡 | 
 | Gonka Broker | DeepSeek V4 Flash (free) | Undocumented | monthly grant (~1M tok) | ✅ | 🟡 |
+| dl.new | DeepSeek V4.1 Flash | Undocumented | weekly grant (10M tok) | ✅ | 🟡 |
 
   > \* Mistral free tier is token-volume capped (1B tokens/month), not RPD capped.
 > \* GrexLabs free tier is stated as unlimited with platform anti-abuse protections; capacity is shared and requests may be queued or shed.
@@ -955,6 +972,7 @@ PROVIDERS = {
     "routeway": ("https://api.routeway.ai/v1", "gemma-4-26b-a4b-it-chimerax:free"),
     "inpherio":    ("https://inpherio.co.uk/v1",                    "gemma4:e4b"),
     "gonka":      ("https://proxy.gonkabroker.com/v1",              "deepseek-ai/DeepSeek-V4-Flash-0731"),
+    "dl.new":     ("https://api.dl.new/v1",                         "deepseek/deepseek-v4.1-flash-1214"),
 }
 ```
 
