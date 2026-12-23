@@ -1027,6 +1027,7 @@ Looking for something specific? These searches might help:
 - **Startup credits and free tiers for indie developers, including AI model APIs** → [IndiePerks](https://indieperks.dev) - Open-source directory of 74 startup credits, long-term free tiers and SaaS deals; each entry notes self-apply eligibility, card requirements and overage behavior, with the date it was last checked, re-checked daily; data published as JSON
 - **Which free Groq limit runs out first?** → [MeetNewAI’s worked example](https://meetnewai.com/free-tokens#credit-sample) — at 2,500 counted tokens per call, GPT-OSS 120B reaches its 200,000-token daily limit after 80 calls, before the 100-request cap.
 - **190 free AI services beyond LLMs — image, voice, video, GPU, deployment** → [Free AI Quotas](https://freeai.yandongli.eu.org/) — Weekly-verified catalog of 190 free/trial AI services with signup method, card requirement, exact quota numbers, China accessibility and last-verified dates; open dataset (JSON/CSV, CC BY 4.0) at [aipics/free-ai-quotas](https://github.com/aipics/free-ai-quotas)
+- **628 AI/dev services with verified free tiers, checked daily** → [FreeQuota](https://freequota.pages.dev/) — Directory of free tiers beyond LLM APIs (hosting, databases, AI models and more) with limits, card requirement, expiry, models and benchmarks; a bot re-checks entries daily. MIT dataset at [Alain314159/freequota](https://github.com/Alain314159/freequota)
 
 ---
 
