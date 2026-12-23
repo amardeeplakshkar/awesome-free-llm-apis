@@ -1,12 +1,12 @@
 # Best Free LLM APIs - awesome-free-llm-apis 🧠
 
-> A curated list of 54 permanently free LLM APIs - with rate limits, OpenAI SDK compatibility, available SDKs, speed tiers, and free model lists. No trial credits. No time-limited promos. No credit card required. Built for developers building AI apps on a free tier, with entries verified against official provider documentation.
+> A curated list of 55 permanently free LLM APIs - with rate limits, OpenAI SDK compatibility, available SDKs, speed tiers, and free model lists. No trial credits. No time-limited promos. No credit card required. Built for developers building AI apps on a free tier, with entries verified against official provider documentation.
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 ![Updated](https://img.shields.io/badge/updated-December%202026-brightgreen)
 ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue)
 ![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey)
-![Providers](https://img.shields.io/badge/providers-54-orange)
+![Providers](https://img.shields.io/badge/providers-55-orange)
 
 **Keywords:** `free LLM API` · `free AI API` · `OpenAI compatible API` · `free GPT API` · `free Llama API` · `free inference API` · `LLM API key` · `no credit card AI API` · `free tier AI` · `open source LLM hosting`
 
@@ -31,7 +31,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 - [Provider APIs](#provider-apis) — companies that train or fine-tune their own models
   - includes Google Gemini, Mistral AI, Cohere, Zhipu AI, Merkium, Inola, OpenTyphoon
 - [Inference Providers](#inference-providers) — third-party platforms hosting open-weight models
-  - includes Groq, AnyAPI, Cerebras, OpenRouter, GitHub Models, NVIDIA NIM, Hugging Face, Cloudflare, CLōD, Kluster AI, LLM7.io, OpenClaw AI, Pollinations AI, CrowLLM, UnoRouter, Api.Airforce, Requesty, Runcrate, NovAI, cheapllm.shop, Synap, Munito AI, Kado, Kilo AI Gateway, Plugsky, BlockRun, OVHcloud AI Endpoints, AI Horde, aichat.fyi, FreeInference, Mixlayer, Token Harbor, Vaaya, GrexLabs, Malibu, LLMTR, OriginCoder, SambaNova Cloud, Kitani, BazaarLink, OrcaRouter, Zro, KiosAPI, Routeway, Inpherio, Gonka Broker
+  - includes Groq, AnyAPI, Cerebras, OpenRouter, GitHub Models, NVIDIA NIM, Hugging Face, Cloudflare, CLōD, Kluster AI, LLM7.io, OpenClaw AI, Pollinations AI, CrowLLM, UnoRouter, Api.Airforce, Requesty, Runcrate, NovAI, cheapllm.shop, Synap, Munito AI, Kado, Kilo AI Gateway, Plugsky, BlockRun, OVHcloud AI Endpoints, AI Horde, aichat.fyi, FreeInference, Mixlayer, Token Harbor, Vaaya, GrexLabs, Malibu, LLMTR, OriginCoder, SambaNova Cloud, Kitani, BazaarLink, OrcaRouter, Zro, KiosAPI, Routeway, Inpherio, Gonka Broker, dl.new, AetherComputee
   - [Speed Tier Legend](#speed-tier-legend)
   - [Quick Comparison Table](#quick-comparison-table)
   - [Code Snippets](#code-snippets)
@@ -825,6 +825,22 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 > One Free account per person; GitHub account age is checked at sign-in. When the week is spent, requests pause until the reset, no overage charges. Paid plans (from $3/month) add Kimi K3.1, Hy4 Flash and GLM 5.3 Flash.
 
 ---
+
+### [AetherComputee](https://www.aethercomputee.com/) 🇮🇳
+
+> OpenAI-compatible gateway with a recurring free token pool: 50M tokens a month, claimed as 5M a day in the console, no credit card required. Verified 23 December 2026.
+
+| Detail | Info |
+|---|---|
+| **Free Models** | `glm-5.3-flash` (200K), `deepseek-v4.1-flash` (200K), `mimo-2.6-flash` (200K), all with 128K max output; `glm-5.4` and `claude-fable-5.2` share a separate free pool of 1M tokens/day and 1,000 requests/day |
+| **Rate Limits** | 50M tokens/month, claimed as 5M/day in the console after midnight IST; 5 RPM, 5 concurrent requests ([free plan](https://www.aethercomputee.com/), [terms](https://www.aethercomputee.com/terms)) |
+| **OpenAI Compat** | ✅ Yes - `https://api.aethercomputee.com/v1` |
+| **SDKs** | Python (via `openai`), JS/TS (via `openai`), REST |
+| **Speed Tier** | 🟡 Medium (default, not measured) |
+
+> The daily 5M tokens must be claimed manually in the console; unclaimed days do not roll over. The vendor Terms and FAQ elsewhere quote 30 RPM and 20-30 concurrent requests, conflicting with the 5 RPM / 5 concurrent on the pricing card - the lower figure is used here. Prompts and completions are kept in a private console log for 30 days. The gateway also lists models under names that match no public Anthropic or OpenAI release (Claude Fable 5.2, GPT-6.3 Astra), so only the open-weight models above are listed here.
+
+---
 ## Speed Tier Legend
 
   | Tier | Typical Output Speed | Hardware |
@@ -839,7 +855,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 
   ## Quick Comparison — Free LLM APIs at a Glance
 
-  All 54 **free LLM API providers** side by side. Sorted by category (provider-first, then inference). Use this to pick the right free AI API for your use case before diving into the full entry above.
+  All 55 **free LLM API providers** side by side. Sorted by category (provider-first, then inference). Use this to pick the right free AI API for your use case before diving into the full entry above.
 
   | Provider | Best Free Model | RPM | RPD | OpenAI Compat | Speed |
   |---|---|---|---|---|---|
@@ -897,6 +913,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 | Inpherio | Gemma 4 E4B (free) | Undocumented | 25 | ✅ | 🟡 | 
 | Gonka Broker | DeepSeek V4 Flash (free) | Undocumented | monthly grant (~1M tok) | ✅ | 🟡 |
 | dl.new | DeepSeek V4.1 Flash | Undocumented | weekly grant (10M tok) | ✅ | 🟡 |
+| AetherComputee | DeepSeek V4.1 Flash | 5 | monthly grant (50M tok) | ✅ | 🟡 |
 
   > \* Mistral free tier is token-volume capped (1B tokens/month), not RPD capped.
 > \* GrexLabs free tier is stated as unlimited with platform anti-abuse protections; capacity is shared and requests may be queued or shed.
@@ -973,6 +990,7 @@ PROVIDERS = {
     "inpherio":    ("https://inpherio.co.uk/v1",                    "gemma4:e4b"),
     "gonka":      ("https://proxy.gonkabroker.com/v1",              "deepseek-ai/DeepSeek-V4-Flash-0731"),
     "dl.new":     ("https://api.dl.new/v1",                         "deepseek/deepseek-v4.1-flash-1214"),
+    "aethercomputee": ("https://api.aethercomputee.com/v1",               "deepseek-v4.1-flash"),
 }
 ```
 
