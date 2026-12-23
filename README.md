@@ -1029,6 +1029,7 @@ Looking for something specific? These searches might help:
 - **190 free AI services beyond LLMs — image, voice, video, GPU, deployment** → [Free AI Quotas](https://freeai.yandongli.eu.org/) — Weekly-verified catalog of 190 free/trial AI services with signup method, card requirement, exact quota numbers, China accessibility and last-verified dates; open dataset (JSON/CSV, CC BY 4.0) at [aipics/free-ai-quotas](https://github.com/aipics/free-ai-quotas)
 
 ---
+- **MCP server directory** → browse [BestMCPServers.ai](https://bestmcpservers.ai/) to discover Model Context Protocol servers for connecting LLMs to external tools
 
 ## Related Lists
 
