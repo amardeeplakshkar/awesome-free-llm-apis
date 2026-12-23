@@ -824,6 +824,20 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 
 > One Free account per person; GitHub account age is checked at sign-in. When the week is spent, requests pause until the reset, no overage charges. Paid plans (from $3/month) add Kimi K3.1, Hy4 Flash and GLM 5.3 Flash.
 
+### [X-APIKEY](https://x-apikey.com/free-token) 🌐
+
+> OpenAI-compatible gateway for LLMs, 4K image generation, XVoice TTS/STT, and a B2B digital catalog through one key. Daily Free Token check-in (CAPTCHA) unlocks 100 requests/day and 3,000,000 tokens/model/day for two models, resetting 00:00 UTC+7. Verified 23 December 2026.
+
+| Detail | Info |
+| --- | --- |
+| **Free Models** | `deepseek-v4.1-flash-1017` (1M context, 384K output), `hy4-flash` (1M context, 384K output) |
+| **Rate Limits** | 100 requests/day and 3,000,000 tokens/model/day per model, reset 00:00 UTC+7; referral bonus +50 requests and +2,000,000 tokens ([free-token](https://x-apikey.com/free-token)) |
+| **OpenAI Compat** | ✅ Yes - `https://api.x-apikey.com/v1` |
+| **SDKs** | REST (OpenAI-compatible; Python/JS via `openai`) |
+| **Speed Tier** | 🟡 Medium (not measured) |
+
+> Daily check-in requires CAPTCHA; credential auto-issued at `https://api.x-apikey.com/v1`. No credit card needed for the Free Token path; other usage is self-serve pay-as-you-go from about $1 USD (1 credit = 1,000 VND). Live catalog: `https://x-apikey.com/api/pricing`.
+
 ---
 ## Speed Tier Legend
 
