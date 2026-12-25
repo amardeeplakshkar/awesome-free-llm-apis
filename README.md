@@ -31,7 +31,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 - [Provider APIs](#provider-apis) — companies that train or fine-tune their own models
   - includes Google Gemini, Mistral AI, Cohere, Zhipu AI, Merkium, Inola, OpenTyphoon
 - [Inference Providers](#inference-providers) — third-party platforms hosting open-weight models
-  - includes Groq, AnyAPI, Cerebras, OpenRouter, GitHub Models, NVIDIA NIM, Hugging Face, Cloudflare, CLōD, Kluster AI, LLM7.io, OpenClaw AI, Pollinations AI, CrowLLM, UnoRouter, Api.Airforce, Requesty, Runcrate, NovAI, cheapllm.shop, Synap, Munito AI, Kado, Kilo AI Gateway, Plugsky, BlockRun, OVHcloud AI Endpoints, AI Horde, aichat.fyi, FreeInference, Mixlayer, Token Harbor, Vaaya, GrexLabs, Malibu, LLMTR, OriginCoder, SambaNova Cloud, Kitani, BazaarLink, OrcaRouter, Zro, KiosAPI, Routeway, Inpherio, Gonka Broker, dl.new, AetherComputee, MegaNova AI
+  - includes Groq, AnyAPI, Cerebras, OpenRouter, GitHub Models, NVIDIA NIM, Hugging Face, Cloudflare, CLōD, Kluster AI, LLM7.io, OpenClaw AI, Pollinations AI, CrowLLM, UnoRouter, Api.Airforce, Requesty, Runcrate, NovAI, cheapllm.shop, Synap, Munito AI, Kado, Kilo AI Gateway, Plugsky, BlockRun, OVHcloud AI Endpoints, AI Horde, aichat.fyi, FreeInference, Mixlayer, Token Harbor, Vaaya, GrexLabs, Malibu, LLMTR, OriginCoder, SambaNova Cloud, Kitani, BazaarLink, OrcaRouter, Zro, KiosAPI, Routeway, Inpherio, Gonka Broker, dl.new, AetherComputee, MegaNova AI, FLOPMesh
   - [Speed Tier Legend](#speed-tier-legend)
   - [Quick Comparison Table](#quick-comparison-table)
   - [Code Snippets](#code-snippets)
@@ -854,6 +854,22 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 > Roleplay-oriented platform; the free quota is for onboarding, testing and lightweight production use per the vendor docs. Manta Pro and GLM-4.7-Flash need Tier 2 ($1 deposit). Paid usage after the free quota only starts if the charge switch is turned on.
 
 ---
+
+### [FLOPMesh](https://flopmesh.com/broker) 🌐
+
+> Sponsored gateway for the FLOP decentralized GPU network serving open-weight models through one OpenAI- and Anthropic-compatible API key — zero signup, no credit card, no phone number, and no email (`POST https://api.flopmesh.com/v1/free/keys`).
+
+| Detail | Info |
+|---|---|
+| **Free Models** | Open-weight Qwen3 / Qwen2.5 lineup — live catalog at `GET https://api.flopmesh.com/v1/models` (currently `qwen/qwen3-14b` 40K, `qwen/qwen3-32b-fp8` 16K, `qwen/qwen2.5-14b-instruct` 32K, `qwen/qwen3-4b` 40K) |
+| **Rate Limits** | 30 RPM · 4 concurrent active chats per key; up to 3 free keys/24h per IP ([broker docs](https://flopmesh.com/broker), [integrations](https://flopmesh.com/flop-openrouter-litellm-broker-guide)) |
+| **OpenAI Compat** | ✅ Yes - `https://api.flopmesh.com/v1` (`/v1/chat/completions`, `/v1/responses`, and Anthropic-compatible `/v1/messages`) |
+| **SDKs** | Python (via `openai` / `anthropic`), JS/TS (via `openai` / `@anthropic-ai/sdk`), REST |
+| **Speed Tier** | 🟡 Medium (calibrated H100/A100 network GPUs; cold channel open can add ~10-20s on first turn) |
+
+> Model lineup follows live network GPU capacity and reports `"pricing": {"prompt": "0", "completion": "0"}` at `/v1/models`.
+
+---
 ## Speed Tier Legend
 
   | Tier | Typical Output Speed | Hardware |
@@ -928,6 +944,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 | dl.new | DeepSeek V4.1 Flash | Undocumented | weekly grant (10M tok) | ✅ | 🟡 |
 | AetherComputee | DeepSeek V4.1 Flash | 5 | monthly grant (50M tok) | ✅ | 🟡 |
 | MegaNova AI | Manta Flash 1.0 | 60 | 50/model (550 total) | ✅ | 🟡 |
+| FLOPMesh | Qwen3 family (live at `/v1/models`) | 30 | 4 concurrent (rate-limited) | ✅ | 🟡 |
 
   > \* Mistral free tier is token-volume capped (1B tokens/month), not RPD capped.
 > \* GrexLabs free tier is stated as unlimited with platform anti-abuse protections; capacity is shared and requests may be queued or shed.
