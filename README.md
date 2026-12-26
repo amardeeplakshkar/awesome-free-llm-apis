@@ -1,12 +1,12 @@
 # Best Free LLM APIs - awesome-free-llm-apis 🧠
 
-> A curated list of 57 permanently free LLM APIs - with rate limits, OpenAI SDK compatibility, available SDKs, speed tiers, and free model lists. No trial credits. No time-limited promos. No credit card required. Built for developers building AI apps on a free tier, with entries verified against official provider documentation.
+> A curated list of 60 permanently free LLM APIs - with rate limits, OpenAI SDK compatibility, available SDKs, speed tiers, and free model lists. No trial credits. No time-limited promos. No credit card required. Built for developers building AI apps on a free tier, with entries verified against official provider documentation.
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 ![Updated](https://img.shields.io/badge/updated-December%202026-brightgreen)
 ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue)
 ![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey)
-![Providers](https://img.shields.io/badge/providers-57-orange)
+![Providers](https://img.shields.io/badge/providers-60-orange)
 
 **Keywords:** `free LLM API` · `free AI API` · `OpenAI compatible API` · `free GPT API` · `free Llama API` · `free inference API` · `LLM API key` · `no credit card AI API` · `free tier AI` · `open source LLM hosting`
 
@@ -31,7 +31,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 - [Provider APIs](#provider-apis) — companies that train or fine-tune their own models
   - includes Google Gemini, Mistral AI, Cohere, Zhipu AI, Merkium, Inola, OpenTyphoon
 - [Inference Providers](#inference-providers) — third-party platforms hosting open-weight models
-  - includes Groq, AnyAPI, OpenRouter, GitHub Models, NVIDIA NIM, Hugging Face, Cloudflare, CLōD, Kluster AI, LLM7.io, OpenClaw AI, Pollinations AI, CrowLLM, UnoRouter, Api.Airforce, Requesty, Runcrate, NovAI, cheapllm.shop, Synap, Munito AI, Kado, Kilo AI Gateway, Plugsky, BlockRun, OVHcloud AI Endpoints, AI Horde, aichat.fyi, FreeInference, Mixlayer, Token Harbor, Vaaya, GrexLabs, Malibu, LLMTR, OriginCoder, SambaNova Cloud, Kitani, BazaarLink, OrcaRouter, Zro, KiosAPI, Routeway, Inpherio, Gonka Broker, dl.new, AetherComputee, MegaNova AI, FLOPMesh, LLM.kiwi
+  - includes Groq, AnyAPI, OpenRouter, GitHub Models, NVIDIA NIM, Hugging Face, Cloudflare, CLōD, Kluster AI, LLM7.io, OpenClaw AI, Pollinations AI, CrowLLM, UnoRouter, Api.Airforce, Requesty, Runcrate, NovAI, cheapllm.shop, Synap, Munito AI, Kado, Kilo AI Gateway, Plugsky, BlockRun, OVHcloud AI Endpoints, AI Horde, aichat.fyi, FreeInference, Mixlayer, Token Harbor, Vaaya, GrexLabs, Malibu, LLMTR, OriginCoder, SambaNova Cloud, Kitani, BazaarLink, OrcaRouter, Zro, KiosAPI, Routeway, Inpherio, Gonka Broker, dl.new, AetherComputee, MegaNova AI, FLOPMesh, LLM.kiwi, TensorNet App, SuperToken, Bytez
   - [Speed Tier Legend](#speed-tier-legend)
   - [Quick Comparison Table](#quick-comparison-table)
   - [Code Snippets](#code-snippets)
@@ -869,6 +869,48 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 
 > The vendor docs say "currently free" rather than permanent, publish no numeric limits and no model list on the vendor pages (query `GET /v1/models` for current availability) - the model list above is from third-party verifiers checked 10-14 December 2026 and a live API probe on 25 December 2026. The Pro plan is EUR 29.99/month and raises limits 5x. Free access is not unlimited capacity; the docs warn against creating many keys to evade limits.
 
+### [TensorNet App](https://api.tensornet.app/) 🌐
+
+> No-account, no-key OpenAI-compatible API for one open model, Qwen3 14B, with a daily renewing allowance and no credit card. Any text works as the key. Verified 26 December 2026.
+
+| Detail | Info |
+|---|---|
+| **Free Models** | `qwen/qwen3-14b` |
+| **Rate Limits** | 6 RPM · 200 RPD per person, 2 at once; 3,000 requests/day shared across all users, resets 00:00 UTC ([limits](https://api.tensornet.app/limits)) |
+| **OpenAI Compat** | ✅ Yes - `https://api.tensornet.app/v1` |
+| **SDKs** | Python (via `openai`), JS/TS (via `openai`), REST |
+| **Speed Tier** | 🟡 Medium (default, not measured) |
+
+> Free for as long as the FLOP public test network runs, with a pause of up to an hour about every two days (503). No tools, no images, no own sampling settings. Answers usually take 3 to 25 seconds. The vendor does not store or log prompts.
+
+### [SuperToken](https://std.ai.id) 🇮🇩
+
+> Indonesian gateway with five free open-weight models on a daily-resetting shared quota, no credit card. Google or Telegram sign-in. Verified 26 December 2026.
+
+| Detail | Info |
+|---|---|
+| **Free Models** | `st/deepseek-v4.1-flash-free` (1M), `st/deepseek-ai/DeepSeek-V4-Flash-0731-free` (1M), `st/MiniMaxAI/MiniMax-M2.7:FREE` (204.8K), `st/zai-org/GLM-5.3-Flash:FREE` (1M), `st/auto` |
+| **Rate Limits** | Shared-key daily quota, amount not published, resets 00:00 UTC ([models](https://std.ai.id/models)) |
+| **OpenAI Compat** | ✅ Yes - `https://std.ai.id/v1` (also Anthropic-compatible at `/v1/messages`) |
+| **SDKs** | Python (via `openai`), JS/TS (via `openai`), REST |
+| **Speed Tier** | 🟡 Medium (default, not measured) |
+
+> The free quota is shared across all users on the shared key and can run out during the day. The free model list can change at any time. Closed models in the catalog (Claude, GPT-6) are paid only.
+
+### [Bytez](https://bytez.com) 🌐
+
+> Serverless API over open models with a recurring free credit: $1 every 4 weeks for open models up to 7B, no credit card. Verified 26 December 2026.
+
+| Detail | Info |
+|---|---|
+| **Free Models** | Open models up to 7B, for example `Qwen/Qwen3-4B` |
+| **Rate Limits** | $1 free credit every 4 weeks, each grant expires 4 weeks after it is issued; 1 concurrent request on open models ([billing](https://docs.bytez.com/model-api/docs/billing)) |
+| **OpenAI Compat** | ✅ Yes - `https://api.bytez.com/models/v2/openai/v1` |
+| **SDKs** | Python (via `openai`), JS/TS (via `openai`), REST |
+| **Speed Tier** | 🟡 Medium (default, not measured) |
+
+> Free credit covers open models up to 7B only; larger open models need paid credit. Closed models are billed at provider price plus a 2% platform fee and are not covered by the free credit.
+
 ---
 ## Speed Tier Legend
 
@@ -884,7 +926,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 
   ## Quick Comparison — Free LLM APIs at a Glance
 
-  All 57 **free LLM API providers** side by side. Sorted by category (provider-first, then inference). Use this to pick the right free AI API for your use case before diving into the full entry above.
+  All 60 **free LLM API providers** side by side. Sorted by category (provider-first, then inference). Use this to pick the right free AI API for your use case before diving into the full entry above.
 
   | Provider | Best Free Model | RPM | RPD | OpenAI Compat | Speed |
   |---|---|---|---|---|---|
@@ -947,6 +989,9 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 | MegaNova AI | Manta Flash 1.0 | 60 | 50/model (550 total) | ✅ | 🟡 |
 | FLOPMesh | Qwen3 family (live at `/v1/models`) | 30 | 4 concurrent (rate-limited) | ✅ | 🟡 |
 | LLM.kiwi | Nemotron 3 Ultra | Undocumented | baseline, amount Undocumented | ✅ | 🟡 |
+| TensorNet App | Qwen3 14B | 6 | 200 | ✅ | 🟡 |
+| SuperToken | DeepSeek V4.1 Flash (free) | Undocumented | shared daily quota, amount Undocumented | ✅ | 🟡 |
+| Bytez | Qwen3-4B | Undocumented | $1 credit / 4 weeks | ✅ | 🟡 |
 
   > \* Mistral free tier is token-volume capped (1B tokens/month), not RPD capped.
 > \* GrexLabs free tier is stated as unlimited with platform anti-abuse protections; capacity is shared and requests may be queued or shed.
@@ -1026,6 +1071,9 @@ PROVIDERS = {
     "meganova": ("https://api.meganova.ai/v1", "meganova-ai/manta-flash-1.0"),
     "flopmesh": ("https://api.flopmesh.com/v1", "qwen/qwen3-14b"),
     "llmkiwi": ("https://api.llm.kiwi/v1", "nemotron-3-ultra"),
+    "tensornet": ("https://api.tensornet.app/v1", "qwen/qwen3-14b"),
+    "supertoken": ("https://std.ai.id/v1", "st/deepseek-v4.1-flash-free"),
+    "bytez": ("https://api.bytez.com/models/v2/openai/v1", "Qwen/Qwen3-4B"),
 }
 ```
 
