@@ -526,7 +526,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 
 ### [OVHcloud AI Endpoints](https://docs.ovhcloud.com/en/guides/public-cloud/ai-machine-learning/ai-endpoints-getting-started) 🇫🇷
 
-> Open-weight models hosted in the EU by OVHcloud, callable anonymously with no account and no credit card. In practice only Qwen3.8-27B is usable this way, at 2 requests per minute per IP and up to 1,000 characters per prompt. Verified 26 December 2026.
+> Open-weight models hosted in the EU by OVHcloud, callable anonymously with no account and no credit card. Of the 17 chat models tested, only Qwen3.8-27B is usable this way, at 2 requests per minute per IP and up to 1,000 characters per prompt. Verified 26 December 2026.
 
 | Detail | Info |
 | --- | --- |
