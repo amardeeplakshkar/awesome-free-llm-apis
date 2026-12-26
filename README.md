@@ -512,12 +512,12 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 
 ### [OVHcloud AI Endpoints](https://docs.ovhcloud.com/en/guides/public-cloud/ai-machine-learning/ai-endpoints-getting-started) 🇫🇷
 
-> Open-weight models hosted in the EU by OVHcloud, callable anonymously with no account and no credit card at 2 requests per minute per IP per model. Verified 13 December 2026.
+> Open-weight models hosted in the EU by OVHcloud, callable anonymously with no account and no credit card. Of the 17 chat models tested, only Qwen3.8-27B is usable this way, at 2 requests per minute per IP and up to 1,000 characters per prompt. Verified 26 December 2026.
 
 | Detail | Info |
 | --- | --- |
-| **Free Models** | gpt-oss-120b, Qwen3.5-397B-A17B, Qwen3.8-27B, Mistral Small 3.2 24B, DeepSeek V4.1 Flash + more open-weight models in the catalog, via anonymous access |
-| **Rate Limits** | 2 RPM per IP per model anonymous ([source](https://docs.ovhcloud.com/en/guides/public-cloud/ai-machine-learning/ai-endpoints-troubleshooting)) |
+| **Free Models** | Qwen3.8-27B, via anonymous access (the 16 other chat models tested allow 1 anonymous request per year) |
+| **Rate Limits** | 2 RPM per IP, max 1,000 characters per prompt; the others return `x-ratelimit-limit-year: 1` (documented: 2 RPM per IP per model, [source](https://docs.ovhcloud.com/en/guides/public-cloud/ai-machine-learning/ai-endpoints-troubleshooting)) |
 | **OpenAI Compat** | ✅ Yes - `https://oai.endpoints.kepler.ai.cloud.ovh.net/v1` |
 | **SDKs** | Python (via `openai`), JS/TS (via `openai`), REST |
 | **Speed Tier** | 🟡 Medium (default, not measured) |
@@ -920,7 +920,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 | Kilo AI Gateway | Nemotron 3 Ultra 550B (free) | ~3.3 (200/hour) | 200/hour per IP | ✅ | 🟡 |
 | Plugsky | plugsky-micro | 30 | 100 | ✅ | 🟡 |
 | BlockRun | Nemotron 3 Ultra 550B (free) | 10 | 100/hour per IP | ✅ | 🟡 |
-| OVHcloud AI Endpoints | gpt-oss-120b (anonymous) | 2/model | Undocumented | ✅ | 🟡 |
+| OVHcloud AI Endpoints | Qwen3.8-27B (anonymous) | 2 | Undocumented | ✅ | 🟡 |
 | AI Horde | Llama 3.1 8B (rotating) | Undocumented | Undocumented | ✅ | 🔴 |
 | aichat.fyi | Qwen3.5 9B | Undocumented | Undocumented | ⚠️ | 🟡 |
 |aichat.fyi | staccs/Qwen3.5-9B-Ablit-Qwencoin-GGUF | Undocumented | Undocumented | ⚠️ | 🟡 |
@@ -1001,7 +1001,7 @@ PROVIDERS = {
     "kilo": ("https://ai-gateway.kilo.ai/api/v1", "kilo-auto/free"),
     "plugsky": ("https://api.plugsky.com/v1", "plugsky-micro"),
     "blockrun": ("https://blockrun.ai/api/v1", "nvidia/nemotron-3.5-bolt"),
-    "ovhcloud": ("https://oai.endpoints.kepler.ai.cloud.ovh.net/v1", "gpt-oss-120b"),
+    "ovhcloud": ("https://oai.endpoints.kepler.ai.cloud.ovh.net/v1", "Qwen3.8-27B"),
     "ai-horde": ("https://oai.aihorde.net/v1", "koboldcpp/Meta-Llama-3.1-8B-Instruct"),
     "freeinference": ("https://freeinference.org/v1", "glm-5.3-flash"),
     "mixlayer": ("https://mixlayer.ai/v1", "qwen/qwen3.5-4b-free"),
