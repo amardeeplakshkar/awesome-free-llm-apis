@@ -31,7 +31,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 - [Provider APIs](#provider-apis) — companies that train or fine-tune their own models
   - includes Google Gemini, Mistral AI, Cohere, Zhipu AI, Merkium, Inola, OpenTyphoon
 - [Inference Providers](#inference-providers) — third-party platforms hosting open-weight models
-  - includes Groq, AnyAPI, OpenRouter, GitHub Models, NVIDIA NIM, Hugging Face, Cloudflare, CLōD, Kluster AI, LLM7.io, OpenClaw AI, Pollinations AI, CrowLLM, UnoRouter, Api.Airforce, Requesty, Runcrate, NovAI, cheapllm.shop, Synap, Munito AI, Kado, Kilo AI Gateway, Plugsky, BlockRun, OVHcloud AI Endpoints, AI Horde, aichat.fyi, FreeInference, Mixlayer, Token Harbor, Vaaya, GrexLabs, Malibu, LLMTR, OriginCoder, SambaNova Cloud, Kitani, BazaarLink, OrcaRouter, Zro, KiosAPI, Routeway, Inpherio, Gonka Broker, dl.new, AetherComputee, MegaNova AI, FLOPMesh, LLM.kiwi, TensorNet App, SuperToken, Bytez
+  - includes Groq, AnyAPI, OpenRouter, GitHub Models, NVIDIA NIM, Hugging Face, Cloudflare, CLōD, Kluster AI, LLM7.io, OpenClaw AI, Pollinations AI, CrowLLM, UnoRouter, Api.Airforce, Requesty, Runcrate, NovAI, cheapllm.shop, Synap, Munito AI, Kado, Kilo AI Gateway, Plugsky, BlockRun, OVHcloud AI Endpoints, AI Horde, aichat.fyi, FreeInference, Mixlayer, Token Harbor, Vaaya, GrexLabs, Malibu, LLMTR, OriginCoder, SambaNova Cloud, Kitani, InferDex, BazaarLink, OrcaRouter, Zro, KiosAPI, Routeway, Inpherio, Gonka Broker, dl.new, AetherComputee, MegaNova AI, FLOPMesh, LLM.kiwi, TensorNet App, SuperToken, Bytez
   - [Speed Tier Legend](#speed-tier-legend)
   - [Quick Comparison Table](#quick-comparison-table)
   - [Code Snippets](#code-snippets)
@@ -681,6 +681,22 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 | **Speed Tier** | 🟡 Medium (default, not measured) |
 
 > Free traffic uses available capacity after paid traffic, and a live shared daily cap applies on top of the per-account limits. The vendor does not use the word permanent, but no expiry is published for the free tier.
+
+---
+
+### [InferDex](https://inferdex.dev/signup) 🇺🇸
+
+> Open LLM inference marketplace and unified API gateway with permanent free 1M-context reasoning models and no credit card required. Verified 27 December 2026.
+
+| Detail | Info |
+| --- | --- |
+| **Free Models** | `inferdex/muse-glimmer-1.5:free` (1M ctx / 65K out), `inferdex/muse-ember-1.1:free` (1M ctx / 65K out) |
+| **Rate Limits** | 100M tokens/day, 1 concurrent request per account (3 concurrent after $5 deposit) ([models & docs](https://inferdex.dev/docs)) |
+| **OpenAI Compat** | ✅ Yes - `https://inferdex.dev/v1` (also supports Anthropic & Gemini formats) |
+| **SDKs** | Python (via openai/anthropic), JS/TS (via openai/anthropic), REST |
+| **Speed Tier** | 🟢 Fast |
+
+**Notes:** Email verification required; no credit card needed for free models. Promotional zero-cost models and 120+ pay-as-you-go marketplace models are also available on the same API key ([models](https://inferdex.dev/models)).
 
 ---
 
