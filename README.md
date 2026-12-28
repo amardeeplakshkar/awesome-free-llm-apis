@@ -14,7 +14,7 @@
 
 ## Why This List - The Most Detailed Free LLM API Directory
 
-Most "free LLM API" lists give you a name and a link. This one gives you everything you need to decide *before* you sign up — so you're not hunting across dozens of different docs pages to compare rate limits, SDK support, and OpenAI compatibility:
+Most "free LLM API" lists give you a name and a link. This one gives you everything you need to decide *before* you sign up - so you're not hunting across dozens of different docs pages to compare rate limits, SDK support, and OpenAI compatibility:
 
 | Column | What it means |
 |---|---|
@@ -28,9 +28,9 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 
 ## Contents
 
-- [Provider APIs](#provider-apis) — companies that train or fine-tune their own models
+- [Provider APIs](#provider-apis) - companies that train or fine-tune their own models
   - includes Google Gemini, Mistral AI, Cohere, Zhipu AI, Merkium, Inola, OpenTyphoon
-- [Inference Providers](#inference-providers) — third-party platforms hosting open-weight models
+- [Inference Providers](#inference-providers) - third-party platforms hosting open-weight models
   - includes Groq, AnyAPI, OpenRouter, GitHub Models, NVIDIA NIM, Hugging Face, Cloudflare, CLōD, Kluster AI, LLM7.io, OpenClaw AI, Pollinations AI, CrowLLM, UnoRouter, Api.Airforce, Requesty, Runcrate, NovAI, cheapllm.shop, Synap, Munito AI, Kado, Kilo AI Gateway, Plugsky, BlockRun, OVHcloud AI Endpoints, AI Horde, aichat.fyi, FreeInference, Mixlayer, Token Harbor, Vaaya, GrexLabs, Malibu, LLMTR, OriginCoder, SambaNova Cloud, Kitani, BazaarLink, OrcaRouter, Zro, KiosAPI, Routeway, Inpherio, Gonka Broker, dl.new, AetherComputee, MegaNova AI, FLOPMesh, LLM.kiwi, TensorNet App, SuperToken, Bytez
   - [Speed Tier Legend](#speed-tier-legend)
   - [Quick Comparison Table](#quick-comparison-table)
@@ -39,7 +39,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 
   ---
 
-  ## Provider APIs — First-Party Free LLM APIs
+  ## Provider APIs - First-Party Free LLM APIs
 
   APIs run by the companies that train or fine-tune the models themselves. These are **official free AI APIs** directly from the model creators.
 
@@ -53,7 +53,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
   |---|---|
   | **Free Models** | Gemini 2.5 Pro, Gemini 2.0 Flash, Gemini 1.5 Flash, Gemini 1.5 Flash-8B, Gemini 1.0 Pro |
   | **Rate Limits** | 15 RPM / 1,500 RPD (Flash) · 2 RPM / 50 RPD (2.5 Pro) |
-  | **OpenAI Compat** | ✅ Yes — `https://generativelanguage.googleapis.com/v1beta/openai/` |
+  | **OpenAI Compat** | ✅ Yes - `https://generativelanguage.googleapis.com/v1beta/openai/` |
   | **SDKs** | Python (`google-generativeai`), JS/TS, REST, Go, Swift, Dart |
   | **Speed Tier** | 🟢 Fast (Flash) · 🟡 Medium (Pro) |
 
@@ -63,13 +63,13 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 
   ### [Mistral AI](https://console.mistral.ai/api-keys) 🇪🇺
 
-  > European flagship. Apache 2.0 licensed models — free to use and self-host. One of the best free tiers for token volume.
+  > European flagship. Apache 2.0 licensed models - free to use and self-host. One of the best free tiers for token volume.
 
   | Detail | Info |
   |---|---|
   | **Free Models** | Mistral Small 3.1, Mistral Large 3, Ministral 8B, Codestral Mamba, Mistral Embed |
   | **Rate Limits** | 1 req/sec · 1B tokens/month |
-  | **OpenAI Compat** | ✅ Yes — `https://api.mistral.ai/v1` |
+  | **OpenAI Compat** | ✅ Yes - `https://api.mistral.ai/v1` |
   | **SDKs** | Python (`mistralai`), JS/TS (`@mistralai/mistralai`), REST |
   | **Speed Tier** | 🟡 Medium |
 
@@ -83,7 +83,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
   |---|---|
   | **Free Models** | Command A, Command R+, Command R, Aya Expanse 32B, Aya Expanse 8B + 5 more |
   | **Rate Limits** | 20 RPM · 1,000 req/month |
-  | **OpenAI Compat** | ⚠️ Partial — native SDK preferred (`cohere-python`) |
+  | **OpenAI Compat** | ⚠️ Partial - native SDK preferred (`cohere-python`) |
   | **SDKs** | Python (`cohere`), JS/TS (`cohere-ai`), Go, Java, REST |
   | **Speed Tier** | 🟡 Medium |
 
@@ -91,13 +91,13 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 
   ### [Zhipu AI](https://open.bigmodel.cn/usercenter/apikeys) 🇨🇳
 
-  > Chinese AI lab. Flash models are genuinely free with no published cap — good for experimentation.
+  > Chinese AI lab. Flash models are genuinely free with no published cap - good for experimentation.
 
   | Detail | Info |
   |---|---|
   | **Free Models** | GLM-4.7-Flash, GLM-4.5-Flash, GLM-4.6V-Flash (vision) |
   | **Rate Limits** | Undocumented |
-  | **OpenAI Compat** | ✅ Yes — `https://open.bigmodel.cn/api/paas/v4/` |
+  | **OpenAI Compat** | ✅ Yes - `https://open.bigmodel.cn/api/paas/v4/` |
   | **SDKs** | Python (`zhipuai`), REST |
   | **Speed Tier** | 🟡 Medium |
 
@@ -144,9 +144,9 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 | **Speed Tier** | 🟡 Medium (default, not measured) |
 
 ---
-## Inference Providers — Free Third-Party LLM Hosting
+## Inference Providers - Free Third-Party LLM Hosting
 
-  Third-party platforms hosting open-weight models from various sources (Meta, Mistral, DeepSeek, etc.). These are **free AI inference APIs** — no need to self-host.
+  Third-party platforms hosting open-weight models from various sources (Meta, Mistral, DeepSeek, etc.). These are **free AI inference APIs** - no need to self-host.
 
   ---
 
@@ -158,9 +158,9 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
   |---|---|
   | **Free Models** | GPT-OSS 120B, GPT-OSS 20B, Qwen3.8 27B |
   | **Rate Limits** | GPT-OSS 120B: 10 RPM · 100 RPD · 8,000 TPM · 200,000 tokens/day ([free plan limits by model](https://console.groq.com/docs/rate-limits)) |
-  | **OpenAI Compat** | ✅ Yes — `https://api.groq.com/openai/v1` |
+  | **OpenAI Compat** | ✅ Yes - `https://api.groq.com/openai/v1` |
   | **SDKs** | Python (`groq`), JS/TS (`groq`), REST |
-  | **Speed Tier** | 🟢 Fast — [Groq lists 500 tokens/sec for GPT-OSS 120B](https://console.groq.com/docs/models) |
+  | **Speed Tier** | 🟢 Fast - [Groq lists 500 tokens/sec for GPT-OSS 120B](https://console.groq.com/docs/models) |
 
   ---
 
@@ -172,7 +172,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
   |---|---|
   | **Free Models** | Llama 3.3 70B, Qwen3 Coder, QwQ 32B, Gemma 4, Nemotron-3 Super, Mistral Small 3.1, DeepSeek Chat, GPT-OSS-120B + many more |
   | **Rate Limits** | 20 RPM · 200 RPD |
-  | **OpenAI Compat** | ✅ Yes — `https://api.anyapi.ai/v1` |
+  | **OpenAI Compat** | ✅ Yes - `https://api.anyapi.ai/v1` |
   | **SDKs** | Python (via `openai`), JS/TS (via `openai`), REST |
   | **Speed Tier** | 🟡 Medium |
 
@@ -186,21 +186,21 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
   |---|---|
   | **Free Models** | DeepSeek R1, Llama 3.3 70B, GPT-OSS-120B, Qwen3 Coder 480B + 27 more (models ending in `:free`) |
   | **Rate Limits** | 20 RPM · 200 RPD |
-  | **OpenAI Compat** | ✅ Yes — `https://openrouter.ai/api/v1` |
+  | **OpenAI Compat** | ✅ Yes - `https://openrouter.ai/api/v1` |
   | **SDKs** | Python (via `openai`), JS/TS (via `openai`), REST |
-  | **Speed Tier** | 🟡 Medium — routes to various backends, latency varies |
+  | **Speed Tier** | 🟡 Medium - routes to various backends, latency varies |
 
   ---
 
   ### [Api.Airforce](https://api.airforce) 🌐
 
-  > Unified OpenAI- and Anthropic-compatible gateway to 100+ models through one endpoint and one key. Permanent free tier, no credit card — pay-as-you-go from $0 for everything else.
+  > Unified OpenAI- and Anthropic-compatible gateway to 100+ models through one endpoint and one key. Permanent free tier, no credit card - pay-as-you-go from $0 for everything else.
 
   | Detail | Info |
   |---|---|
-  | **Free Models** | GPT-OSS-120B, GPT-OSS-20B, GLM-4.7-flash, Gemma 3, GPT-4o-mini — 13 free models total (+ free image & audio/music) |
+  | **Free Models** | GPT-OSS-120B, GPT-OSS-20B, GLM-4.7-flash, Gemma 3, GPT-4o-mini - 13 free models total (+ free image & audio/music) |
   | **Rate Limits** | Free tier rate-limited for light use · pay-as-you-go from $0 lifts limits |
-  | **OpenAI Compat** | ✅ Yes — `https://api.airforce/v1` |
+  | **OpenAI Compat** | ✅ Yes - `https://api.airforce/v1` |
   | **SDKs** | Python, JS/TS, Go, Java, C#, Rust, Dart, PHP |
   | **Speed Tier** | 🟢 Fast |
 
@@ -214,7 +214,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
   |---|---|
   | **Free Models** | GPT-4o, Llama 3.3 70B, DeepSeek-R1, Phi-4, Mistral Large + more |
   | **Rate Limits** | 10–15 RPM · 50–150 RPD (varies by model tier) |
-  | **OpenAI Compat** | ✅ Yes — `https://models.inference.ai.azure.com` |
+  | **OpenAI Compat** | ✅ Yes - `https://models.inference.ai.azure.com` |
   | **SDKs** | Python (`azure-ai-inference` or `openai`), JS/TS, REST |
   | **Speed Tier** | 🟡 Medium |
 
@@ -228,7 +228,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
   |---|---|
   | **Free Models** | Llama 3.3 70B, Mistral Large, Qwen3 235B, DeepSeek-R1 + more |
   | **Rate Limits** | 40 RPM (credit-based, replenishes) |
-  | **OpenAI Compat** | ✅ Yes — `https://integrate.api.nvidia.com/v1` |
+  | **OpenAI Compat** | ✅ Yes - `https://integrate.api.nvidia.com/v1` |
   | **SDKs** | Python (via `openai`), REST |
   | **Speed Tier** | 🟡 Medium |
 
@@ -242,9 +242,9 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
   |---|---|
   | **Free Models** | Llama 3.3 70B, Qwen2.5 72B, Mistral 7B, Zephyr, Phi + many more |
   | **Rate Limits** | $0.10 free credits/month (auto-refresh) |
-  | **OpenAI Compat** | ✅ Yes — `https://api-inference.huggingface.co/v1` |
+  | **OpenAI Compat** | ✅ Yes - `https://api-inference.huggingface.co/v1` |
   | **SDKs** | Python (`huggingface_hub`, `openai`), JS/TS, REST |
-  | **Speed Tier** | 🔴 Slow — shared queues, cold starts common |
+  | **Speed Tier** | 🔴 Slow - shared queues, cold starts common |
 
   ---
 
@@ -256,7 +256,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
   |---|---|
   | **Free Models** | Gemma 4 31B IT, Qwen 3.5 9B, Trinity Mini (text) · plus 5 free images/day and 3 free videos/day |
   | **Rate Limits** | Free text models: 50 requests · 200K tokens/day ([free tier details](https://clod.io/free-cheap-ai)) |
-  | **OpenAI Compat** | ✅ Yes — `https://api.clod.io/v1` |
+  | **OpenAI Compat** | ✅ Yes - `https://api.clod.io/v1` |
   | **SDKs** | Python (via `openai`), JS/TS (via `openai`), REST, remote MCP (`https://api.clod.io/mcp`) |
   | **Speed Tier** | 🟡 Medium (default, not measured) |
 
@@ -270,9 +270,9 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
   |---|---|
   | **Free Models** | Llama 3.3 70B, Qwen QwQ 32B, Phi-2, Gemma 7B + 47 more |
   | **Rate Limits** | 10,000 neurons/day (1 neuron ≈ 1 output token) |
-  | **OpenAI Compat** | ⚠️ Partial — own REST API format, not drop-in |
+  | **OpenAI Compat** | ⚠️ Partial - own REST API format, not drop-in |
   | **SDKs** | JS/TS (Workers SDK), Python (via REST), REST |
-  | **Speed Tier** | 🟡 Medium — edge inference, latency varies by region |
+  | **Speed Tier** | 🟡 Medium - edge inference, latency varies by region |
 
   ---
 
@@ -292,7 +292,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 
   ### [LLM7.io](https://token.llm7.io) 🇬🇧
 
-  > UK-based inference provider. Token-based rate limiting — free token increases RPM from 15 to 30.
+  > UK-based inference provider. Token-based rate limiting - free token increases RPM from 15 to 30.
 
   | Detail | Info |
   |---|---|
@@ -306,13 +306,13 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 
   ### [OpenClaw AI](https://ai.trxenergy.vip) 🌐
 
-  > Fully self-hosted OpenAI-compatible inference gateway. No account, no API key, no credit card — every IP gets 50,000 sats of free credits per day, then pay-per-token over Lightning (L402). Last verified: Aug 2026.
+  > Fully self-hosted OpenAI-compatible inference gateway. No account, no API key, no credit card - every IP gets 50,000 sats of free credits per day, then pay-per-token over Lightning (L402). Last verified: Aug 2026.
 
   | Detail | Info |
   |---|---|
   | **Free Models** | deepseek-r1, qwen3.6-27b, codellama-13b, llama3, llama2, openchat-7b, qwen2.5-1.5b |
-  | **Rate Limits** | 50,000 sats free/day/IP (L402 free tier; ~50M tokens at 1 sat/1k) — [documented in llms.txt](https://ai.trxenergy.vip/llms.txt) |
-  | **OpenAI Compat** | ✅ Yes — `https://ai.trxenergy.vip/v1` |
+  | **Rate Limits** | 50,000 sats free/day/IP (L402 free tier; ~50M tokens at 1 sat/1k) - [documented in llms.txt](https://ai.trxenergy.vip/llms.txt) |
+  | **OpenAI Compat** | ✅ Yes - `https://ai.trxenergy.vip/v1` |
   | **SDKs** | Python (via `openai`), JS/TS (via `openai`), REST |
   | **Speed Tier** | 🟡 Medium |
 
@@ -320,17 +320,17 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 
   ### [Pollinations AI](https://enter.pollinations.ai) 🇩🇪
 
-  > Berlin-based open-source platform. Unique in covering **text, image, video, and audio** generation all under one free API. No sign-up required for basic use — just hit the endpoint. API key unlocks higher limits and model access.
+  > Berlin-based open-source platform. Unique in covering **text, image, video, and audio** generation all under one free API. No sign-up required for basic use - just hit the endpoint. API key unlocks higher limits and model access.
 
   | Detail | Info |
   |---|---|
   | **Free Models** | openai, openai-large, openai-reasoning, gemini, gemini-large, mistral, llama (text) · flux, gpt-image, seedream, kontext (image) · wan-fast (video) · tts-1, 30+ ElevenLabs voices (audio) |
-  | **Rate Limits** | Per-IP, resets hourly. Undocumented exact cap — authenticated requests get priority limits |
-  | **OpenAI Compat** | ✅ Yes — `https://gen.pollinations.ai/v1` (text & audio endpoints) |
+  | **Rate Limits** | Per-IP, resets hourly. Undocumented exact cap - authenticated requests get priority limits |
+  | **OpenAI Compat** | ✅ Yes - `https://gen.pollinations.ai/v1` (text & audio endpoints) |
   | **SDKs** | Python (via `openai`), JS/TS (via `openai`), REST, MCP server |
   | **Speed Tier** | 🟡 Medium |
 
-  > 💡 **Standout feature:** The only free API on this list with image, video, and audio generation alongside text — all from one key. Also has an [MCP server](https://github.com/pollinations/pollinations) for use directly inside Claude and other AI assistants.
+  > 💡 **Standout feature:** The only free API on this list with image, video, and audio generation alongside text - all from one key. Also has an [MCP server](https://github.com/pollinations/pollinations) for use directly inside Claude and other AI assistants.
 
   ---
 
@@ -342,9 +342,9 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
   |---|---|
   | **Free Models** | DeepSeek V4 Flash/Pro, GLM 5.2, Qwen3.5 397B, Nemotron 3 Ultra, Kimi, Mistral + 180 more (models ending in `:free`) |
   | **Rate Limits** | ~1 RPM per model per user · 429 + Retry-After on the cap · rotate models for throughput |
-  | **OpenAI Compat** | ✅ Yes — `https://api.unorouter.com/v1` (plus Anthropic `/v1/messages` and Gemini `/v1beta` native) |
+  | **OpenAI Compat** | ✅ Yes - `https://api.unorouter.com/v1` (plus Anthropic `/v1/messages` and Gemini `/v1beta` native) |
   | **SDKs** | Python (via `openai`), JS/TS (via `openai`), REST |
-  | **Speed Tier** | 🟡 Medium — shared free pools, drained models recover automatically |
+  | **Speed Tier** | 🟡 Medium - shared free pools, drained models recover automatically |
 
   ---
 
@@ -372,9 +372,9 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
   |---|---|
   | **Free Models** | GLM-4.7-Flash, GLM-4.6V-Flash, GLM-4.1V-Thinking-Flash, CogView3-Flash (image), CogVideoX-Flash (video) |
   | **Rate Limits** | 5 RPM · 10 RPD shared across the five free models · max 5 video generations/day ([documented limits](https://aiapi-pro.com/free)) |
-  | **OpenAI Compat** | ✅ Yes — `https://aiapi-pro.com/v1` |
+  | **OpenAI Compat** | ✅ Yes - `https://aiapi-pro.com/v1` |
   | **SDKs** | Any OpenAI-compatible SDK (Python, JS/TS, Go); no vendor-specific SDK |
-  | **Speed Tier** | 🟡 Medium — gateway to upstream providers; per-model p50/p90 [measured here](https://aiapi-pro.com/blog/model-latency-measured-2026) |
+  | **Speed Tier** | 🟡 Medium - gateway to upstream providers; per-model p50/p90 [measured here](https://aiapi-pro.com/blog/model-latency-measured-2026) |
 
   > The five free models are permanent, not a trial. A separate $2 signup credit applies to paid models only.
   ### [cheapllm.shop](https://cheapllm.shop/signup) 🇫🇷
@@ -403,13 +403,13 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
   > One free allowance per GitHub account that is at least 30 days old. Past the free usage, a workspace with credit pays half the list price on shared capacity.
   ### [CrowLLM](https://crowllm.com/sign-up) 🇹🇷
 
-  > OpenAI-compatible gateway with a permanent zero shelf: one key reaches the whole hosted catalogue, and a rotating set of ids ending in `:free` sits on the free-account shelf — 31 of them priced at zero on 2026-11-23. No card, no countdown; the catalogue and every price are readable without a key, so the current free set can be re-checked instead of trusted.
+  > OpenAI-compatible gateway with a permanent zero shelf: one key reaches the whole hosted catalogue, and a rotating set of ids ending in `:free` sits on the free-account shelf - 31 of them priced at zero on 2026-11-23. No card, no countdown; the catalogue and every price are readable without a key, so the current free set can be re-checked instead of trusted.
 
   | Detail | Info |
   |---|---|
   | **Free Models** | Grok 4.7, Gemma 4 31B, GLM-5.3 Flash Thinking, Nemotron 3.5 Super VL 120B, LongCat 2.5 + 26 more `:free` ids (31 of 39 priced at 0 in the [public feed](https://crowllm.com/api/pricing)) |
-  | **Rate Limits** | Undocumented — no published RPM/RPD; limits are enforced per account group and the 429 message names the bound |
-  | **OpenAI Compat** | ✅ Yes — `https://crowllm.com/v1` (plus Anthropic `/v1/messages` on the bare origin and Gemini `/v1beta` native) |
+  | **Rate Limits** | Undocumented - no published RPM/RPD; limits are enforced per account group and the 429 message names the bound |
+  | **OpenAI Compat** | ✅ Yes - `https://crowllm.com/v1` (plus Anthropic `/v1/messages` on the bare origin and Gemini `/v1beta` native) |
   | **SDKs** | Python (via `openai`), JS/TS (via `openai` and `crowllm-ai-sdk`), REST, MCP server (`crowllm-mcp`) |
   | **Speed Tier** | 🟡 Medium |
 
@@ -654,13 +654,13 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 
 ### [OriginCoder](https://origincoder.com/guides/deepseek-api-gateway) 🌐
 
-> OpenAI-compatible API gateway with a permanent $0/$0 free route for `deepseek-v4.1-flash` under its Developer & Startup Free Plan — no credit card and no prepayment required. Verified 18 December 2026.
+> OpenAI-compatible API gateway with a permanent $0/$0 free route for `deepseek-v4.1-flash` under its Developer & Startup Free Plan - no credit card and no prepayment required. Verified 18 December 2026.
 
 | Detail | Info |
 |---|---|
-| **Free Models** | DeepSeek V4.1 Flash (`deepseek-v4.1-flash`) — $0/$0 input and output on the free channel |
-| **Rate Limits** | Undocumented (shared capacity; concurrent request limits apply to enterprise traffic — [guide](https://origincoder.com/guides/deepseek-api-gateway), [announcement](https://github.com/origincoder-org/.github/issues/1)) |
-| **OpenAI Compat** | ✅ Yes — `https://origincoder.com/v1` |
+| **Free Models** | DeepSeek V4.1 Flash (`deepseek-v4.1-flash`) - $0/$0 input and output on the free channel |
+| **Rate Limits** | Undocumented (shared capacity; concurrent request limits apply to enterprise traffic - [guide](https://origincoder.com/guides/deepseek-api-gateway), [announcement](https://github.com/origincoder-org/.github/issues/1)) |
+| **OpenAI Compat** | ✅ Yes - `https://origincoder.com/v1` |
 | **SDKs** | Python (via `openai`), JS/TS (via `openai`), REST |
 | **Speed Tier** | 🟡 Medium (default, not measured) |
 
@@ -843,11 +843,11 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 
 ### [FLOPMesh](https://flopmesh.com/broker) 🌐
 
-> Sponsored gateway for the FLOP decentralized GPU network serving open-weight models through one OpenAI- and Anthropic-compatible API key — zero signup, no credit card, no phone number, and no email (`POST https://api.flopmesh.com/v1/free/keys`).
+> Sponsored gateway for the FLOP decentralized GPU network serving open-weight models through one OpenAI- and Anthropic-compatible API key - zero signup, no credit card, no phone number, and no email (`POST https://api.flopmesh.com/v1/free/keys`).
 
 | Detail | Info |
 |---|---|
-| **Free Models** | Open-weight Qwen3 / Qwen2.5 lineup — live catalog at `GET https://api.flopmesh.com/v1/models` (currently `qwen/qwen3-14b` 40K, `qwen/qwen3-32b-fp8` 16K, `qwen/qwen2.5-14b-instruct` 32K, `qwen/qwen3-4b` 40K) |
+| **Free Models** | Open-weight Qwen3 / Qwen2.5 lineup - live catalog at `GET https://api.flopmesh.com/v1/models` (currently `qwen/qwen3-14b` 40K, `qwen/qwen3-32b-fp8` 16K, `qwen/qwen2.5-14b-instruct` 32K, `qwen/qwen3-4b` 40K) |
 | **Rate Limits** | 30 RPM · 4 concurrent active chats per key; up to 3 free keys/24h per IP ([broker docs](https://flopmesh.com/broker), [integrations](https://flopmesh.com/flop-openrouter-litellm-broker-guide)) |
 | **OpenAI Compat** | ✅ Yes - `https://api.flopmesh.com/v1` (`/v1/chat/completions`, `/v1/responses`, and Anthropic-compatible `/v1/messages`) |
 | **SDKs** | Python (via `openai` / `anthropic`), JS/TS (via `openai` / `@anthropic-ai/sdk`), REST |
@@ -924,7 +924,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 
   ---
 
-  ## Quick Comparison — Free LLM APIs at a Glance
+  ## Quick Comparison - Free LLM APIs at a Glance
 
   All 60 **free LLM API providers** side by side. Sorted by category (provider-first, then inference). Use this to pick the right free AI API for your use case before diving into the full entry above.
 
@@ -933,29 +933,29 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
   | Google Gemini | Gemini 2.5 Pro | 2–15 | 50–1,500 | ✅ | 🟢🟡 |
   | Mistral AI | Mistral Large 3 | 60 | Unlimited* | ✅ | 🟡 |
   | Cohere | Command A | 20 | ~33/day | ⚠️ | 🟡 |
-  | Zhipu AI | GLM-4.7-Flash | — | — | ✅ | 🟡 |
+  | Zhipu AI | GLM-4.7-Flash | - | - | ✅ | 🟡 |
   | Merkium | ganymede-1.1 | 30 | Undocumented | ✅ | 🟡 |
   | Inola | decider-mini | Undocumented | ~25,000 docs/month (1K-token docs) | ❌ | 🟡 |
   | OpenTyphoon | Typhoon 2.5 30B A3B | 200 | - | ✅ | 🟡 |
 | Groq | GPT-OSS 120B | 10 | 100 | ✅ | 🟢 |
   | AnyAPI | Llama 3.3 70B | 20 | 200 | ✅ | 🟡 |
   | OpenRouter | Qwen3 Coder 480B | 20 | 200 | ✅ | 🟡 |
-  | Api.Airforce | GPT-OSS-120B | — | — | ✅ | 🟢 |
+  | Api.Airforce | GPT-OSS-120B | - | - | ✅ | 🟢 |
   | GitHub Models | GPT-4o | 10–15 | 50–150 | ✅ | 🟡 |
-  | NVIDIA NIM | Qwen3 235B | 40 | — | ✅ | 🟡 |
-  | Hugging Face | Llama 3.3 70B | — | credit-based | ✅ | 🔴 |
-  | CLōD | Gemma 4 31B IT + image/video | — | 50 (+200K tokens/day) | ✅ | 🟡 |
-  | Cloudflare Workers AI | Llama 3.3 70B | — | 10K neurons | ⚠️ | 🟡 |
+  | NVIDIA NIM | Qwen3 235B | 40 | - | ✅ | 🟡 |
+  | Hugging Face | Llama 3.3 70B | - | credit-based | ✅ | 🔴 |
+  | CLōD | Gemma 4 31B IT + image/video | - | 50 (+200K tokens/day) | ✅ | 🟡 |
+  | Cloudflare Workers AI | Llama 3.3 70B | - | 10K neurons | ⚠️ | 🟡 |
   | Kluster AI | DeepSeek-R1 | Undocumented | Undocumented | ✅ | 🟡 |
   | LLM7.io | DeepSeek R1 | 15-30 | Undocumented | ✅ | 🟡 |
   | OpenClaw AI | deepseek-r1 | Undocumented | 50,000 sats/day | ✅ | 🟡 |
-  | Pollinations AI | openai-large + image/video/audio | — | hourly reset | ✅ | 🟡 |
-  | UnoRouter | DeepSeek V4 Pro (free) | 1/model | — | ✅ | 🟡 |
+  | Pollinations AI | openai-large + image/video/audio | - | hourly reset | ✅ | 🟡 |
+  | UnoRouter | DeepSeek V4 Pro (free) | 1/model | - | ✅ | 🟡 |
   | Requesty | Nemotron 3 Ultra 550B | Undocumented | 200 | ✅ | 🟡 |
   | NovAI | GLM-4.7-Flash | 5 RPM | 10 RPD | ✅ | 🟡 |
 | cheapllm.shop | DeepSeek V4.1 Flash 1017 | None (beta) | None (beta) | ✅ | 🟡 |
   | Runcrate | DeepSeek V4.1 Flash | Undocumented | weekly, dashboard only | ✅ | 🟡 |
-  | CrowLLM | Grok 4.7 (free) | Undocumented | Undocumented | ✅ Yes — `https://crowllm.com/v1` | 🟡 |
+  | CrowLLM | Grok 4.7 (free) | Undocumented | Undocumented | ✅ Yes - `https://crowllm.com/v1` | 🟡 |
   | Synap | qwen3-coder-30b | 10 | 10 | ✅ | 🟡 |
   | Munito AI | DeepSeek-V4-Flash | - | 2M-4M tokens/day | ✅ | 🔴 |
   | Kado | kado, kado-overflow | 60 | 1,000 | ✅ | 🟡 |
@@ -997,9 +997,9 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 
   ---
 
-  ## Code Snippets — How to Use Free LLM APIs with the OpenAI SDK
+  ## Code Snippets - How to Use Free LLM APIs with the OpenAI SDK
 
-   All **OpenAI-compatible free LLM APIs** work with the same pattern. Just swap `base_url` and `api_key` — no new SDK to learn:
+   All **OpenAI-compatible free LLM APIs** work with the same pattern. Just swap `base_url` and `api_key` - no new SDK to learn:
 
 ```python
 from openai import OpenAI
@@ -1081,11 +1081,11 @@ PROVIDERS = {
 ## Notes & Definitions
 
 - **RPM** = requests per minute · **RPD** = requests per day · **TPM** = tokens per minute
-- "Limits undocumented" means the provider does not publicly publish rate limits — expect throttling.
+- "Limits undocumented" means the provider does not publicly publish rate limits - expect throttling.
 - All providers marked ✅ OpenAI Compat work with the `openai` Python/JS SDK by changing `base_url`.
 - Providers marked ⚠️ Partial have their own SDK or require minor request format changes.
-- **Trial credits and time-limited promos are excluded** — only permanent free tiers are listed.
-- Entries verified as of **March 2026**. Rate limits change frequently — always check provider docs.
+- **Trial credits and time-limited promos are excluded** - only permanent free tiers are listed.
+- Entries verified as of **March 2026**. Rate limits change frequently - always check provider docs.
 
 ---
 
@@ -1100,17 +1100,17 @@ Looking for something specific? These searches might help:
 - **Free LLM API for Europe** → see [Mistral AI](#mistral-ai) (EU-based, no region block)
 - **Free Llama API** → OpenRouter, GitHub Models both offer free Llama 3.3 70B
 - **Free DeepSeek API** → OpenRouter, Kluster AI, LLM7.io, GitHub Models
-- **Which keyless endpoints are answering right now** → [stillworks](https://stillworks.supercapybara.com) — Directories list. We check. Endpoints probed on a schedule with a real chat completion, failures published next to the successes
-- **How to tell if a cheap reseller is actually serving the model you asked for** → [free-ai-api-list](https://github.com/robertclaw496-alt/free-ai-api-list#%D0%BA%D0%B0%D0%BA-%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%B8%D1%82%D1%8C-%D1%87%D1%82%D0%BE-%D0%BF%D1%80%D0%BE%D0%B2%D0%B0%D0%B9%D0%B4%D0%B5%D1%80-%D0%BE%D1%82%D0%B4%D0%B0%D1%91%D1%82-%D0%B7%D0%B0%D1%8F%D0%B2%D0%BB%D0%B5%D0%BD%D0%BD%D1%83%D1%8E-%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C) — two heuristics you can run yourself with curl and jq: ask for a hard token cap (check `completion_tokens`, not `finish_reason`) and compare replies across model names at temperature 0. Neither is proof on its own; the section explains what corroborates a suspicion
-- **Weekday-updated tracker of free LLM API tokens** → [Free LLM API Tokens](https://freellmapi.link) — weekday-updated tracker of 100+ free/free-tier LLM APIs with OpenAI compatibility, tokens/day and rate limits
+- **Which keyless endpoints are answering right now** → [stillworks](https://stillworks.supercapybara.com) - Directories list. We check. Endpoints probed on a schedule with a real chat completion, failures published next to the successes
+- **How to tell if a cheap reseller is actually serving the model you asked for** → [free-ai-api-list](https://github.com/robertclaw496-alt/free-ai-api-list#%D0%BA%D0%B0%D0%BA-%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%B8%D1%82%D1%8C-%D1%87%D1%82%D0%BE-%D0%BF%D1%80%D0%BE%D0%B2%D0%B0%D0%B9%D0%B4%D0%B5%D1%80-%D0%BE%D1%82%D0%B4%D0%B0%D1%91%D1%82-%D0%B7%D0%B0%D1%8F%D0%B2%D0%BB%D0%B5%D0%BD%D0%BD%D1%83%D1%8E-%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C) - two heuristics you can run yourself with curl and jq: ask for a hard token cap (check `completion_tokens`, not `finish_reason`) and compare replies across model names at temperature 0. Neither is proof on its own; the section explains what corroborates a suspicion
+- **Weekday-updated tracker of free LLM API tokens** → [Free LLM API Tokens](https://freellmapi.link) - weekday-updated tracker of 100+ free/free-tier LLM APIs with OpenAI compatibility, tokens/day and rate limits
 - **Compare free LLM APIs across 70+ providers** → [freellm.site](https://www.freellm.site) - Open-source (MIT) directory of free LLM API tiers with rate limits, context windows and credit-card requirements; data published as JSON
 - **Which free tiers cover your own usage, and what it costs after** → [Free AI API calculator](https://startupperks.co/tools/free-ai-api-calculator) - enter requests a day and tokens; shows the limit each free tier hits first, how long each free credit lasts and the monthly price on 16 models
 - **Free LLM APIs, each entry dated and sourced** → [freellmapihub.com](https://freellmapihub.com) - Open-source (MIT) dataset of 62 free LLM and AI-model APIs, each with its last-verified date and a link to the provider's own docs; ongoing free tiers listed apart from trial credits, with no-card, no-phone and commercial-use flags; JSON API and CSV
-  - **Free LLM API tiers compared across 209 providers** → [FreeLLM Guide](https://freellm-guide.sweetai.work) — quotas, rate limits, card requirements and commercial-use terms checked against official provider pages, with a quota calculator and providers.json/CSV downloads
+  - **Free LLM API tiers compared across 209 providers** → [FreeLLM Guide](https://freellm-guide.sweetai.work) - quotas, rate limits, card requirements and commercial-use terms checked against official provider pages, with a quota calculator and providers.json/CSV downloads
 - **Startup credits and free tiers for indie developers, including AI model APIs** → [IndiePerks](https://indieperks.dev) - Open-source directory of 74 startup credits, long-term free tiers and SaaS deals; each entry notes self-apply eligibility, card requirements and overage behavior, with the date it was last checked, re-checked daily; data published as JSON
-- **Which free Groq limit runs out first?** → [MeetNewAI’s worked example](https://meetnewai.com/free-tokens#credit-sample) — at 2,500 counted tokens per call, GPT-OSS 120B reaches its 200,000-token daily limit after 80 calls, before the 100-request cap.
-- **190 free AI services beyond LLMs — image, voice, video, GPU, deployment** → [Free AI Quotas](https://freeai.yandongli.eu.org/) — Weekly-verified catalog of 190 free/trial AI services with signup method, card requirement, exact quota numbers, China accessibility and last-verified dates; open dataset (JSON/CSV, CC BY 4.0) at [aipics/free-ai-quotas](https://github.com/aipics/free-ai-quotas)
-- **628 AI/dev services with verified free tiers, checked daily** → [FreeQuota](https://freequota.pages.dev/) — Directory of free tiers beyond LLM APIs (hosting, databases, AI models and more) with limits, card requirement, expiry, models and benchmarks; a bot re-checks entries daily. MIT dataset at [Alain314159/freequota](https://github.com/Alain314159/freequota)
+- **Which free Groq limit runs out first?** → [MeetNewAI’s worked example](https://meetnewai.com/free-tokens#credit-sample) - at 2,500 counted tokens per call, GPT-OSS 120B reaches its 200,000-token daily limit after 80 calls, before the 100-request cap.
+- **190 free AI services beyond LLMs - image, voice, video, GPU, deployment** → [Free AI Quotas](https://freeai.yandongli.eu.org/) - Weekly-verified catalog of 190 free/trial AI services with signup method, card requirement, exact quota numbers, China accessibility and last-verified dates; open dataset (JSON/CSV, CC BY 4.0) at [aipics/free-ai-quotas](https://github.com/aipics/free-ai-quotas)
+- **628 AI/dev services with verified free tiers, checked daily** → [FreeQuota](https://freequota.pages.dev/) - Directory of free tiers beyond LLM APIs (hosting, databases, AI models and more) with limits, card requirement, expiry, models and benchmarks; a bot re-checks entries daily. MIT dataset at [Alain314159/freequota](https://github.com/Alain314159/freequota)
 - **Pool your own free keys & verify upstream models with Ed25519 receipts** → [Wireseal](https://github.com/arshiaxbt/wireseal) - Open-source (AGPL-3.0 gateway, Apache-2.0 SDKs & CLI) router for recurring zero-card free API keys at 0% BYOK markup (OpenAI, Anthropic, and MCP endpoints) with automatic 429 failover (`:never-stop`), fail-closed `:zdr`, RAM-only secret redaction (`:redact`), and client-side Ed25519 + C2SP Merkle log verification (`npx wireseal-verify`; fetches JWKS, receipt, and checkpoint data from the Wireseal API)
 
 ---
@@ -1122,43 +1122,43 @@ More curated awesome lists from the same author:
 
 ### AI agents and automation
 
-- [awesome-ai-agents](https://github.com/amardeeplakshkar/awesome-ai-agents) - AI agents and agent frameworks
-- [awesome-long-running-ai-agents](https://github.com/amardeeplakshkar/awesome-long-running-ai-agents) - long-running autonomous AI agents
-- [awesome-local-ai-coworkers](https://github.com/amardeeplakshkar/awesome-local-ai-coworkers) - local AI coworker tools
-- [awesome-ai-agent-chatbots](https://github.com/amardeeplakshkar/awesome-ai-agent-chatbots) - AI agent chatbots
-- [awesome-ai-email-agents](https://github.com/amardeeplakshkar/awesome-ai-email-agents) - AI email agents
-- [awesome-ai-game-agents](https://github.com/amardeeplakshkar/awesome-ai-game-agents) - AI agents for games
-- [awesome-agent-search-tools](https://github.com/amardeeplakshkar/awesome-agent-search-tools) - search tools for AI agents
-- [awesome-agent-browser-tools](https://github.com/amardeeplakshkar/awesome-agent-browser-tools) - browser tools for AI agents
-- [awesome-generative-ui-for-agents](https://github.com/amardeeplakshkar/awesome-generative-ui-for-agents) - generative UI for agents
+- [awesome-ai-agents](https://github.com/amardeeplakshkar/awesome-ai-agents) - 52 AI agents and agent frameworks
+- [awesome-long-running-ai-agents](https://github.com/amardeeplakshkar/awesome-long-running-ai-agents) - 37 long-running autonomous AI agents
+- [awesome-local-ai-coworkers](https://github.com/amardeeplakshkar/awesome-local-ai-coworkers) - 46 local AI coworker tools
+- [awesome-ai-agent-chatbots](https://github.com/amardeeplakshkar/awesome-ai-agent-chatbots) - 36 AI agent chatbots
+- [awesome-ai-email-agents](https://github.com/amardeeplakshkar/awesome-ai-email-agents) - 29 AI email agents
+- [awesome-ai-game-agents](https://github.com/amardeeplakshkar/awesome-ai-game-agents) - 31 AI agents for games
+- [awesome-agent-search-tools](https://github.com/amardeeplakshkar/awesome-agent-search-tools) - 33 search tools for AI agents
+- [awesome-agent-browser-tools](https://github.com/amardeeplakshkar/awesome-agent-browser-tools) - 48 browser tools for AI agents
+- [awesome-generative-ui-for-agents](https://github.com/amardeeplakshkar/awesome-generative-ui-for-agents) - 27 generative UI tools for agents
 
 ### Coding agents and developer tools
 
-- [awesome-remote-coding-agents](https://github.com/amardeeplakshkar/awesome-remote-coding-agents) - remote coding agents
-- [awesome-cursor-coding-plugins](https://github.com/amardeeplakshkar/awesome-cursor-coding-plugins) - Cursor coding plugins
-- [awesome-claude-code-agent-skills](https://github.com/amardeeplakshkar/awesome-claude-code-agent-skills) - Claude Code agent skills
-- [awesome-coding-agent-video-tools](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools) - video tools for coding agents
-- [awesome-agent-secrets-management](https://github.com/amardeeplakshkar/awesome-agent-secrets-management) - secrets management for agents
-- [awesome-free-dev-tools](https://github.com/amardeeplakshkar/awesome-free-dev-tools) - free developer tools
+- [awesome-remote-coding-agents](https://github.com/amardeeplakshkar/awesome-remote-coding-agents) - 60 remote coding agents
+- [awesome-cursor-coding-plugins](https://github.com/amardeeplakshkar/awesome-cursor-coding-plugins) - 39 Cursor coding plugins
+- [awesome-claude-code-agent-skills](https://github.com/amardeeplakshkar/awesome-claude-code-agent-skills) - 74 Claude Code agent skills
+- [awesome-coding-agent-video-tools](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools) - 65 video tools for coding agents
+- [awesome-agent-secrets-management](https://github.com/amardeeplakshkar/awesome-agent-secrets-management) - 39 secrets management tools for agents
+- [awesome-free-dev-tools](https://github.com/amardeeplakshkar/awesome-free-dev-tools) - 92 free developer tools
 
 ### Free tools and resources
 
-- [awesome-free-ai-tools](https://github.com/amardeeplakshkar/awesome-free-ai-tools) - free AI tools
-- [awesome-free-hosting](https://github.com/amardeeplakshkar/awesome-free-hosting) - free hosting services
-- [awesome-free-design-resources](https://github.com/amardeeplakshkar/awesome-free-design-resources) - free design resources
+- [awesome-free-ai-tools](https://github.com/amardeeplakshkar/awesome-free-ai-tools) - 65 free AI tools
+- [awesome-free-hosting](https://github.com/amardeeplakshkar/awesome-free-hosting) - 41 free hosting services
+- [awesome-free-design-resources](https://github.com/amardeeplakshkar/awesome-free-design-resources) - 45 free design resources
 - [llmfreecredit.com](https://llmfreecredit.com) - Directory of permanently free LLM API tiers: 28 ongoing free tiers with resetting limits (27 with no credit card required), verified daily against official vendor pages. Disclosure: I maintain this site.
-- [awesome-no-signup-tools](https://github.com/amardeeplakshkar/awesome-no-signup-tools) - tools with no sign-up
-- [awesome-browser-extensions](https://github.com/amardeeplakshkar/awesome-browser-extensions) - browser extensions
-- [awesome-open-source-alternatives](https://github.com/amardeeplakshkar/awesome-open-source-alternatives) - open source alternatives
+- [awesome-no-signup-tools](https://github.com/amardeeplakshkar/awesome-no-signup-tools) - 173 tools with no sign-up
+- [awesome-browser-extensions](https://github.com/amardeeplakshkar/awesome-browser-extensions) - 57 browser extensions
+- [awesome-open-source-alternatives](https://github.com/amardeeplakshkar/awesome-open-source-alternatives) - 55 open source alternatives
 
 ### More awesome lists
 
-- [awesome-run-llms-locally](https://github.com/amardeeplakshkar/awesome-run-llms-locally) - run LLMs locally
-- [awesome-ai-diagram-tools](https://github.com/amardeeplakshkar/awesome-ai-diagram-tools) - AI diagram tools
-- [awesome-ai-agent-3d-tools](https://github.com/amardeeplakshkar/awesome-ai-agent-3d-tools) - 3D tools for AI agents
-- [awesome-ai-image-editing-tools](https://github.com/amardeeplakshkar/awesome-ai-image-editing-tools) - AI image editing tools
-- [awesome-github-profile-tools](https://github.com/amardeeplakshkar/awesome-github-profile-tools) - GitHub profile tools
-- [awesome-weekend-project-ideas](https://github.com/amardeeplakshkar/awesome-weekend-project-ideas) - weekend project ideas
+- [awesome-run-llms-locally](https://github.com/amardeeplakshkar/awesome-run-llms-locally) - 58 tools to run LLMs locally
+- [awesome-ai-diagram-tools](https://github.com/amardeeplakshkar/awesome-ai-diagram-tools) - 43 AI diagram tools
+- [awesome-ai-agent-3d-tools](https://github.com/amardeeplakshkar/awesome-ai-agent-3d-tools) - 45 3D tools for AI agents
+- [awesome-ai-image-editing-tools](https://github.com/amardeeplakshkar/awesome-ai-image-editing-tools) - 27 AI image editing tools
+- [awesome-github-profile-tools](https://github.com/amardeeplakshkar/awesome-github-profile-tools) - 43 GitHub profile tools
+- [awesome-weekend-project-ideas](https://github.com/amardeeplakshkar/awesome-weekend-project-ideas) - 44 weekend project ideas
 
 ## Contributing to awesome-free-llm-apis
 
@@ -1167,7 +1167,7 @@ See [contributing.md](contributing.md) for the full guide. The short version:
 1. Fork this repo
 2. Add your entry following the existing format (table + all fields)
 3. Include a link to the provider's official rate limit documentation
-4. Open a pull request — add the current month/year you verified it
+4. Open a pull request - add the current month/year you verified it
 
 **Rules:** No trial credits. No invite-only access. No entries missing rate limits without noting "undocumented". One entry per provider.
 
@@ -1175,4 +1175,4 @@ See [contributing.md](contributing.md) for the full guide. The short version:
 
 ## License
 
-[CC0 1.0](license) — public domain. Use freely, no attribution required.
+[CC0 1.0](license) - public domain. Use freely, no attribution required.
