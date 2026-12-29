@@ -1,12 +1,12 @@
 # Best Free LLM APIs - awesome-free-llm-apis 🧠
 
-> A curated list of 61 permanently free LLM APIs - with rate limits, OpenAI SDK compatibility, available SDKs, speed tiers, and free model lists. No trial credits. No time-limited promos. No credit card required. Built for developers building AI apps on a free tier, with entries verified against official provider documentation.
+> A curated list of 62 permanently free LLM APIs - with rate limits, OpenAI SDK compatibility, available SDKs, speed tiers, and free model lists. No trial credits. No time-limited promos. No credit card required. Built for developers building AI apps on a free tier, with entries verified against official provider documentation.
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 ![Updated](https://img.shields.io/badge/updated-December%202026-brightgreen)
 ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue)
 ![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey)
-![Providers](https://img.shields.io/badge/providers-61-orange)
+![Providers](https://img.shields.io/badge/providers-62-orange)
 
 **Keywords:** `free LLM API` · `free AI API` · `OpenAI compatible API` · `free GPT API` · `free Llama API` · `free inference API` · `LLM API key` · `no credit card AI API` · `free tier AI` · `open source LLM hosting`
 
@@ -31,7 +31,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 - [Provider APIs](#provider-apis) - companies that train or fine-tune their own models
   - includes Google Gemini, Mistral AI, Cohere, Zhipu AI, Merkium, Inola, OpenTyphoon
 - [Inference Providers](#inference-providers) - third-party platforms hosting open-weight models
-  - includes Groq, AnyAPI, OpenRouter, GitHub Models, NVIDIA NIM, Hugging Face, Cloudflare, CLōD, Kluster AI, LLM7.io, OpenClaw AI, Pollinations AI, CrowLLM, UnoRouter, Api.Airforce, Requesty, Runcrate, NovAI, cheapllm.shop, Synap, Munito AI, Kado, Kilo AI Gateway, Plugsky, BlockRun, OVHcloud AI Endpoints, AI Horde, aichat.fyi, FreeInference, Mixlayer, Token Harbor, Vaaya, GrexLabs, Malibu, LLMTR, OriginCoder, SambaNova Cloud, Kitani, BazaarLink, OrcaRouter, Zro, KiosAPI, Routeway, Inpherio, Gonka Broker, dl.new, AetherComputee, MegaNova AI, FLOPMesh, LLM.kiwi, TensorNet App, SuperToken, Bytez, Heli
+  - includes Groq, AnyAPI, OpenRouter, GitHub Models, NVIDIA NIM, Hugging Face, Cloudflare, CLōD, Kluster AI, LLM7.io, OpenClaw AI, Pollinations AI, CrowLLM, UnoRouter, Api.Airforce, Requesty, Runcrate, NovAI, cheapllm.shop, Synap, Munito AI, Kado, Kilo AI Gateway, Plugsky, BlockRun, OVHcloud AI Endpoints, AI Horde, aichat.fyi, FreeInference, Mixlayer, Token Harbor, Vaaya, GrexLabs, Malibu, LLMTR, OriginCoder, SambaNova Cloud, Kitani, BazaarLink, OrcaRouter, Zro, KiosAPI, Routeway, Inpherio, Gonka Broker, dl.new, AetherComputee, MegaNova AI, FLOPMesh, LLM.kiwi, TensorNet App, SuperToken, Bytez, Heli, Fruit AI Relay
   - [Speed Tier Legend](#speed-tier-legend)
   - [Quick Comparison Table](#quick-comparison-table)
   - [Code Snippets](#code-snippets)
@@ -567,6 +567,22 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 
 > Experimental research service for research and prototyping; quotas and model access can change with capacity. Models marked Free work for every account; Pro models need a Pro account.
 ---
+### [Fruit AI Relay](https://www.cscxigua.com/pricing) 🌐
+
+> Prepaid OpenAI-compatible API relay whose C group includes free models that zero-balance accounts can call with an API key - no credit card and no trial credit needed. Verified 29 December 2026.
+
+| Detail | Info |
+|---|---|
+| **Free Models** | DeepSeek V4.1 Flash (`c/deepseek-v4.1-flash`), GPT-OSS 120B (`c/gpt-oss-120b`), MiniMax M3.1 Flash (`c/MiniMax-M3.1-Flash`), Gemma 4 26B A4B (`c/gemma-4-26b-a4b-it`), GPT-5.6 Luna (`c/gpt-5.6-luna`), GLM-4 Flash (`c/glm-4-flash-250414`), Qwen2.5 7B (`c/Qwen/Qwen2.5-7B-Instruct`), CogView 3 Flash (`c/cogview-3-flash`, image) + more in the C group ([live catalog](https://www.cscxigua.com/hub-api/catalog)) |
+| **Rate Limits** | Site-wide shared pool, not per user: 8 of the free models are capped at 100-500 requests per 24 h each (e.g. `c/deepseek-v4.1-flash` and `c/gpt-oss-120b` 500/24 h each; `c/gemma-4-26b-a4b-it` and `c/MiniMax-M3.1-Flash` 200/24 h each; `c/gpt-5.6-luna` 100/24 h); models on the same free channel share one pool and separate lines count separately; the other free models have no published numeric cap. Free-route logs have shown 429 rate limits and 503 temporarily unavailable, so the free tier is not unlimited and not guaranteed ([free-tier rules](https://www.cscxigua.com/guides/topup-tiers.html)) |
+| **OpenAI Compat** | ✅ Yes - `https://api.cscxigua.com/v1` |
+| **SDKs** | Python (via `openai`), JS/TS (via `openai`), REST |
+| **Speed Tier** | 🟡 Medium (default, not measured) |
+
+> Free models need an account API key and the full `c/...` model ID; a zero or negative balance is accepted for them and nothing is deducted. Other models are billed per token from a prepaid USD balance (Alipay top-up, $1 = ¥6.8, balance does not expire); new accounts get no bonus credit. Documentation and dashboard are in Chinese; the catalog JSON is public. Requests over 1 MB, image tools inside a text request, or model names outside the catalog are rejected even at zero balance.
+
+---
+
 ### [Mixlayer](https://www.mixlayer.com/inference/serverless) 🌐
 > Serverless inference for open models with one free, rate-limited Qwen model that needs no prepaid credit and no credit card. Verified 14 December 2026.
 
@@ -940,7 +956,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 
   ## Quick Comparison - Free LLM APIs at a Glance
 
-  All 61 **free LLM API providers** side by side. Sorted by category (provider-first, then inference). Use this to pick the right free AI API for your use case before diving into the full entry above.
+  All 62 **free LLM API providers** side by side. Sorted by category (provider-first, then inference). Use this to pick the right free AI API for your use case before diving into the full entry above.
 
   | Provider | Best Free Model | RPM | RPD | OpenAI Compat | Speed |
   |---|---|---|---|---|---|
@@ -1006,6 +1022,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 | SuperToken | DeepSeek V4.1 Flash (free) | Undocumented | shared daily quota, amount Undocumented | ✅ | 🟡 |
 | Bytez | Qwen3-4B | Undocumented | $1 credit / 4 weeks | ✅ | 🟡 |
 | Heli | GLM 5.3 (free) | 10 | 100 | ✅ | 🟡 |
+| Fruit AI Relay | DeepSeek V4.1 Flash (free) | Undocumented | 100-500/24h on 8 free models (site-wide shared) | ✅ | 🟡 |
 
   > \* Mistral free tier is token-volume capped (1B tokens/month), not RPD capped.
 > \* GrexLabs free tier is stated as unlimited with platform anti-abuse protections; capacity is shared and requests may be queued or shed.
@@ -1089,6 +1106,7 @@ PROVIDERS = {
     "supertoken": ("https://std.ai.id/v1", "st/deepseek-v4.1-flash-free"),
     "bytez": ("https://api.bytez.com/models/v2/openai/v1", "Qwen/Qwen3-4B"),
     "heli": ("https://getheli.ru/v1", "z-ai/glm-5.3:free"),
+    "fruit": ("https://api.cscxigua.com/v1", "c/deepseek-v4.1-flash"),
 }
 ```
 
