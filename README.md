@@ -109,8 +109,8 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 
 | Detail | Info |
 |---|---|
-| **Free Models** | ganymede-1.1, pluto-1.2-flash, pluto-1.2-pro, ceres-1.0 + more |
-| **Rate Limits** | 30 RPM per key · daily quota Undocumented ([pricing](https://www.merkium.nl/pricing)) |
+| **Free Models** | charon-1.2 (1M context), neptune-1.1, charon-1.2-rp (Ceres 1.2 is paid) |
+| **Rate Limits** | 30 RPM per key, at most one request every 2 seconds · no daily limit published ([source](https://www.merkium.nl/docs/rate-limits)) |
 | **OpenAI Compat** | ✅ Yes - `https://chat.merkium.nl/api/v1` |
 | **SDKs** | Python (via `openai`), JS/TS (via `openai`), REST |
 | **Speed Tier** | 🟡 Medium (default, not measured) |
@@ -953,7 +953,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
   | Mistral AI | Mistral Large 3 | 60 | Unlimited* | ✅ | 🟡 |
   | Cohere | Command A | 20 | ~33/day | ⚠️ | 🟡 |
   | Zhipu AI | GLM-4.7-Flash | - | - | ✅ | 🟡 |
-  | Merkium | ganymede-1.1 | 30 | Undocumented | ✅ | 🟡 |
+  | Merkium | charon-1.2 | 30 | Undocumented | ✅ | 🟡 |
   | Inola | decider-mini | Undocumented | ~25,000 docs/month (1K-token docs) | ❌ | 🟡 |
   | OpenTyphoon | Typhoon 2.5 30B A3B | 200 | - | ✅ | 🟡 |
 | Groq | GPT-OSS 120B | 10 | 100 | ✅ | 🟢 |
@@ -1054,7 +1054,7 @@ PROVIDERS = {
     "requesty":    ("https://router.requesty.ai/v1",                      "nvidia/nemotron-3-super-120b-a12b"),
     "synap": ("https://synap402.com/v1", "qwen3-coder-30b"),
     "runcrate":    ("https://api.runcrate.ai/v1",                         "deepseek-ai/DeepSeek-V4.1-Flash"),
-    "merkium": ("https://chat.merkium.nl/api/v1", "ganymede-1.1"),
+    "merkium": ("https://chat.merkium.nl/api/v1", "charon-1.2"),
     "crowllm":     ("https://crowllm.com/v1",                             "grok-4.7:free"),
     "novai":       ("https://aiapi-pro.com/v1",                           "glm-4.7-flash"),
 "munito": ("https://api.munito.ai/inference/v1", "deepseek-ai/deepseek-v4-flash"),
