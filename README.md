@@ -97,7 +97,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
   |---|---|
   | **Free Models** | GLM-4.7-Flash, GLM-4.5-Flash, GLM-4.6V-Flash (vision) |
   | **Rate Limits** | Undocumented |
-  | **OpenAI Compat** | ✅ Yes - `https://open.bigmodel.cn/api/paas/v4/` |
+  | **OpenAI Compat** | ✅ Yes - `https://open.bigmodel.cn/api/paas/v4/` · international: `https://api.z.ai/api/paas/v4/` ([key](https://z.ai/manage-apikey/apikey-list)) |
   | **SDKs** | Python (`zhipuai`), REST |
   | **Speed Tier** | 🟡 Medium |
 
