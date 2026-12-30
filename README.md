@@ -28,14 +28,14 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 
 ## Contents
 
-- [Provider APIs](#provider-apis) - companies that train or fine-tune their own models
+- [Provider APIs](#provider-apis---first-party-free-llm-apis) - companies that train or fine-tune their own models
   - includes Google Gemini, Mistral AI, Cohere, Zhipu AI, Merkium, Inola, OpenTyphoon, ModelScope
-- [Inference Providers](#inference-providers) - third-party platforms hosting open-weight models
+- [Inference Providers](#inference-providers---free-third-party-llm-hosting) - third-party platforms hosting open-weight models
   - includes Groq, AnyAPI, OpenRouter, GitHub Models, NVIDIA NIM, Hugging Face, Cloudflare, CLōD, Kluster AI, OpenClaw AI, Pollinations AI, CrowLLM, UnoRouter, Api.Airforce, Requesty, Runcrate, NovAI, Synap, Munito AI, Kado, Kilo AI Gateway, Plugsky, BlockRun, OVHcloud AI Endpoints, AI Horde, aichat.fyi, FreeInference, Mixlayer, Token Harbor, Vaaya, GrexLabs, Malibu, LLMTR, OriginCoder, SambaNova Cloud, Kitani, BazaarLink, OrcaRouter, Zro, KiosAPI, Routeway, Inpherio, Gonka Broker, dl.new, AetherComputee, MegaNova AI, FLOPMesh, LLM.kiwi, TensorNet App, SuperToken, Bytez, Heli, Fruit AI Relay, UncensoredLabs, NagaAI
   - [Speed Tier Legend](#speed-tier-legend)
-  - [Quick Comparison Table](#quick-comparison-table)
-  - [Code Snippets](#code-snippets)
-  - [Contributing](#contributing)
+  - [Quick Comparison Table](#quick-comparison---free-llm-apis-at-a-glance)
+  - [Code Snippets](#code-snippets---how-to-use-free-llm-apis-with-the-openai-sdk)
+  - [Contributing](#contributing-to-awesome-free-llm-apis)
 
   ---
 
@@ -1235,4 +1235,4 @@ See [contributing.md](contributing.md) for the full guide. The short version:
 
 ## License
 
-[CC0 1.0](license) - public domain. Use freely, no attribution required.
+[CC0 1.0](LICENSE) - public domain. Use freely, no attribution required.
