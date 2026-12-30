@@ -97,7 +97,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
   |---|---|
   | **Free Models** | GLM-4.7-Flash, GLM-4.5-Flash, GLM-4.6V-Flash (vision) |
   | **Rate Limits** | Undocumented |
-  | **OpenAI Compat** | ✅ Yes - `https://open.bigmodel.cn/api/paas/v4/` |
+  | **OpenAI Compat** | ✅ Yes - `https://open.bigmodel.cn/api/paas/v4/` · international: `https://api.z.ai/api/paas/v4/` ([key](https://z.ai/manage-apikey/apikey-list)) |
   | **SDKs** | Python (`zhipuai`), REST |
   | **Speed Tier** | 🟡 Medium |
 
@@ -1050,6 +1050,7 @@ PROVIDERS = {
     "nvidia":      ("https://integrate.api.nvidia.com/v1",                "meta/llama-3.3-70b-instruct"),
     "huggingface": ("https://api-inference.huggingface.co/v1",            "meta-llama/Llama-3.3-70B-Instruct"),
     "zhipu":       ("https://open.bigmodel.cn/api/paas/v4/",              "glm-4-flash"),
+    "zai":         ("https://api.z.ai/api/paas/v4/",                      "glm-4.5-flash"),  # Zhipu AI, international keys
     "pollinations": ("https://gen.pollinations.ai/v1",                    "openai-large"),  # no key needed for basic use
     "requesty":    ("https://router.requesty.ai/v1",                      "nvidia/nemotron-3-super-120b-a12b"),
     "synap": ("https://synap402.com/v1", "qwen3-coder-30b"),
