@@ -823,8 +823,8 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 
 | Detail | Info |
 |---|---|
-| **Free Models** | `glm-5.3-flash` (200K), `deepseek-v4.1-flash` (200K), `mimo-2.6-flash` (200K), all with 128K max output; `glm-5.4` and `claude-fable-5.2` share a separate free pool of 1M tokens/day and 1,000 requests/day |
-| **Rate Limits** | 50M tokens/month, claimed as 5M/day in the console after midnight IST; 5 RPM, 5 concurrent requests ([free plan](https://www.aethercomputee.com/), [terms](https://www.aethercomputee.com/terms)) |
+| **Free Models** | `glm-5.3-flash` (200K), `deepseek-v4.1-flash` (200K), `mimo-2.6-flash` (200K), all with 128K max output (`glm-5.4` and `claude-fable-5.2` need Telegram verification, a one-time $1 or a paid plan) |
+| **Rate Limits** | Site: 50M tokens/month, claimed by hand as 5M/day in the console after midnight IST, 5 RPM, 5 concurrent requests. The API itself says unverified free accounts get 100K tokens/day ([free plan](https://www.aethercomputee.com/), [terms](https://www.aethercomputee.com/terms)) |
 | **OpenAI Compat** | ✅ Yes - `https://api.aethercomputee.com/v1` |
 | **SDKs** | Python (via `openai`), JS/TS (via `openai`), REST |
 | **Speed Tier** | 🟡 Medium (default, not measured) |
