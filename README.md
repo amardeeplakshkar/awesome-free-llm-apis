@@ -119,13 +119,13 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 
 ### [Inola](https://console.inola.ai/api-keys) 🇱🇺
 
-> Specialized AI models through one API, each trained for a task and returning structured outputs (answer probabilities) instead of free text; free plan without a card.
+> Models that work with documents: Resolver answers questions about a document with exact quotes from it, Decider makes decisions about a document with a probability for each answer. Free plan without a card.
 
 | Detail | Info |
 |---|---|
-| **Free Models** | decider-mini (decision model) |
-| **Rate Limits** | RPM Undocumented · about 25,000 documents/month across all models, assuming 1,000-token documents; actual capacity depends on the model ([pricing](https://inola.ai/#pricing)) |
-| **OpenAI Compat** | ❌ No - own REST API at `https://api.inola.ai/v1` |
+| **Free Models** | resolver-mini (exact quotes from a document), decider-mini (decisions) |
+| **Rate Limits** | 60 RPM · 100K TPM per model (returned by `GET /v1/models`) · up to 30,000 documents/month in batch or 15,000 real-time across all models; actual capacity depends on the model ([pricing](https://inola.ai/pricing/)) |
+| **OpenAI Compat** | ⚠️ Partial - `https://api.inola.ai/v1` accepts chat completions for decider-mini; resolver-mini uses the native endpoint `https://api.inola.ai/v1/infer` |
 | **SDKs** | REST |
 | **Speed Tier** | 🟡 Medium (default, not measured; no generated tokens, one forward pass per answer) |
 
@@ -1004,7 +1004,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
   | Cohere | Command A | 20 | ~33/day | ⚠️ | 🟡 |
   | Zhipu AI | GLM-4.7-Flash | - | - | ✅ | 🟡 |
   | Merkium | charon-1.2 | 30 | Undocumented | ✅ | 🟡 |
-  | Inola | decider-mini | Undocumented | ~25,000 docs/month (1K-token docs) | ❌ | 🟡 |
+  | Inola | resolver-mini, decider-mini | 60 | Up to 30,000 docs/month in batch, 15,000 real-time | ⚠️ | 🟡 |
   | OpenTyphoon | Typhoon 2.5 30B A3B | 200 | - | ✅ | 🟡 |
   | ModelScope | Qwen4 35B A3B | Undocumented | 200 Magicubes/day | ✅ | 🟡 |
 | Groq | GPT-OSS 120B | 10 | 100 | ✅ | 🟢 |
