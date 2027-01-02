@@ -1,12 +1,12 @@
 # Best Free LLM APIs - awesome-free-llm-apis 🧠
 
-> A curated list of 65 permanently free LLM APIs - with rate limits, OpenAI SDK compatibility, available SDKs, speed tiers, and free model lists. No trial credits. No time-limited promos. No credit card required. Built for developers building AI apps on a free tier, with entries verified against official provider documentation.
+> A curated list of 66 permanently free LLM APIs - with rate limits, OpenAI SDK compatibility, available SDKs, speed tiers, and free model lists. No trial credits. No time-limited promos. No credit card required. Built for developers building AI apps on a free tier, with entries verified against official provider documentation.
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 ![Updated](https://img.shields.io/badge/updated-December%202026-brightgreen)
 ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue)
 ![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey)
-![Providers](https://img.shields.io/badge/providers-65-orange)
+![Providers](https://img.shields.io/badge/providers-66-orange)
 
 **Keywords:** `free LLM API` · `free AI API` · `OpenAI compatible API` · `free GPT API` · `free Llama API` · `free inference API` · `LLM API key` · `no credit card AI API` · `free tier AI` · `open source LLM hosting`
 
@@ -31,7 +31,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 - [Provider APIs](#provider-apis---first-party-free-llm-apis) - companies that train or fine-tune their own models
   - includes Google Gemini, Mistral AI, Cohere, Zhipu AI, Merkium, Inola, OpenTyphoon, ModelScope
 - [Inference Providers](#inference-providers---free-third-party-llm-hosting) - third-party platforms hosting open-weight models
-  - includes Groq, AnyAPI, OpenRouter, GitHub Models, NVIDIA NIM, Hugging Face, Cloudflare, CLōD, Kluster AI, OpenClaw AI, Pollinations AI, CrowLLM, UnoRouter, Api.Airforce, Requesty, Runcrate, NovAI, Synap, Munito AI, Kado, Kilo AI Gateway, Plugsky, BlockRun, OVHcloud AI Endpoints, AI Horde, aichat.fyi, FreeInference, Mixlayer, Token Harbor, Vaaya, GrexLabs, Malibu, LLMTR, OriginCoder, SambaNova Cloud, Kitani, BazaarLink, OrcaRouter, Zro, KiosAPI, Routeway, Inpherio, Gonka Broker, dl.new, AetherComputee, MegaNova AI, FLOPMesh, LLM.kiwi, TensorNet App, SuperToken, Bytez, Heli, Fruit AI Relay, UncensoredLabs, NagaAI, Vercel AI Gateway, NexRoute
+  - includes Groq, AnyAPI, OpenRouter, GitHub Models, NVIDIA NIM, Hugging Face, Cloudflare, CLōD, Kluster AI, OpenClaw AI, Pollinations AI, CrowLLM, UnoRouter, Api.Airforce, Requesty, Runcrate, NovAI, Synap, Munito AI, Kado, Kilo AI Gateway, Plugsky, BlockRun, OVHcloud AI Endpoints, AI Horde, aichat.fyi, FreeInference, Mixlayer, Token Harbor, Vaaya, GrexLabs, Malibu, LLMTR, OriginCoder, SambaNova Cloud, Kitani, BazaarLink, OrcaRouter, Zro, KiosAPI, Routeway, Inpherio, Gonka Broker, dl.new, AetherComputee, MegaNova AI, FLOPMesh, LLM.kiwi, TensorNet App, SuperToken, Bytez, Heli, Fruit AI Relay, UncensoredLabs, NagaAI, Vercel AI Gateway, NexRoute, TokenRouter
   - [Speed Tier Legend](#speed-tier-legend)
   - [Quick Comparison Table](#quick-comparison---free-llm-apis-at-a-glance)
   - [Code Snippets](#code-snippets---how-to-use-free-llm-apis-with-the-openai-sdk)
@@ -994,6 +994,21 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 
 > Past the daily quota, free models are served from any paid balance; with no balance the answer is 429 with the reset time, and nothing is charged. A one-time Telegram-link credit applies to paid models only and does not change the free quota. The free model is IBM Granite, an open-weight model, not a resold closed model.
 
+### [TokenRouter](https://www.tokenrouter.io) 🌐
+
+> OpenAI, Anthropic and Gemini-compatible gateway with 186 models behind one key. Two open-weight models are priced at $0 with a Free plan that never expires and no credit card. Verified 2 January 2027.
+
+| Detail | Info |
+|---|---|
+| **Free Models** | `deepseek/deepseek-v4.1-flash-1214-free` (DeepSeek V4.1 Flash 1214, self-hosted by TokenRouter), `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` (Nemotron 3 Nano Omni 30B) |
+| **Rate Limits** | Free plan: 1,000 gateway requests a month, never expires, no card ([pricing](https://www.tokenrouter.io/pricing)); per-model rate limits not published, free capacity limited and stability and concurrency not guaranteed |
+| **OpenAI Compat** | ✅ Yes - `https://api.tokenrouter.com/v1` |
+| **SDKs** | Python (via `openai`), JS/TS (via `openai`), REST; also Anthropic-native `/v1/messages` and Gemini formats |
+| **Speed Tier** | 🟡 Medium (default, not measured) |
+
+> The two free models bill $0 per 1M input and output tokens. All other models need a prepaid balance. TokenRouter has made newly launched self-hosted models free for a short time before, so the free model set can change - the DeepSeek free route has been live since 25 Nov 2026 and was still free on 2 Jan 2027.
+
+
 
 ---
 ## Speed Tier Legend
@@ -1010,7 +1025,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 
   ## Quick Comparison - Free LLM APIs at a Glance
 
-  All 65 **free LLM API providers** side by side. Sorted by category (provider-first, then inference). Use this to pick the right free AI API for your use case before diving into the full entry above.
+  All 66 **free LLM API providers** side by side. Sorted by category (provider-first, then inference). Use this to pick the right free AI API for your use case before diving into the full entry above.
 
   | Provider | Best Free Model | RPM | RPD | OpenAI Compat | Speed |
   |---|---|---|---|---|---|
@@ -1079,6 +1094,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 | NagaAI | Nemotron 3.5 Lightning (free) | 10 | 100 | ✅ | 🟡 |
 | Vercel AI Gateway | Nemotron 3.5 Lightning (free) | Lower limits | $5 credit / month | ✅ | 🟡 |
 | NexRoute | Granite 4.0 H Micro (free) | 1 (per second) | 200 (100K tokens/day) | ✅ | 🟡 |
+| TokenRouter | DeepSeek V4.1 Flash 1214 (free) | - | 1,000/month | ✅ | 🟡 |
 
   > \* Mistral free tier is token-volume capped (1B tokens/month), not RPD capped.
 > \* GrexLabs free tier is stated as unlimited with platform anti-abuse protections; capacity is shared and requests may be queued or shed.
@@ -1168,6 +1184,7 @@ PROVIDERS = {
     "nagaai": ("https://api.naga.ac/v1", "nvidia/nemotron-3.5-lightning:free"),
     "vercel": ("https://ai-gateway.vercel.sh/v1", "nvidia/nemotron-3.5-lightning-free"),
     "nexroute": ("https://nexroute.run/v1", "granite-4.0-h-micro"),
+    "tokenrouter": ("https://api.tokenrouter.com/v1", "deepseek/deepseek-v4.1-flash-1214-free"),
 }
 ```
 
