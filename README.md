@@ -463,6 +463,7 @@ Most "free LLM API" lists give you a name and a link. This one gives you everyth
 |---|---|
 | **Free Models** | Nemotron 3 Ultra 550B (`:free`), Nemotron 3.5 Super VL (`:free`), Ernie 5.5 Flash Preview (`:free`), Beam Free, Nemotron 3.5 Lightning (`:free`) + more rotating `:free` ids in the [live catalog](https://kilo.ai/docs/gateway/models-and-providers) |
 | **Rate Limits** | 200 requests/hour per IP on free models, anonymous or authenticated ([source](https://kilo.ai/docs/gateway/usage-and-billing)) |
+| **Jarbird** | [OpenRouter-compatible API for Claude and GPT models](https://jarbird.com) that routes across independent inference providers at lower token cost (free starter credits, pay-as-you-go capped at OpenRouter list price). |
 | **OpenAI Compat** | ✅ Yes - `https://ai-gateway.kilo.ai/api/v1` |
 | **SDKs** | Python (via `openai`), JS/TS (via `openai` or Vercel AI SDK), REST |
 | **Speed Tier** | 🟡 Medium - routes to various upstream providers, latency varies |
